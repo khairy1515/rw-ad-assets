@@ -48,6 +48,18 @@
       "type": "video",
       "product_key": "Jeans_Video_B",
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/videos/RW_Jeans_Video_B_3Looks_VO.mp4"
+    },
+    {
+      "file": "thumb_A.jpg",
+      "type": "video",
+      "product_key": "",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/videos/thumb_A.jpg"
+    },
+    {
+      "file": "thumb_B.jpg",
+      "type": "video",
+      "product_key": "",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/videos/thumb_B.jpg"
     }
   ]
 }
