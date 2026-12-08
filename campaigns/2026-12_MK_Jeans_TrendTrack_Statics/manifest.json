@@ -36,6 +36,18 @@
       "type": "image",
       "product_key": "",
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/statics/rw_jeans_6_shipping.jpg"
+    },
+    {
+      "file": "RW_Jeans_Video_A_Comfort_VO.mp4",
+      "type": "video",
+      "product_key": "Jeans_Video_A",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/videos/RW_Jeans_Video_A_Comfort_VO.mp4"
+    },
+    {
+      "file": "RW_Jeans_Video_B_3Looks_VO.mp4",
+      "type": "video",
+      "product_key": "Jeans_Video_B",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/videos/RW_Jeans_Video_B_3Looks_VO.mp4"
     }
   ]
 }
