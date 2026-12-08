@@ -1,0 +1,1082 @@
+[
+ {
+  "product": {
+   "key": "12_polo_ofw",
+   "n": 12,
+   "sku": "ES226-MPO1036-OFW",
+   "ar_name": "بولو جاكارد أبيض مطفي",
+   "short": "البولو الجاكارد",
+   "en": "Off-White Jacquard Polo",
+   "price": 99.5,
+   "was": 199,
+   "pct": 50,
+   "cat": "polo",
+   "kind": "top",
+   "slug": "بولو-شيرت-رجالي-ابيض-مطفي،-بقصة-عادية،-خامة-جاكارد-2",
+   "lock": "off-white/cream knitted polo, ribbed vertical jacquard texture, two-button placket, soft knitted collar, short sleeves, small tone-on-tone embroidered chest emblem",
+   "pair": "black slim trousers",
+   "feats": [
+    "خامة جاكارد بارزة",
+    "ياقة بولو ما تنثني",
+    "قصة عادية مريحة",
+    "مقاسات من XS لين 3XL"
+   ],
+   "reasons": [
+    "جاكارد بملمس فخم",
+    "لون أبيض مطفي يركب مع كل شي",
+    "ياقة ثابتة طول اليوم",
+    "قصة مريحة بدون ما توسع",
+    "مقاسات من XS لين 3XL"
+   ],
+   "identity": "للي يبي يطلع أنيق… بدون ما يتكلّف",
+   "bad": "بولو عادي",
+   "pain": "ياقة تنثني، خامة تتعب، ولون يصفرّ",
+   "scene": "a modern Riyadh rooftop café at golden hour, warm light, city skyline softly blurred"
+  },
+  "statics": [
+   {
+    "id": "04",
+    "slug": "checklist_rail",
+    "archetype": "04 checklist_rail_portrait (identity)",
+    "headline": "مصمم للي يبي يطلع أنيق… بدون ما يتكلّف",
+    "rail": [
+     "خامة جاكارد بارزة",
+     "ياقة بولو ما تنثني",
+     "قصة عادية مريحة",
+     "مقاسات من XS لين 3XL"
+    ],
+    "pill": "٩٩٫٥ ر.س · تخفيضات حتى ٧٠٪",
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Lifestyle photo, a modern Riyadh rooftop café at golden hour, warm light, city skyline softly blurred. a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing), standing confidently on the LEFT half of the frame, three-quarter body, wearing the product from the reference images, IDENTICAL: off-white/cream knitted polo, ribbed vertical jacquard texture, two-button placket, soft knitted collar, short sleeves, small tone-on-tone embroidered chest emblem, with black slim trousers. The garment is large and sharp. The RIGHT 40% of the frame is softly blurred background (space for a checklist). Natural cinematic grade. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "05",
+    "slug": "before_after",
+    "archetype": "05 before_after (comparison)",
+    "label_left": "بولو عادي",
+    "label_right": "البولو الجاكارد",
+    "band": "ياقة تنثني، خامة تتعب، ولون يصفرّ… مع البولو الجاكارد تنساها",
+    "strip": "٩٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Before/after split photo with a clean vertical divider in the middle, a modern Riyadh rooftop café at golden hour, warm light, city skyline softly blurred. The same a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) on both sides, waist-up. LEFT side (before): wearing a cheap, wrinkled, faded generic shirt that looks uncomfortable, unimpressed expression, slightly duller light. RIGHT side (after): wearing the product from the reference images, IDENTICAL: off-white/cream knitted polo, ribbed vertical jacquard texture, two-button placket, soft knitted collar, short sleeves, small tone-on-tone embroidered chest emblem, with black slim trousers, crisp, confident relaxed smile, warmer light. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "09",
+    "slug": "five_reasons",
+    "archetype": "09 five_numbered (mechanism)",
+    "headline": "٥ أسباب تخلي البولو الجاكارد أول قطعة تلبسها",
+    "boxes": [
+     "جاكارد بملمس فخم",
+     "لون أبيض مطفي يركب مع كل شي",
+     "ياقة ثابتة طول اليوم",
+     "قصة مريحة بدون ما توسع",
+     "مقاسات من XS لين 3XL"
+    ],
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Clean e-commerce flat-lay on a cream (#F3F1EC) background: the product from the reference images, IDENTICAL: off-white/cream knitted polo, ribbed vertical jacquard texture, two-button placket, soft knitted collar, short sleeves, small tone-on-tone embroidered chest emblem, neatly laid flat (or folded with the collar visible) in the CENTER, filling about 45% of the frame, soft natural shadow, fabric texture clearly visible. Generous empty cream space around it on both sides for 5 numbered callout boxes. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "11",
+    "slug": "price_integrity",
+    "archetype": "11 price_integrity (offer)",
+    "headline": "تخفيضات حتى ٧٠٪… وما نزّلنا شي من الجودة",
+    "icons": [
+     "خامة جاكارد بارزة",
+     "ياقة بولو ما تنثني",
+     "قصة عادية مريحة",
+     "مقاسات من XS لين 3XL"
+    ],
+    "price": "٩٩٫٥ ر.س",
+    "redbar": "تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Premium product photo on a cream (#F3F1EC) seamless background: the product from the reference images, IDENTICAL: off-white/cream knitted polo, ribbed vertical jacquard texture, two-button placket, soft knitted collar, short sleeves, small tone-on-tone embroidered chest emblem, shown large on an invisible mannequin (ghost mannequin), centered slightly high, filling about 55% of the frame, soft studio light, crisp fabric detail. Empty cream space below for four small icons and a price line. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   }
+  ],
+  "videos": [
+   {
+    "title": "Lifestyle hero",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: product in motion\n• EFFECT: speed ramp (deceleration) + shallow depth of field\n• a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) walks toward camera through a modern Riyadh rooftop café at golden hour, warm light, city skyline softly blurred, wearing off-white/cream knitted polo, ribbed vertical jacquard texture, two-button placket, soft knitted collar, short sleeves, small tone-on-tone embroidered chest emblem, with black slim trousers.\n• Camera: low-angle tracking shot moving backward, 35mm look; walk starts at normal speed and decelerates to approximately 30% speed as he looks into the lens.\n• Exit: a light breeze moves the fabric as the shot holds, then a whip pan right.\n\nSHOT 2 (0:02–0:04) — Detail punch-in\n• EFFECT: whip pan (motion-blur smear) entry + digital zoom (scale-in)\n• Arrives from the whip-pan blur onto a tight close-up of the collar and chest emblem; fabric texture fills the frame.\n• Camera: static macro, slow push-in of about 10% over 2 seconds.\n• Exit: hard cut on his hand adjusting the collar.\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: 180° orbit\n• EFFECT: orbit (arc move) + slow motion at approximately 50% speed\n• Medium shot; the camera arcs 180° around him as he turns his head toward the light, showing the fit from front to side.\n• Warm rim light catches the fabric edge. This is the SIGNATURE VISUAL EFFECT.\n• Exit: light bloom flash (soft white) bridges to the next shot.\n\nSHOT 4 (0:06–0:08) — Social moment\n• EFFECT: handheld micro-shake + natural speed\n• He sits and laughs with two friends (men, modern Western clothing, no traditional clothing) at a table; the garment stays clearly visible and unwrinkled.\n• Camera: handheld medium-wide, eye level.\n• Exit: match cut on a hand reaching for a coffee cup.\n\nSHOT 5 (0:08–0:10) — Hero resolve\n• EFFECT: slow dolly-out + clean hold\n• Full three-quarter shot, he stands, looks at camera with a relaxed smile; background softly blurred.\n• Camera: slow dolly back, ending in a still frame for the final second (space at top for text overlay added in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Speed ramp (deceleration) — used 1x — Shot 1 — stops the scroll on the walk-in.\n2. Whip pan (motion-blur smear) — used 1x — Shots 1→2 — energetic bridge into detail.\n3. Digital zoom (scale-in) — used 1x — Shot 2 — pulls attention to fabric and emblem.\n4. 180° orbit (arc move) — used 1x — Shot 3 — SIGNATURE: shows the full fit.\n5. Slow motion (~50%) — used 1x — Shot 3 — luxury beat.\n6. Light bloom flash — used 1x — Shots 3→4 — soft transition.\n7. Handheld micro-shake — used 1x — Shot 4 — real, social feel.\n8. Match cut — used 1x — Shots 4→5 — keeps flow.\n9. Slow dolly-out + hold — used 1x — Shot 5 — clean resolve for end card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = HIGH DENSITY (speed ramp, shallow DOF, whip pan, digital zoom — 4 effects in 4s)\n0:04–0:06 = MEDIUM DENSITY (orbit, slow motion, bloom flash — 3 effects in 2s)\n0:06–0:10 = LOW DENSITY (handheld, match cut, dolly-out hold — calm landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Grab — the slowed walk-in and whip-pan punch to the fabric stop the scroll.\nAct 2 (0:04–0:06): Signature — the slow orbit shows the full fit, the moment people remember.\nAct 3 (0:06–0:10): Land — real social moment, then a calm hero hold that leaves room for the offer card."
+   },
+   {
+    "title": "Fabric macro → wear",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: texture macro\n• EFFECT: extreme macro + rack focus\n• Extreme close-up of the fabric of off-white/cream knitted polo, ribbed vertical jacquard texture, two-button placket, soft knitted collar, short sleeves, small tone-on-tone embroidered chest emblem; focus racks from soft to razor-sharp across the weave.\n• Camera: slow lateral slide, 100mm macro look, warm side light.\n• Exit: a gust of air lifts the fabric toward the lens.\n\nSHOT 2 (0:02–0:04) — Air and lightness\n• EFFECT: slow motion at approximately 25% speed + backlight\n• The garment hangs on a wooden hanger in a sunlit modern room; a breeze makes it float and ripple.\n• Camera: static, slightly low angle; sun flare behind the fabric.\n• Exit: fabric fills the frame (wipe transition).\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: fabric-wipe reveal\n• EFFECT: fabric wipe + reveal\n• As the fabric clears the frame, a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) is revealed already wearing it, with black slim trousers, in a modern Riyadh rooftop café at golden hour, warm light, city skyline softly blurred.\n• Camera: medium shot, slow push-in. This is the SIGNATURE VISUAL EFFECT.\n• Exit: hard cut.\n\nSHOT 4 (0:06–0:08) — Movement check\n• EFFECT: tracking shot + natural speed\n• He walks and turns, the garment moves naturally and stays neat, no wrinkles, no sweat marks.\n• Camera: side tracking shot at walking pace.\n• Exit: speed ramp (acceleration) into the final frame.\n\nSHOT 5 (0:08–0:10) — Resolve\n• EFFECT: speed ramp (deceleration to stillness) + clean hold\n• Waist-up, he looks into the lens and gives a small nod; frame settles to still for the final second (top space kept for text overlay in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Extreme macro + rack focus — used 1x — Shot 1 — sells the fabric in the first second.\n2. Slow motion (~25%) — used 1x — Shot 2 — shows lightness and breathability.\n3. Backlight / sun flare — used 1x — Shot 2 — warm summer feel.\n4. Fabric wipe reveal — used 1x — Shots 2→3 — SIGNATURE: garment turns into the worn look.\n5. Push-in — used 1x — Shot 3 — focus on the wearer.\n6. Tracking shot — used 1x — Shot 4 — proves it moves well.\n7. Speed ramp (acceleration → deceleration) — used 1x — Shots 4→5 — energy into the ending.\n8. Clean hold — used 1x — Shot 5 — space for the offer card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = MEDIUM DENSITY (macro, rack focus, slow motion, backlight — 4 effects in 4s, calm pace)\n0:04–0:06 = HIGH DENSITY (fabric wipe, reveal, push-in — the signature moment)\n0:06–0:10 = LOW→MEDIUM DENSITY (tracking, speed ramp, hold — landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Curiosity — the texture macro and floating fabric make people look closer.\nAct 2 (0:04–0:06): Signature — the fabric wipe reveals the man wearing it.\nAct 3 (0:06–0:10): Proof and land — it moves well, stays neat, ends on a calm hold for the offer."
+   }
+  ],
+  "ad": {
+   "primary_text": "بولو جاكارد أبيض مطفي — للي يبي يطلع أنيق… بدون ما يتكلّف.\nخامة جاكارد بارزة، ياقة بولو ما تنثني، قصة عادية مريحة.\nبـ ٩٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر.\nيشحن في نفس اليوم — اطلبه الحين من ريفرز ورلد.",
+   "headline": "بولو جاكارد أبيض مطفي بـ ٩٩٫٥ ر.س",
+   "cta": "SHOP_NOW",
+   "link": "https://riversworld.net/products/بولو-شيرت-رجالي-ابيض-مطفي،-بقصة-عادية،-خامة-جاكارد-2"
+  }
+ },
+ {
+  "product": {
+   "key": "13_gab_navy",
+   "n": 13,
+   "sku": "ES226-MPA1059-NVY",
+   "ar_name": "بنطلون جبردين كحلي",
+   "short": "البنطلون الجبردين",
+   "en": "Navy Gabardine Trousers",
+   "price": 139.5,
+   "was": 279,
+   "pct": 50,
+   "cat": "trousers",
+   "kind": "bottom",
+   "slug": "بنطلون-رجالي-كحلي،-بقصة-مستقيمة،-خامة-جبردين",
+   "lock": "dark navy gabardine trousers, elastic waist with drawstring and a small metal waist button, straight leg, slanted side pockets",
+   "pair": "a plain white t-shirt and white sneakers",
+   "feats": [
+    "جبردين متين وناعم",
+    "خصر برباط مريح",
+    "قصة مستقيمة",
+    "يركب مع القميص والتيشيرت"
+   ],
+   "reasons": [
+    "خامة جبردين ما تتكرمش بسهولة",
+    "خصر برباط يريحك طول اليوم",
+    "قصة مستقيمة مرتبة",
+    "كحلي يركب مع أي لون فوق",
+    "مناسب للدوام والطلعات"
+   ],
+   "identity": "للي يبي راحة الرياضي… وشكل الرسمي",
+   "bad": "بنطلون عادي",
+   "pain": "يضيق في الجلسة، يتكرمش، وما يركب مع شي",
+   "scene": "a bright modern Riyadh office lobby with marble floor and large windows, morning light"
+  },
+  "statics": [
+   {
+    "id": "04",
+    "slug": "checklist_rail",
+    "archetype": "04 checklist_rail_portrait (identity)",
+    "headline": "مصمم للي يبي راحة الرياضي… وشكل الرسمي",
+    "rail": [
+     "جبردين متين وناعم",
+     "خصر برباط مريح",
+     "قصة مستقيمة",
+     "يركب مع القميص والتيشيرت"
+    ],
+    "pill": "١٣٩٫٥ ر.س · تخفيضات حتى ٧٠٪",
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Lifestyle photo, a bright modern Riyadh office lobby with marble floor and large windows, morning light. a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing), standing confidently on the LEFT half of the frame, three-quarter body, wearing the product from the reference images, IDENTICAL: dark navy gabardine trousers, elastic waist with drawstring and a small metal waist button, straight leg, slanted side pockets, with a plain white t-shirt and white sneakers. The garment is large and sharp. The RIGHT 40% of the frame is softly blurred background (space for a checklist). Natural cinematic grade. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "05",
+    "slug": "before_after",
+    "archetype": "05 before_after (comparison)",
+    "label_left": "بنطلون عادي",
+    "label_right": "البنطلون الجبردين",
+    "band": "يضيق في الجلسة، يتكرمش، وما يركب مع شي… مع البنطلون الجبردين تنساها",
+    "strip": "١٣٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Before/after split photo with a clean vertical divider in the middle, a bright modern Riyadh office lobby with marble floor and large windows, morning light. The same a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) on both sides, waist-up. LEFT side (before): wearing a cheap, wrinkled, faded generic pair of trousers that looks uncomfortable, unimpressed expression, slightly duller light. RIGHT side (after): wearing the product from the reference images, IDENTICAL: dark navy gabardine trousers, elastic waist with drawstring and a small metal waist button, straight leg, slanted side pockets, with a plain white t-shirt and white sneakers, crisp, confident relaxed smile, warmer light. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "09",
+    "slug": "five_reasons",
+    "archetype": "09 five_numbered (mechanism)",
+    "headline": "٥ أسباب تخلي البنطلون الجبردين أول قطعة تلبسها",
+    "boxes": [
+     "خامة جبردين ما تتكرمش بسهولة",
+     "خصر برباط يريحك طول اليوم",
+     "قصة مستقيمة مرتبة",
+     "كحلي يركب مع أي لون فوق",
+     "مناسب للدوام والطلعات"
+    ],
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Clean e-commerce flat-lay on a cream (#F3F1EC) background: the product from the reference images, IDENTICAL: dark navy gabardine trousers, elastic waist with drawstring and a small metal waist button, straight leg, slanted side pockets, neatly laid flat (or folded with the collar visible) in the CENTER, filling about 45% of the frame, soft natural shadow, fabric texture clearly visible. Generous empty cream space around it on both sides for 5 numbered callout boxes. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "11",
+    "slug": "price_integrity",
+    "archetype": "11 price_integrity (offer)",
+    "headline": "تخفيضات حتى ٧٠٪… وما نزّلنا شي من الجودة",
+    "icons": [
+     "جبردين متين وناعم",
+     "خصر برباط مريح",
+     "قصة مستقيمة",
+     "يركب مع القميص والتيشيرت"
+    ],
+    "price": "١٣٩٫٥ ر.س",
+    "redbar": "تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Premium product photo on a cream (#F3F1EC) seamless background: the product from the reference images, IDENTICAL: dark navy gabardine trousers, elastic waist with drawstring and a small metal waist button, straight leg, slanted side pockets, shown large on an invisible mannequin (ghost mannequin), centered slightly high, filling about 55% of the frame, soft studio light, crisp fabric detail. Empty cream space below for four small icons and a price line. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   }
+  ],
+  "videos": [
+   {
+    "title": "Lifestyle hero",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: product in motion\n• EFFECT: speed ramp (deceleration) + shallow depth of field\n• a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) walks toward camera through a bright modern Riyadh office lobby with marble floor and large windows, morning light, wearing dark navy gabardine trousers, elastic waist with drawstring and a small metal waist button, straight leg, slanted side pockets, with a plain white t-shirt and white sneakers.\n• Camera: low-angle tracking shot moving backward, 35mm look; walk starts at normal speed and decelerates to approximately 30% speed as he looks into the lens.\n• Exit: a light breeze moves the fabric as the shot holds, then a whip pan right.\n\nSHOT 2 (0:02–0:04) — Detail punch-in\n• EFFECT: whip pan (motion-blur smear) entry + digital zoom (scale-in)\n• Arrives from the whip-pan blur onto a tight close-up of the waistband and pocket; fabric texture fills the frame.\n• Camera: static macro, slow push-in of about 10% over 2 seconds.\n• Exit: hard cut on his hand adjusting the waist.\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: 180° orbit\n• EFFECT: orbit (arc move) + slow motion at approximately 50% speed\n• Medium shot; the camera arcs 180° around him as he turns his head toward the light, showing the fit from front to side.\n• Warm rim light catches the fabric edge. This is the SIGNATURE VISUAL EFFECT.\n• Exit: light bloom flash (soft white) bridges to the next shot.\n\nSHOT 4 (0:06–0:08) — Social moment\n• EFFECT: handheld micro-shake + natural speed\n• He sits and laughs with two friends (men, modern Western clothing, no traditional clothing) at a table; the garment stays clearly visible and unwrinkled.\n• Camera: handheld medium-wide, eye level.\n• Exit: match cut on a hand reaching for a coffee cup.\n\nSHOT 5 (0:08–0:10) — Hero resolve\n• EFFECT: slow dolly-out + clean hold\n• Full three-quarter shot, he stands, looks at camera with a relaxed smile; background softly blurred.\n• Camera: slow dolly back, ending in a still frame for the final second (space at top for text overlay added in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Speed ramp (deceleration) — used 1x — Shot 1 — stops the scroll on the walk-in.\n2. Whip pan (motion-blur smear) — used 1x — Shots 1→2 — energetic bridge into detail.\n3. Digital zoom (scale-in) — used 1x — Shot 2 — pulls attention to fabric and emblem.\n4. 180° orbit (arc move) — used 1x — Shot 3 — SIGNATURE: shows the full fit.\n5. Slow motion (~50%) — used 1x — Shot 3 — luxury beat.\n6. Light bloom flash — used 1x — Shots 3→4 — soft transition.\n7. Handheld micro-shake — used 1x — Shot 4 — real, social feel.\n8. Match cut — used 1x — Shots 4→5 — keeps flow.\n9. Slow dolly-out + hold — used 1x — Shot 5 — clean resolve for end card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = HIGH DENSITY (speed ramp, shallow DOF, whip pan, digital zoom — 4 effects in 4s)\n0:04–0:06 = MEDIUM DENSITY (orbit, slow motion, bloom flash — 3 effects in 2s)\n0:06–0:10 = LOW DENSITY (handheld, match cut, dolly-out hold — calm landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Grab — the slowed walk-in and whip-pan punch to the fabric stop the scroll.\nAct 2 (0:04–0:06): Signature — the slow orbit shows the full fit, the moment people remember.\nAct 3 (0:06–0:10): Land — real social moment, then a calm hero hold that leaves room for the offer card."
+   },
+   {
+    "title": "Fabric macro → wear",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: texture macro\n• EFFECT: extreme macro + rack focus\n• Extreme close-up of the fabric of dark navy gabardine trousers, elastic waist with drawstring and a small metal waist button, straight leg, slanted side pockets; focus racks from soft to razor-sharp across the weave.\n• Camera: slow lateral slide, 100mm macro look, warm side light.\n• Exit: a gust of air lifts the fabric toward the lens.\n\nSHOT 2 (0:02–0:04) — Air and lightness\n• EFFECT: slow motion at approximately 25% speed + backlight\n• The garment hangs on a wooden hanger in a sunlit modern room; a breeze makes it float and ripple.\n• Camera: static, slightly low angle; sun flare behind the fabric.\n• Exit: fabric fills the frame (wipe transition).\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: fabric-wipe reveal\n• EFFECT: fabric wipe + reveal\n• As the fabric clears the frame, a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) is revealed already wearing it, with a plain white t-shirt and white sneakers, in a bright modern Riyadh office lobby with marble floor and large windows, morning light.\n• Camera: medium shot, slow push-in. This is the SIGNATURE VISUAL EFFECT.\n• Exit: hard cut.\n\nSHOT 4 (0:06–0:08) — Movement check\n• EFFECT: tracking shot + natural speed\n• He walks and turns, the garment moves naturally and stays neat, no wrinkles, no sweat marks.\n• Camera: side tracking shot at walking pace.\n• Exit: speed ramp (acceleration) into the final frame.\n\nSHOT 5 (0:08–0:10) — Resolve\n• EFFECT: speed ramp (deceleration to stillness) + clean hold\n• Waist-up, he looks into the lens and gives a small nod; frame settles to still for the final second (top space kept for text overlay in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Extreme macro + rack focus — used 1x — Shot 1 — sells the fabric in the first second.\n2. Slow motion (~25%) — used 1x — Shot 2 — shows lightness and breathability.\n3. Backlight / sun flare — used 1x — Shot 2 — warm summer feel.\n4. Fabric wipe reveal — used 1x — Shots 2→3 — SIGNATURE: garment turns into the worn look.\n5. Push-in — used 1x — Shot 3 — focus on the wearer.\n6. Tracking shot — used 1x — Shot 4 — proves it moves well.\n7. Speed ramp (acceleration → deceleration) — used 1x — Shots 4→5 — energy into the ending.\n8. Clean hold — used 1x — Shot 5 — space for the offer card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = MEDIUM DENSITY (macro, rack focus, slow motion, backlight — 4 effects in 4s, calm pace)\n0:04–0:06 = HIGH DENSITY (fabric wipe, reveal, push-in — the signature moment)\n0:06–0:10 = LOW→MEDIUM DENSITY (tracking, speed ramp, hold — landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Curiosity — the texture macro and floating fabric make people look closer.\nAct 2 (0:04–0:06): Signature — the fabric wipe reveals the man wearing it.\nAct 3 (0:06–0:10): Proof and land — it moves well, stays neat, ends on a calm hold for the offer."
+   }
+  ],
+  "ad": {
+   "primary_text": "بنطلون جبردين كحلي — للي يبي راحة الرياضي… وشكل الرسمي.\nجبردين متين وناعم، خصر برباط مريح، قصة مستقيمة.\nبـ ١٣٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر.\nيشحن في نفس اليوم — اطلبه الحين من ريفرز ورلد.",
+   "headline": "بنطلون جبردين كحلي بـ ١٣٩٫٥ ر.س",
+   "cta": "SHOP_NOW",
+   "link": "https://riversworld.net/products/بنطلون-رجالي-كحلي،-بقصة-مستقيمة،-خامة-جبردين"
+  }
+ },
+ {
+  "product": {
+   "key": "14_linen_white_band",
+   "n": 14,
+   "sku": "ES226-MSH1071-WHT",
+   "ar_name": "قميص كتان أبيض ياقة صينية",
+   "short": "قميص الكتان",
+   "en": "White Linen Band-Collar Shirt",
+   "price": 159.5,
+   "was": 319,
+   "pct": 50,
+   "cat": "linen",
+   "kind": "top",
+   "slug": "قميص-كتان-رجالي-ابيض،-بقصة-مريحة-6",
+   "lock": "white linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, visible natural linen slub texture, small tone-on-tone embroidered chest emblem, relaxed fit",
+   "pair": "beige linen trousers",
+   "feats": [
+    "كتان يتنفس",
+    "ياقة صينية أنيقة",
+    "أكمام طويلة",
+    "قصة مريحة"
+   ],
+   "reasons": [
+    "كتان طبيعي يخلي الهواء يمر",
+    "ياقة صينية تعطيك شكل مختلف",
+    "أبيض نظيف يركب مع كل لون",
+    "قصة مريحة ما تلزق بالجسم",
+    "مقاسات لين 3XL"
+   ],
+   "identity": "لصيف السعودية… مو بس للمكيف",
+   "bad": "قميص قطن عادي",
+   "pain": "تعرّق، لزقة في الظهر، وحرارة ما تنطاق",
+   "scene": "a calm Jeddah corniche promenade at sunset, soft sea breeze, warm golden light"
+  },
+  "statics": [
+   {
+    "id": "04",
+    "slug": "checklist_rail",
+    "archetype": "04 checklist_rail_portrait (identity)",
+    "headline": "مصمم لصيف السعودية… مو بس للمكيف",
+    "rail": [
+     "كتان يتنفس",
+     "ياقة صينية أنيقة",
+     "أكمام طويلة",
+     "قصة مريحة"
+    ],
+    "pill": "١٥٩٫٥ ر.س · تخفيضات حتى ٧٠٪",
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Lifestyle photo, a calm Jeddah corniche promenade at sunset, soft sea breeze, warm golden light. a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing), standing confidently on the LEFT half of the frame, three-quarter body, wearing the product from the reference images, IDENTICAL: white linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, visible natural linen slub texture, small tone-on-tone embroidered chest emblem, relaxed fit, with beige linen trousers. The garment is large and sharp. The RIGHT 40% of the frame is softly blurred background (space for a checklist). Natural cinematic grade. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "05",
+    "slug": "before_after",
+    "archetype": "05 before_after (comparison)",
+    "label_left": "قميص قطن عادي",
+    "label_right": "قميص الكتان",
+    "band": "تعرّق، لزقة في الظهر، وحرارة ما تنطاق… مع قميص الكتان تنساها",
+    "strip": "١٥٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Before/after split photo with a clean vertical divider in the middle, a calm Jeddah corniche promenade at sunset, soft sea breeze, warm golden light. The same a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) on both sides, waist-up. LEFT side (before): wearing a cheap, wrinkled, faded generic shirt that looks uncomfortable, unimpressed expression, slightly duller light. RIGHT side (after): wearing the product from the reference images, IDENTICAL: white linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, visible natural linen slub texture, small tone-on-tone embroidered chest emblem, relaxed fit, with beige linen trousers, crisp, confident relaxed smile, warmer light. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "09",
+    "slug": "five_reasons",
+    "archetype": "09 five_numbered (mechanism)",
+    "headline": "٥ أسباب تخلي قميص الكتان أول قطعة تلبسها",
+    "boxes": [
+     "كتان طبيعي يخلي الهواء يمر",
+     "ياقة صينية تعطيك شكل مختلف",
+     "أبيض نظيف يركب مع كل لون",
+     "قصة مريحة ما تلزق بالجسم",
+     "مقاسات لين 3XL"
+    ],
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Clean e-commerce flat-lay on a cream (#F3F1EC) background: the product from the reference images, IDENTICAL: white linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, visible natural linen slub texture, small tone-on-tone embroidered chest emblem, relaxed fit, neatly laid flat (or folded with the collar visible) in the CENTER, filling about 45% of the frame, soft natural shadow, fabric texture clearly visible. Generous empty cream space around it on both sides for 5 numbered callout boxes. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "11",
+    "slug": "price_integrity",
+    "archetype": "11 price_integrity (offer)",
+    "headline": "تخفيضات حتى ٧٠٪… وما نزّلنا شي من الجودة",
+    "icons": [
+     "كتان يتنفس",
+     "ياقة صينية أنيقة",
+     "أكمام طويلة",
+     "قصة مريحة"
+    ],
+    "price": "١٥٩٫٥ ر.س",
+    "redbar": "تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Premium product photo on a cream (#F3F1EC) seamless background: the product from the reference images, IDENTICAL: white linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, visible natural linen slub texture, small tone-on-tone embroidered chest emblem, relaxed fit, shown large on an invisible mannequin (ghost mannequin), centered slightly high, filling about 55% of the frame, soft studio light, crisp fabric detail. Empty cream space below for four small icons and a price line. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   }
+  ],
+  "videos": [
+   {
+    "title": "Lifestyle hero",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: product in motion\n• EFFECT: speed ramp (deceleration) + shallow depth of field\n• a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) walks toward camera through a calm Jeddah corniche promenade at sunset, soft sea breeze, warm golden light, wearing white linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, visible natural linen slub texture, small tone-on-tone embroidered chest emblem, relaxed fit, with beige linen trousers.\n• Camera: low-angle tracking shot moving backward, 35mm look; walk starts at normal speed and decelerates to approximately 30% speed as he looks into the lens.\n• Exit: a light breeze moves the fabric as the shot holds, then a whip pan right.\n\nSHOT 2 (0:02–0:04) — Detail punch-in\n• EFFECT: whip pan (motion-blur smear) entry + digital zoom (scale-in)\n• Arrives from the whip-pan blur onto a tight close-up of the collar and chest emblem; fabric texture fills the frame.\n• Camera: static macro, slow push-in of about 10% over 2 seconds.\n• Exit: hard cut on his hand adjusting the collar.\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: 180° orbit\n• EFFECT: orbit (arc move) + slow motion at approximately 50% speed\n• Medium shot; the camera arcs 180° around him as he turns his head toward the light, showing the fit from front to side.\n• Warm rim light catches the fabric edge. This is the SIGNATURE VISUAL EFFECT.\n• Exit: light bloom flash (soft white) bridges to the next shot.\n\nSHOT 4 (0:06–0:08) — Social moment\n• EFFECT: handheld micro-shake + natural speed\n• He sits and laughs with two friends (men, modern Western clothing, no traditional clothing) at a table; the garment stays clearly visible and unwrinkled.\n• Camera: handheld medium-wide, eye level.\n• Exit: match cut on a hand reaching for a coffee cup.\n\nSHOT 5 (0:08–0:10) — Hero resolve\n• EFFECT: slow dolly-out + clean hold\n• Full three-quarter shot, he stands, looks at camera with a relaxed smile; background softly blurred.\n• Camera: slow dolly back, ending in a still frame for the final second (space at top for text overlay added in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Speed ramp (deceleration) — used 1x — Shot 1 — stops the scroll on the walk-in.\n2. Whip pan (motion-blur smear) — used 1x — Shots 1→2 — energetic bridge into detail.\n3. Digital zoom (scale-in) — used 1x — Shot 2 — pulls attention to fabric and emblem.\n4. 180° orbit (arc move) — used 1x — Shot 3 — SIGNATURE: shows the full fit.\n5. Slow motion (~50%) — used 1x — Shot 3 — luxury beat.\n6. Light bloom flash — used 1x — Shots 3→4 — soft transition.\n7. Handheld micro-shake — used 1x — Shot 4 — real, social feel.\n8. Match cut — used 1x — Shots 4→5 — keeps flow.\n9. Slow dolly-out + hold — used 1x — Shot 5 — clean resolve for end card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = HIGH DENSITY (speed ramp, shallow DOF, whip pan, digital zoom — 4 effects in 4s)\n0:04–0:06 = MEDIUM DENSITY (orbit, slow motion, bloom flash — 3 effects in 2s)\n0:06–0:10 = LOW DENSITY (handheld, match cut, dolly-out hold — calm landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Grab — the slowed walk-in and whip-pan punch to the fabric stop the scroll.\nAct 2 (0:04–0:06): Signature — the slow orbit shows the full fit, the moment people remember.\nAct 3 (0:06–0:10): Land — real social moment, then a calm hero hold that leaves room for the offer card."
+   },
+   {
+    "title": "Fabric macro → wear",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: texture macro\n• EFFECT: extreme macro + rack focus\n• Extreme close-up of the fabric of white linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, visible natural linen slub texture, small tone-on-tone embroidered chest emblem, relaxed fit; focus racks from soft to razor-sharp across the weave.\n• Camera: slow lateral slide, 100mm macro look, warm side light.\n• Exit: a gust of air lifts the fabric toward the lens.\n\nSHOT 2 (0:02–0:04) — Air and lightness\n• EFFECT: slow motion at approximately 25% speed + backlight\n• The garment hangs on a wooden hanger in a sunlit modern room; a breeze makes it float and ripple.\n• Camera: static, slightly low angle; sun flare behind the fabric.\n• Exit: fabric fills the frame (wipe transition).\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: fabric-wipe reveal\n• EFFECT: fabric wipe + reveal\n• As the fabric clears the frame, a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) is revealed already wearing it, with beige linen trousers, in a calm Jeddah corniche promenade at sunset, soft sea breeze, warm golden light.\n• Camera: medium shot, slow push-in. This is the SIGNATURE VISUAL EFFECT.\n• Exit: hard cut.\n\nSHOT 4 (0:06–0:08) — Movement check\n• EFFECT: tracking shot + natural speed\n• He walks and turns, the garment moves naturally and stays neat, no wrinkles, no sweat marks.\n• Camera: side tracking shot at walking pace.\n• Exit: speed ramp (acceleration) into the final frame.\n\nSHOT 5 (0:08–0:10) — Resolve\n• EFFECT: speed ramp (deceleration to stillness) + clean hold\n• Waist-up, he looks into the lens and gives a small nod; frame settles to still for the final second (top space kept for text overlay in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Extreme macro + rack focus — used 1x — Shot 1 — sells the fabric in the first second.\n2. Slow motion (~25%) — used 1x — Shot 2 — shows lightness and breathability.\n3. Backlight / sun flare — used 1x — Shot 2 — warm summer feel.\n4. Fabric wipe reveal — used 1x — Shots 2→3 — SIGNATURE: garment turns into the worn look.\n5. Push-in — used 1x — Shot 3 — focus on the wearer.\n6. Tracking shot — used 1x — Shot 4 — proves it moves well.\n7. Speed ramp (acceleration → deceleration) — used 1x — Shots 4→5 — energy into the ending.\n8. Clean hold — used 1x — Shot 5 — space for the offer card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = MEDIUM DENSITY (macro, rack focus, slow motion, backlight — 4 effects in 4s, calm pace)\n0:04–0:06 = HIGH DENSITY (fabric wipe, reveal, push-in — the signature moment)\n0:06–0:10 = LOW→MEDIUM DENSITY (tracking, speed ramp, hold — landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Curiosity — the texture macro and floating fabric make people look closer.\nAct 2 (0:04–0:06): Signature — the fabric wipe reveals the man wearing it.\nAct 3 (0:06–0:10): Proof and land — it moves well, stays neat, ends on a calm hold for the offer."
+   }
+  ],
+  "ad": {
+   "primary_text": "قميص كتان أبيض ياقة صينية — لصيف السعودية… مو بس للمكيف.\nكتان يتنفس، ياقة صينية أنيقة، أكمام طويلة.\nبـ ١٥٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر.\nيشحن في نفس اليوم — اطلبه الحين من ريفرز ورلد.",
+   "headline": "قميص كتان أبيض ياقة صينية بـ ١٥٩٫٥ ر.س",
+   "cta": "SHOP_NOW",
+   "link": "https://riversworld.net/products/قميص-كتان-رجالي-ابيض،-بقصة-مريحة-6"
+  }
+ },
+ {
+  "product": {
+   "key": "15_linen_white_pocket",
+   "n": 15,
+   "sku": "ES226-MSH1067-WHT",
+   "ar_name": "قميص كتان أبيض بجيب",
+   "short": "قميص الكتان",
+   "en": "White Linen Pocket Shirt (long sleeve)",
+   "price": 159.5,
+   "was": 319,
+   "pct": 50,
+   "cat": "linen",
+   "kind": "top",
+   "slug": "قميص-كتان-رجالي-ابيض،-بقصة-مريحة-5",
+   "lock": "white linen shirt, classic point collar, long sleeves with buttoned cuffs, single patch chest pocket on the left chest, button placket, natural linen slub texture, relaxed fit",
+   "pair": "olive chino trousers",
+   "feats": [
+    "كتان خفيف يتنفس",
+    "جيب صدر عملي",
+    "أكمام طويلة",
+    "قصة مريحة"
+   ],
+   "reasons": [
+    "كتان يبرّد عليك في الحر",
+    "جيب صدر للنظارة والجوال",
+    "أكمام تقدر تطويها بسهولة",
+    "قصة مريحة مرتبة",
+    "يركب مع الجينز والتشينو"
+   ],
+   "identity": "للي يبي يرتاح… ويبين مرتب",
+   "bad": "قميص قطن عادي",
+   "pain": "حرارة، تعرّق، وقميص يلزق فيك",
+   "scene": "a modern outdoor terrace in Riyadh's Diriyah area with mud-brick walls, late afternoon warm light"
+  },
+  "statics": [
+   {
+    "id": "04",
+    "slug": "checklist_rail",
+    "archetype": "04 checklist_rail_portrait (identity)",
+    "headline": "مصمم للي يبي يرتاح… ويبين مرتب",
+    "rail": [
+     "كتان خفيف يتنفس",
+     "جيب صدر عملي",
+     "أكمام طويلة",
+     "قصة مريحة"
+    ],
+    "pill": "١٥٩٫٥ ر.س · تخفيضات حتى ٧٠٪",
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Lifestyle photo, a modern outdoor terrace in Riyadh's Diriyah area with mud-brick walls, late afternoon warm light. a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing), standing confidently on the LEFT half of the frame, three-quarter body, wearing the product from the reference images, IDENTICAL: white linen shirt, classic point collar, long sleeves with buttoned cuffs, single patch chest pocket on the left chest, button placket, natural linen slub texture, relaxed fit, with olive chino trousers. The garment is large and sharp. The RIGHT 40% of the frame is softly blurred background (space for a checklist). Natural cinematic grade. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "05",
+    "slug": "before_after",
+    "archetype": "05 before_after (comparison)",
+    "label_left": "قميص قطن عادي",
+    "label_right": "قميص الكتان",
+    "band": "حرارة، تعرّق، وقميص يلزق فيك… مع قميص الكتان تنساها",
+    "strip": "١٥٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Before/after split photo with a clean vertical divider in the middle, a modern outdoor terrace in Riyadh's Diriyah area with mud-brick walls, late afternoon warm light. The same a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) on both sides, waist-up. LEFT side (before): wearing a cheap, wrinkled, faded generic shirt that looks uncomfortable, unimpressed expression, slightly duller light. RIGHT side (after): wearing the product from the reference images, IDENTICAL: white linen shirt, classic point collar, long sleeves with buttoned cuffs, single patch chest pocket on the left chest, button placket, natural linen slub texture, relaxed fit, with olive chino trousers, crisp, confident relaxed smile, warmer light. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "09",
+    "slug": "five_reasons",
+    "archetype": "09 five_numbered (mechanism)",
+    "headline": "٥ أسباب تخلي قميص الكتان أول قطعة تلبسها",
+    "boxes": [
+     "كتان يبرّد عليك في الحر",
+     "جيب صدر للنظارة والجوال",
+     "أكمام تقدر تطويها بسهولة",
+     "قصة مريحة مرتبة",
+     "يركب مع الجينز والتشينو"
+    ],
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Clean e-commerce flat-lay on a cream (#F3F1EC) background: the product from the reference images, IDENTICAL: white linen shirt, classic point collar, long sleeves with buttoned cuffs, single patch chest pocket on the left chest, button placket, natural linen slub texture, relaxed fit, neatly laid flat (or folded with the collar visible) in the CENTER, filling about 45% of the frame, soft natural shadow, fabric texture clearly visible. Generous empty cream space around it on both sides for 5 numbered callout boxes. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "11",
+    "slug": "price_integrity",
+    "archetype": "11 price_integrity (offer)",
+    "headline": "تخفيضات حتى ٧٠٪… وما نزّلنا شي من الجودة",
+    "icons": [
+     "كتان خفيف يتنفس",
+     "جيب صدر عملي",
+     "أكمام طويلة",
+     "قصة مريحة"
+    ],
+    "price": "١٥٩٫٥ ر.س",
+    "redbar": "تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Premium product photo on a cream (#F3F1EC) seamless background: the product from the reference images, IDENTICAL: white linen shirt, classic point collar, long sleeves with buttoned cuffs, single patch chest pocket on the left chest, button placket, natural linen slub texture, relaxed fit, shown large on an invisible mannequin (ghost mannequin), centered slightly high, filling about 55% of the frame, soft studio light, crisp fabric detail. Empty cream space below for four small icons and a price line. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   }
+  ],
+  "videos": [
+   {
+    "title": "Lifestyle hero",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: product in motion\n• EFFECT: speed ramp (deceleration) + shallow depth of field\n• a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) walks toward camera through a modern outdoor terrace in Riyadh's Diriyah area with mud-brick walls, late afternoon warm light, wearing white linen shirt, classic point collar, long sleeves with buttoned cuffs, single patch chest pocket on the left chest, button placket, natural linen slub texture, relaxed fit, with olive chino trousers.\n• Camera: low-angle tracking shot moving backward, 35mm look; walk starts at normal speed and decelerates to approximately 30% speed as he looks into the lens.\n• Exit: a light breeze moves the fabric as the shot holds, then a whip pan right.\n\nSHOT 2 (0:02–0:04) — Detail punch-in\n• EFFECT: whip pan (motion-blur smear) entry + digital zoom (scale-in)\n• Arrives from the whip-pan blur onto a tight close-up of the collar and chest emblem; fabric texture fills the frame.\n• Camera: static macro, slow push-in of about 10% over 2 seconds.\n• Exit: hard cut on his hand adjusting the collar.\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: 180° orbit\n• EFFECT: orbit (arc move) + slow motion at approximately 50% speed\n• Medium shot; the camera arcs 180° around him as he turns his head toward the light, showing the fit from front to side.\n• Warm rim light catches the fabric edge. This is the SIGNATURE VISUAL EFFECT.\n• Exit: light bloom flash (soft white) bridges to the next shot.\n\nSHOT 4 (0:06–0:08) — Social moment\n• EFFECT: handheld micro-shake + natural speed\n• He sits and laughs with two friends (men, modern Western clothing, no traditional clothing) at a table; the garment stays clearly visible and unwrinkled.\n• Camera: handheld medium-wide, eye level.\n• Exit: match cut on a hand reaching for a coffee cup.\n\nSHOT 5 (0:08–0:10) — Hero resolve\n• EFFECT: slow dolly-out + clean hold\n• Full three-quarter shot, he stands, looks at camera with a relaxed smile; background softly blurred.\n• Camera: slow dolly back, ending in a still frame for the final second (space at top for text overlay added in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Speed ramp (deceleration) — used 1x — Shot 1 — stops the scroll on the walk-in.\n2. Whip pan (motion-blur smear) — used 1x — Shots 1→2 — energetic bridge into detail.\n3. Digital zoom (scale-in) — used 1x — Shot 2 — pulls attention to fabric and emblem.\n4. 180° orbit (arc move) — used 1x — Shot 3 — SIGNATURE: shows the full fit.\n5. Slow motion (~50%) — used 1x — Shot 3 — luxury beat.\n6. Light bloom flash — used 1x — Shots 3→4 — soft transition.\n7. Handheld micro-shake — used 1x — Shot 4 — real, social feel.\n8. Match cut — used 1x — Shots 4→5 — keeps flow.\n9. Slow dolly-out + hold — used 1x — Shot 5 — clean resolve for end card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = HIGH DENSITY (speed ramp, shallow DOF, whip pan, digital zoom — 4 effects in 4s)\n0:04–0:06 = MEDIUM DENSITY (orbit, slow motion, bloom flash — 3 effects in 2s)\n0:06–0:10 = LOW DENSITY (handheld, match cut, dolly-out hold — calm landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Grab — the slowed walk-in and whip-pan punch to the fabric stop the scroll.\nAct 2 (0:04–0:06): Signature — the slow orbit shows the full fit, the moment people remember.\nAct 3 (0:06–0:10): Land — real social moment, then a calm hero hold that leaves room for the offer card."
+   },
+   {
+    "title": "Fabric macro → wear",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: texture macro\n• EFFECT: extreme macro + rack focus\n• Extreme close-up of the fabric of white linen shirt, classic point collar, long sleeves with buttoned cuffs, single patch chest pocket on the left chest, button placket, natural linen slub texture, relaxed fit; focus racks from soft to razor-sharp across the weave.\n• Camera: slow lateral slide, 100mm macro look, warm side light.\n• Exit: a gust of air lifts the fabric toward the lens.\n\nSHOT 2 (0:02–0:04) — Air and lightness\n• EFFECT: slow motion at approximately 25% speed + backlight\n• The garment hangs on a wooden hanger in a sunlit modern room; a breeze makes it float and ripple.\n• Camera: static, slightly low angle; sun flare behind the fabric.\n• Exit: fabric fills the frame (wipe transition).\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: fabric-wipe reveal\n• EFFECT: fabric wipe + reveal\n• As the fabric clears the frame, a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) is revealed already wearing it, with olive chino trousers, in a modern outdoor terrace in Riyadh's Diriyah area with mud-brick walls, late afternoon warm light.\n• Camera: medium shot, slow push-in. This is the SIGNATURE VISUAL EFFECT.\n• Exit: hard cut.\n\nSHOT 4 (0:06–0:08) — Movement check\n• EFFECT: tracking shot + natural speed\n• He walks and turns, the garment moves naturally and stays neat, no wrinkles, no sweat marks.\n• Camera: side tracking shot at walking pace.\n• Exit: speed ramp (acceleration) into the final frame.\n\nSHOT 5 (0:08–0:10) — Resolve\n• EFFECT: speed ramp (deceleration to stillness) + clean hold\n• Waist-up, he looks into the lens and gives a small nod; frame settles to still for the final second (top space kept for text overlay in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Extreme macro + rack focus — used 1x — Shot 1 — sells the fabric in the first second.\n2. Slow motion (~25%) — used 1x — Shot 2 — shows lightness and breathability.\n3. Backlight / sun flare — used 1x — Shot 2 — warm summer feel.\n4. Fabric wipe reveal — used 1x — Shots 2→3 — SIGNATURE: garment turns into the worn look.\n5. Push-in — used 1x — Shot 3 — focus on the wearer.\n6. Tracking shot — used 1x — Shot 4 — proves it moves well.\n7. Speed ramp (acceleration → deceleration) — used 1x — Shots 4→5 — energy into the ending.\n8. Clean hold — used 1x — Shot 5 — space for the offer card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = MEDIUM DENSITY (macro, rack focus, slow motion, backlight — 4 effects in 4s, calm pace)\n0:04–0:06 = HIGH DENSITY (fabric wipe, reveal, push-in — the signature moment)\n0:06–0:10 = LOW→MEDIUM DENSITY (tracking, speed ramp, hold — landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Curiosity — the texture macro and floating fabric make people look closer.\nAct 2 (0:04–0:06): Signature — the fabric wipe reveals the man wearing it.\nAct 3 (0:06–0:10): Proof and land — it moves well, stays neat, ends on a calm hold for the offer."
+   }
+  ],
+  "ad": {
+   "primary_text": "قميص كتان أبيض بجيب — للي يبي يرتاح… ويبين مرتب.\nكتان خفيف يتنفس، جيب صدر عملي، أكمام طويلة.\nبـ ١٥٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر.\nيشحن في نفس اليوم — اطلبه الحين من ريفرز ورلد.",
+   "headline": "قميص كتان أبيض بجيب بـ ١٥٩٫٥ ر.س",
+   "cta": "SHOP_NOW",
+   "link": "https://riversworld.net/products/قميص-كتان-رجالي-ابيض،-بقصة-مريحة-5"
+  }
+ },
+ {
+  "product": {
+   "key": "16_linen_white_short",
+   "n": 16,
+   "sku": "ES226-MSH1049-WHT",
+   "ar_name": "قميص كتان أبيض نص كم",
+   "short": "قميص الكتان",
+   "en": "White Linen Short-Sleeve Shirt",
+   "price": 149.5,
+   "was": 299,
+   "pct": 50,
+   "cat": "linen",
+   "kind": "top",
+   "slug": "قميص-كتان-رجالي-ابيض،-بقصة-عادية-4",
+   "lock": "white linen shirt, classic point collar, short sleeves, single patch chest pocket on the left chest, button placket, natural linen slub texture, regular fit",
+   "pair": "olive chino trousers",
+   "feats": [
+    "كتان يتنفس",
+    "نص كم للحر",
+    "جيب صدر",
+    "قصة عادية مرتبة"
+   ],
+   "reasons": [
+    "نص كم يبرّد عليك",
+    "كتان طبيعي خفيف",
+    "جيب صدر عملي",
+    "قصة عادية مو واسعة",
+    "يركب مع الشورت والبنطلون"
+   ],
+   "identity": "للطلعات الحارة… بشكل مرتب",
+   "bad": "تيشيرت عادي",
+   "pain": "شكل كاجوال زيادة، تعرّق، وما يناسب كل مكان",
+   "scene": "a sunny modern beach club lounge on the Red Sea coast, white umbrellas, turquoise water softly blurred"
+  },
+  "statics": [
+   {
+    "id": "04",
+    "slug": "checklist_rail",
+    "archetype": "04 checklist_rail_portrait (identity)",
+    "headline": "مصمم للطلعات الحارة… بشكل مرتب",
+    "rail": [
+     "كتان يتنفس",
+     "نص كم للحر",
+     "جيب صدر",
+     "قصة عادية مرتبة"
+    ],
+    "pill": "١٤٩٫٥ ر.س · تخفيضات حتى ٧٠٪",
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Lifestyle photo, a sunny modern beach club lounge on the Red Sea coast, white umbrellas, turquoise water softly blurred. a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing), standing confidently on the LEFT half of the frame, three-quarter body, wearing the product from the reference images, IDENTICAL: white linen shirt, classic point collar, short sleeves, single patch chest pocket on the left chest, button placket, natural linen slub texture, regular fit, with olive chino trousers. The garment is large and sharp. The RIGHT 40% of the frame is softly blurred background (space for a checklist). Natural cinematic grade. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "05",
+    "slug": "before_after",
+    "archetype": "05 before_after (comparison)",
+    "label_left": "تيشيرت عادي",
+    "label_right": "قميص الكتان",
+    "band": "شكل كاجوال زيادة، تعرّق، وما يناسب كل مكان… مع قميص الكتان تنساها",
+    "strip": "١٤٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Before/after split photo with a clean vertical divider in the middle, a sunny modern beach club lounge on the Red Sea coast, white umbrellas, turquoise water softly blurred. The same a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) on both sides, waist-up. LEFT side (before): wearing a cheap, wrinkled, faded generic shirt that looks uncomfortable, unimpressed expression, slightly duller light. RIGHT side (after): wearing the product from the reference images, IDENTICAL: white linen shirt, classic point collar, short sleeves, single patch chest pocket on the left chest, button placket, natural linen slub texture, regular fit, with olive chino trousers, crisp, confident relaxed smile, warmer light. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "09",
+    "slug": "five_reasons",
+    "archetype": "09 five_numbered (mechanism)",
+    "headline": "٥ أسباب تخلي قميص الكتان أول قطعة تلبسها",
+    "boxes": [
+     "نص كم يبرّد عليك",
+     "كتان طبيعي خفيف",
+     "جيب صدر عملي",
+     "قصة عادية مو واسعة",
+     "يركب مع الشورت والبنطلون"
+    ],
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Clean e-commerce flat-lay on a cream (#F3F1EC) background: the product from the reference images, IDENTICAL: white linen shirt, classic point collar, short sleeves, single patch chest pocket on the left chest, button placket, natural linen slub texture, regular fit, neatly laid flat (or folded with the collar visible) in the CENTER, filling about 45% of the frame, soft natural shadow, fabric texture clearly visible. Generous empty cream space around it on both sides for 5 numbered callout boxes. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "11",
+    "slug": "price_integrity",
+    "archetype": "11 price_integrity (offer)",
+    "headline": "تخفيضات حتى ٧٠٪… وما نزّلنا شي من الجودة",
+    "icons": [
+     "كتان يتنفس",
+     "نص كم للحر",
+     "جيب صدر",
+     "قصة عادية مرتبة"
+    ],
+    "price": "١٤٩٫٥ ر.س",
+    "redbar": "تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Premium product photo on a cream (#F3F1EC) seamless background: the product from the reference images, IDENTICAL: white linen shirt, classic point collar, short sleeves, single patch chest pocket on the left chest, button placket, natural linen slub texture, regular fit, shown large on an invisible mannequin (ghost mannequin), centered slightly high, filling about 55% of the frame, soft studio light, crisp fabric detail. Empty cream space below for four small icons and a price line. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   }
+  ],
+  "videos": [
+   {
+    "title": "Lifestyle hero",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: product in motion\n• EFFECT: speed ramp (deceleration) + shallow depth of field\n• a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) walks toward camera through a sunny modern beach club lounge on the Red Sea coast, white umbrellas, turquoise water softly blurred, wearing white linen shirt, classic point collar, short sleeves, single patch chest pocket on the left chest, button placket, natural linen slub texture, regular fit, with olive chino trousers.\n• Camera: low-angle tracking shot moving backward, 35mm look; walk starts at normal speed and decelerates to approximately 30% speed as he looks into the lens.\n• Exit: a light breeze moves the fabric as the shot holds, then a whip pan right.\n\nSHOT 2 (0:02–0:04) — Detail punch-in\n• EFFECT: whip pan (motion-blur smear) entry + digital zoom (scale-in)\n• Arrives from the whip-pan blur onto a tight close-up of the collar and chest emblem; fabric texture fills the frame.\n• Camera: static macro, slow push-in of about 10% over 2 seconds.\n• Exit: hard cut on his hand adjusting the collar.\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: 180° orbit\n• EFFECT: orbit (arc move) + slow motion at approximately 50% speed\n• Medium shot; the camera arcs 180° around him as he turns his head toward the light, showing the fit from front to side.\n• Warm rim light catches the fabric edge. This is the SIGNATURE VISUAL EFFECT.\n• Exit: light bloom flash (soft white) bridges to the next shot.\n\nSHOT 4 (0:06–0:08) — Social moment\n• EFFECT: handheld micro-shake + natural speed\n• He sits and laughs with two friends (men, modern Western clothing, no traditional clothing) at a table; the garment stays clearly visible and unwrinkled.\n• Camera: handheld medium-wide, eye level.\n• Exit: match cut on a hand reaching for a coffee cup.\n\nSHOT 5 (0:08–0:10) — Hero resolve\n• EFFECT: slow dolly-out + clean hold\n• Full three-quarter shot, he stands, looks at camera with a relaxed smile; background softly blurred.\n• Camera: slow dolly back, ending in a still frame for the final second (space at top for text overlay added in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Speed ramp (deceleration) — used 1x — Shot 1 — stops the scroll on the walk-in.\n2. Whip pan (motion-blur smear) — used 1x — Shots 1→2 — energetic bridge into detail.\n3. Digital zoom (scale-in) — used 1x — Shot 2 — pulls attention to fabric and emblem.\n4. 180° orbit (arc move) — used 1x — Shot 3 — SIGNATURE: shows the full fit.\n5. Slow motion (~50%) — used 1x — Shot 3 — luxury beat.\n6. Light bloom flash — used 1x — Shots 3→4 — soft transition.\n7. Handheld micro-shake — used 1x — Shot 4 — real, social feel.\n8. Match cut — used 1x — Shots 4→5 — keeps flow.\n9. Slow dolly-out + hold — used 1x — Shot 5 — clean resolve for end card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = HIGH DENSITY (speed ramp, shallow DOF, whip pan, digital zoom — 4 effects in 4s)\n0:04–0:06 = MEDIUM DENSITY (orbit, slow motion, bloom flash — 3 effects in 2s)\n0:06–0:10 = LOW DENSITY (handheld, match cut, dolly-out hold — calm landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Grab — the slowed walk-in and whip-pan punch to the fabric stop the scroll.\nAct 2 (0:04–0:06): Signature — the slow orbit shows the full fit, the moment people remember.\nAct 3 (0:06–0:10): Land — real social moment, then a calm hero hold that leaves room for the offer card."
+   },
+   {
+    "title": "Fabric macro → wear",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: texture macro\n• EFFECT: extreme macro + rack focus\n• Extreme close-up of the fabric of white linen shirt, classic point collar, short sleeves, single patch chest pocket on the left chest, button placket, natural linen slub texture, regular fit; focus racks from soft to razor-sharp across the weave.\n• Camera: slow lateral slide, 100mm macro look, warm side light.\n• Exit: a gust of air lifts the fabric toward the lens.\n\nSHOT 2 (0:02–0:04) — Air and lightness\n• EFFECT: slow motion at approximately 25% speed + backlight\n• The garment hangs on a wooden hanger in a sunlit modern room; a breeze makes it float and ripple.\n• Camera: static, slightly low angle; sun flare behind the fabric.\n• Exit: fabric fills the frame (wipe transition).\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: fabric-wipe reveal\n• EFFECT: fabric wipe + reveal\n• As the fabric clears the frame, a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) is revealed already wearing it, with olive chino trousers, in a sunny modern beach club lounge on the Red Sea coast, white umbrellas, turquoise water softly blurred.\n• Camera: medium shot, slow push-in. This is the SIGNATURE VISUAL EFFECT.\n• Exit: hard cut.\n\nSHOT 4 (0:06–0:08) — Movement check\n• EFFECT: tracking shot + natural speed\n• He walks and turns, the garment moves naturally and stays neat, no wrinkles, no sweat marks.\n• Camera: side tracking shot at walking pace.\n• Exit: speed ramp (acceleration) into the final frame.\n\nSHOT 5 (0:08–0:10) — Resolve\n• EFFECT: speed ramp (deceleration to stillness) + clean hold\n• Waist-up, he looks into the lens and gives a small nod; frame settles to still for the final second (top space kept for text overlay in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Extreme macro + rack focus — used 1x — Shot 1 — sells the fabric in the first second.\n2. Slow motion (~25%) — used 1x — Shot 2 — shows lightness and breathability.\n3. Backlight / sun flare — used 1x — Shot 2 — warm summer feel.\n4. Fabric wipe reveal — used 1x — Shots 2→3 — SIGNATURE: garment turns into the worn look.\n5. Push-in — used 1x — Shot 3 — focus on the wearer.\n6. Tracking shot — used 1x — Shot 4 — proves it moves well.\n7. Speed ramp (acceleration → deceleration) — used 1x — Shots 4→5 — energy into the ending.\n8. Clean hold — used 1x — Shot 5 — space for the offer card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = MEDIUM DENSITY (macro, rack focus, slow motion, backlight — 4 effects in 4s, calm pace)\n0:04–0:06 = HIGH DENSITY (fabric wipe, reveal, push-in — the signature moment)\n0:06–0:10 = LOW→MEDIUM DENSITY (tracking, speed ramp, hold — landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Curiosity — the texture macro and floating fabric make people look closer.\nAct 2 (0:04–0:06): Signature — the fabric wipe reveals the man wearing it.\nAct 3 (0:06–0:10): Proof and land — it moves well, stays neat, ends on a calm hold for the offer."
+   }
+  ],
+  "ad": {
+   "primary_text": "قميص كتان أبيض نص كم — للطلعات الحارة… بشكل مرتب.\nكتان يتنفس، نص كم للحر، جيب صدر.\nبـ ١٤٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر.\nيشحن في نفس اليوم — اطلبه الحين من ريفرز ورلد.",
+   "headline": "قميص كتان أبيض نص كم بـ ١٤٩٫٥ ر.س",
+   "cta": "SHOP_NOW",
+   "link": "https://riversworld.net/products/قميص-كتان-رجالي-ابيض،-بقصة-عادية-4"
+  }
+ },
+ {
+  "product": {
+   "key": "17_linen_beige_camp",
+   "n": 17,
+   "sku": "ES226-MSH1027-BEG",
+   "ar_name": "قميص كتان بيج ياقة مفتوحة",
+   "short": "قميص الكتان",
+   "en": "Beige Linen Camp-Collar Shirt",
+   "price": 149.5,
+   "was": 299,
+   "pct": 50,
+   "cat": "linen",
+   "kind": "top",
+   "slug": "قميص-كتان-رجالي-بيج،-بقصة-مريحة-4",
+   "lock": "beige/sand linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small tone-on-tone embroidered chest emblem, natural linen slub texture, relaxed fit",
+   "pair": "mid-blue straight jeans",
+   "feats": [
+    "كتان يتنفس",
+    "ياقة مفتوحة صيفية",
+    "نص كم",
+    "قصة مريحة"
+   ],
+   "reasons": [
+    "لون بيج هادي وفخم",
+    "ياقة مفتوحة تعطي شكل صيفي",
+    "كتان خفيف للحر",
+    "يركب مع الجينز والأبيض",
+    "قصة مريحة"
+   ],
+   "identity": "للي يحب الشكل الهادي… بلمسة صيفية",
+   "bad": "قميص عادي",
+   "pain": "شكل ممل، خامة ثقيلة، وحرارة",
+   "scene": "a stylish modern café in AlUla style setting with sandstone tones, soft warm light"
+  },
+  "statics": [
+   {
+    "id": "04",
+    "slug": "checklist_rail",
+    "archetype": "04 checklist_rail_portrait (identity)",
+    "headline": "مصمم للي يحب الشكل الهادي… بلمسة صيفية",
+    "rail": [
+     "كتان يتنفس",
+     "ياقة مفتوحة صيفية",
+     "نص كم",
+     "قصة مريحة"
+    ],
+    "pill": "١٤٩٫٥ ر.س · تخفيضات حتى ٧٠٪",
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Lifestyle photo, a stylish modern café in AlUla style setting with sandstone tones, soft warm light. a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing), standing confidently on the LEFT half of the frame, three-quarter body, wearing the product from the reference images, IDENTICAL: beige/sand linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small tone-on-tone embroidered chest emblem, natural linen slub texture, relaxed fit, with mid-blue straight jeans. The garment is large and sharp. The RIGHT 40% of the frame is softly blurred background (space for a checklist). Natural cinematic grade. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "05",
+    "slug": "before_after",
+    "archetype": "05 before_after (comparison)",
+    "label_left": "قميص عادي",
+    "label_right": "قميص الكتان",
+    "band": "شكل ممل، خامة ثقيلة، وحرارة… مع قميص الكتان تنساها",
+    "strip": "١٤٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Before/after split photo with a clean vertical divider in the middle, a stylish modern café in AlUla style setting with sandstone tones, soft warm light. The same a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) on both sides, waist-up. LEFT side (before): wearing a cheap, wrinkled, faded generic shirt that looks uncomfortable, unimpressed expression, slightly duller light. RIGHT side (after): wearing the product from the reference images, IDENTICAL: beige/sand linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small tone-on-tone embroidered chest emblem, natural linen slub texture, relaxed fit, with mid-blue straight jeans, crisp, confident relaxed smile, warmer light. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "09",
+    "slug": "five_reasons",
+    "archetype": "09 five_numbered (mechanism)",
+    "headline": "٥ أسباب تخلي قميص الكتان أول قطعة تلبسها",
+    "boxes": [
+     "لون بيج هادي وفخم",
+     "ياقة مفتوحة تعطي شكل صيفي",
+     "كتان خفيف للحر",
+     "يركب مع الجينز والأبيض",
+     "قصة مريحة"
+    ],
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Clean e-commerce flat-lay on a cream (#F3F1EC) background: the product from the reference images, IDENTICAL: beige/sand linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small tone-on-tone embroidered chest emblem, natural linen slub texture, relaxed fit, neatly laid flat (or folded with the collar visible) in the CENTER, filling about 45% of the frame, soft natural shadow, fabric texture clearly visible. Generous empty cream space around it on both sides for 5 numbered callout boxes. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "11",
+    "slug": "price_integrity",
+    "archetype": "11 price_integrity (offer)",
+    "headline": "تخفيضات حتى ٧٠٪… وما نزّلنا شي من الجودة",
+    "icons": [
+     "كتان يتنفس",
+     "ياقة مفتوحة صيفية",
+     "نص كم",
+     "قصة مريحة"
+    ],
+    "price": "١٤٩٫٥ ر.س",
+    "redbar": "تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Premium product photo on a cream (#F3F1EC) seamless background: the product from the reference images, IDENTICAL: beige/sand linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small tone-on-tone embroidered chest emblem, natural linen slub texture, relaxed fit, shown large on an invisible mannequin (ghost mannequin), centered slightly high, filling about 55% of the frame, soft studio light, crisp fabric detail. Empty cream space below for four small icons and a price line. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   }
+  ],
+  "videos": [
+   {
+    "title": "Lifestyle hero",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: product in motion\n• EFFECT: speed ramp (deceleration) + shallow depth of field\n• a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) walks toward camera through a stylish modern café in AlUla style setting with sandstone tones, soft warm light, wearing beige/sand linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small tone-on-tone embroidered chest emblem, natural linen slub texture, relaxed fit, with mid-blue straight jeans.\n• Camera: low-angle tracking shot moving backward, 35mm look; walk starts at normal speed and decelerates to approximately 30% speed as he looks into the lens.\n• Exit: a light breeze moves the fabric as the shot holds, then a whip pan right.\n\nSHOT 2 (0:02–0:04) — Detail punch-in\n• EFFECT: whip pan (motion-blur smear) entry + digital zoom (scale-in)\n• Arrives from the whip-pan blur onto a tight close-up of the collar and chest emblem; fabric texture fills the frame.\n• Camera: static macro, slow push-in of about 10% over 2 seconds.\n• Exit: hard cut on his hand adjusting the collar.\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: 180° orbit\n• EFFECT: orbit (arc move) + slow motion at approximately 50% speed\n• Medium shot; the camera arcs 180° around him as he turns his head toward the light, showing the fit from front to side.\n• Warm rim light catches the fabric edge. This is the SIGNATURE VISUAL EFFECT.\n• Exit: light bloom flash (soft white) bridges to the next shot.\n\nSHOT 4 (0:06–0:08) — Social moment\n• EFFECT: handheld micro-shake + natural speed\n• He sits and laughs with two friends (men, modern Western clothing, no traditional clothing) at a table; the garment stays clearly visible and unwrinkled.\n• Camera: handheld medium-wide, eye level.\n• Exit: match cut on a hand reaching for a coffee cup.\n\nSHOT 5 (0:08–0:10) — Hero resolve\n• EFFECT: slow dolly-out + clean hold\n• Full three-quarter shot, he stands, looks at camera with a relaxed smile; background softly blurred.\n• Camera: slow dolly back, ending in a still frame for the final second (space at top for text overlay added in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Speed ramp (deceleration) — used 1x — Shot 1 — stops the scroll on the walk-in.\n2. Whip pan (motion-blur smear) — used 1x — Shots 1→2 — energetic bridge into detail.\n3. Digital zoom (scale-in) — used 1x — Shot 2 — pulls attention to fabric and emblem.\n4. 180° orbit (arc move) — used 1x — Shot 3 — SIGNATURE: shows the full fit.\n5. Slow motion (~50%) — used 1x — Shot 3 — luxury beat.\n6. Light bloom flash — used 1x — Shots 3→4 — soft transition.\n7. Handheld micro-shake — used 1x — Shot 4 — real, social feel.\n8. Match cut — used 1x — Shots 4→5 — keeps flow.\n9. Slow dolly-out + hold — used 1x — Shot 5 — clean resolve for end card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = HIGH DENSITY (speed ramp, shallow DOF, whip pan, digital zoom — 4 effects in 4s)\n0:04–0:06 = MEDIUM DENSITY (orbit, slow motion, bloom flash — 3 effects in 2s)\n0:06–0:10 = LOW DENSITY (handheld, match cut, dolly-out hold — calm landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Grab — the slowed walk-in and whip-pan punch to the fabric stop the scroll.\nAct 2 (0:04–0:06): Signature — the slow orbit shows the full fit, the moment people remember.\nAct 3 (0:06–0:10): Land — real social moment, then a calm hero hold that leaves room for the offer card."
+   },
+   {
+    "title": "Fabric macro → wear",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: texture macro\n• EFFECT: extreme macro + rack focus\n• Extreme close-up of the fabric of beige/sand linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small tone-on-tone embroidered chest emblem, natural linen slub texture, relaxed fit; focus racks from soft to razor-sharp across the weave.\n• Camera: slow lateral slide, 100mm macro look, warm side light.\n• Exit: a gust of air lifts the fabric toward the lens.\n\nSHOT 2 (0:02–0:04) — Air and lightness\n• EFFECT: slow motion at approximately 25% speed + backlight\n• The garment hangs on a wooden hanger in a sunlit modern room; a breeze makes it float and ripple.\n• Camera: static, slightly low angle; sun flare behind the fabric.\n• Exit: fabric fills the frame (wipe transition).\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: fabric-wipe reveal\n• EFFECT: fabric wipe + reveal\n• As the fabric clears the frame, a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) is revealed already wearing it, with mid-blue straight jeans, in a stylish modern café in AlUla style setting with sandstone tones, soft warm light.\n• Camera: medium shot, slow push-in. This is the SIGNATURE VISUAL EFFECT.\n• Exit: hard cut.\n\nSHOT 4 (0:06–0:08) — Movement check\n• EFFECT: tracking shot + natural speed\n• He walks and turns, the garment moves naturally and stays neat, no wrinkles, no sweat marks.\n• Camera: side tracking shot at walking pace.\n• Exit: speed ramp (acceleration) into the final frame.\n\nSHOT 5 (0:08–0:10) — Resolve\n• EFFECT: speed ramp (deceleration to stillness) + clean hold\n• Waist-up, he looks into the lens and gives a small nod; frame settles to still for the final second (top space kept for text overlay in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Extreme macro + rack focus — used 1x — Shot 1 — sells the fabric in the first second.\n2. Slow motion (~25%) — used 1x — Shot 2 — shows lightness and breathability.\n3. Backlight / sun flare — used 1x — Shot 2 — warm summer feel.\n4. Fabric wipe reveal — used 1x — Shots 2→3 — SIGNATURE: garment turns into the worn look.\n5. Push-in — used 1x — Shot 3 — focus on the wearer.\n6. Tracking shot — used 1x — Shot 4 — proves it moves well.\n7. Speed ramp (acceleration → deceleration) — used 1x — Shots 4→5 — energy into the ending.\n8. Clean hold — used 1x — Shot 5 — space for the offer card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = MEDIUM DENSITY (macro, rack focus, slow motion, backlight — 4 effects in 4s, calm pace)\n0:04–0:06 = HIGH DENSITY (fabric wipe, reveal, push-in — the signature moment)\n0:06–0:10 = LOW→MEDIUM DENSITY (tracking, speed ramp, hold — landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Curiosity — the texture macro and floating fabric make people look closer.\nAct 2 (0:04–0:06): Signature — the fabric wipe reveals the man wearing it.\nAct 3 (0:06–0:10): Proof and land — it moves well, stays neat, ends on a calm hold for the offer."
+   }
+  ],
+  "ad": {
+   "primary_text": "قميص كتان بيج ياقة مفتوحة — للي يحب الشكل الهادي… بلمسة صيفية.\nكتان يتنفس، ياقة مفتوحة صيفية، نص كم.\nبـ ١٤٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر.\nيشحن في نفس اليوم — اطلبه الحين من ريفرز ورلد.",
+   "headline": "قميص كتان بيج ياقة مفتوحة بـ ١٤٩٫٥ ر.س",
+   "cta": "SHOP_NOW",
+   "link": "https://riversworld.net/products/قميص-كتان-رجالي-بيج،-بقصة-مريحة-4"
+  }
+ },
+ {
+  "product": {
+   "key": "18_gab_icewhite",
+   "n": 18,
+   "sku": "ES226-MPA1029-SNW",
+   "ar_name": "بنطلون جبردين خفيف ثلجي",
+   "short": "البنطلون الثلجي",
+   "en": "Ice-White Lightweight Gabardine Trousers",
+   "price": 149.5,
+   "was": 299,
+   "pct": 50,
+   "cat": "trousers",
+   "kind": "bottom",
+   "slug": "بنطلون-جبردين-خفيف-رجالي-ثلجي،-بقصة-مستقيمة",
+   "lock": "ice-white lightweight gabardine chino trousers, button and zip fly, belt loops, slanted side pockets, straight leg, clean flat front",
+   "pair": "a beige t-shirt and white sneakers",
+   "feats": [
+    "جبردين خفيف للصيف",
+    "لون ثلجي نظيف",
+    "قصة مستقيمة",
+    "يركب مع كل الألوان"
+   ],
+   "reasons": [
+    "خفيف ويبرّد عليك",
+    "أبيض ثلجي يرفع أي لبسة",
+    "قصة مستقيمة مرتبة",
+    "يركب مع البيج والكحلي والأسود",
+    "مناسب للعشاء والطلعات"
+   ],
+   "identity": "البنطلون اللي يرفع مستوى أي لبسة",
+   "bad": "جينز ثقيل",
+   "pain": "حرارة، ثقل، وشكل مكرر",
+   "scene": "an upscale modern restaurant terrace in Riyadh at dusk, warm string lights, softly blurred"
+  },
+  "statics": [
+   {
+    "id": "04",
+    "slug": "checklist_rail",
+    "archetype": "04 checklist_rail_portrait (identity)",
+    "headline": "مصمم البنطلون اللي يرفع مستوى أي لبسة",
+    "rail": [
+     "جبردين خفيف للصيف",
+     "لون ثلجي نظيف",
+     "قصة مستقيمة",
+     "يركب مع كل الألوان"
+    ],
+    "pill": "١٤٩٫٥ ر.س · تخفيضات حتى ٧٠٪",
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Lifestyle photo, an upscale modern restaurant terrace in Riyadh at dusk, warm string lights, softly blurred. a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing), standing confidently on the LEFT half of the frame, three-quarter body, wearing the product from the reference images, IDENTICAL: ice-white lightweight gabardine chino trousers, button and zip fly, belt loops, slanted side pockets, straight leg, clean flat front, with a beige t-shirt and white sneakers. The garment is large and sharp. The RIGHT 40% of the frame is softly blurred background (space for a checklist). Natural cinematic grade. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "05",
+    "slug": "before_after",
+    "archetype": "05 before_after (comparison)",
+    "label_left": "جينز ثقيل",
+    "label_right": "البنطلون الثلجي",
+    "band": "حرارة، ثقل، وشكل مكرر… مع البنطلون الثلجي تنساها",
+    "strip": "١٤٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Before/after split photo with a clean vertical divider in the middle, an upscale modern restaurant terrace in Riyadh at dusk, warm string lights, softly blurred. The same a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) on both sides, waist-up. LEFT side (before): wearing a cheap, wrinkled, faded generic pair of trousers that looks uncomfortable, unimpressed expression, slightly duller light. RIGHT side (after): wearing the product from the reference images, IDENTICAL: ice-white lightweight gabardine chino trousers, button and zip fly, belt loops, slanted side pockets, straight leg, clean flat front, with a beige t-shirt and white sneakers, crisp, confident relaxed smile, warmer light. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "09",
+    "slug": "five_reasons",
+    "archetype": "09 five_numbered (mechanism)",
+    "headline": "٥ أسباب تخلي البنطلون الثلجي أول قطعة تلبسها",
+    "boxes": [
+     "خفيف ويبرّد عليك",
+     "أبيض ثلجي يرفع أي لبسة",
+     "قصة مستقيمة مرتبة",
+     "يركب مع البيج والكحلي والأسود",
+     "مناسب للعشاء والطلعات"
+    ],
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Clean e-commerce flat-lay on a cream (#F3F1EC) background: the product from the reference images, IDENTICAL: ice-white lightweight gabardine chino trousers, button and zip fly, belt loops, slanted side pockets, straight leg, clean flat front, neatly laid flat (or folded with the collar visible) in the CENTER, filling about 45% of the frame, soft natural shadow, fabric texture clearly visible. Generous empty cream space around it on both sides for 5 numbered callout boxes. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "11",
+    "slug": "price_integrity",
+    "archetype": "11 price_integrity (offer)",
+    "headline": "تخفيضات حتى ٧٠٪… وما نزّلنا شي من الجودة",
+    "icons": [
+     "جبردين خفيف للصيف",
+     "لون ثلجي نظيف",
+     "قصة مستقيمة",
+     "يركب مع كل الألوان"
+    ],
+    "price": "١٤٩٫٥ ر.س",
+    "redbar": "تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Premium product photo on a cream (#F3F1EC) seamless background: the product from the reference images, IDENTICAL: ice-white lightweight gabardine chino trousers, button and zip fly, belt loops, slanted side pockets, straight leg, clean flat front, shown large on an invisible mannequin (ghost mannequin), centered slightly high, filling about 55% of the frame, soft studio light, crisp fabric detail. Empty cream space below for four small icons and a price line. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   }
+  ],
+  "videos": [
+   {
+    "title": "Lifestyle hero",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: product in motion\n• EFFECT: speed ramp (deceleration) + shallow depth of field\n• a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) walks toward camera through an upscale modern restaurant terrace in Riyadh at dusk, warm string lights, softly blurred, wearing ice-white lightweight gabardine chino trousers, button and zip fly, belt loops, slanted side pockets, straight leg, clean flat front, with a beige t-shirt and white sneakers.\n• Camera: low-angle tracking shot moving backward, 35mm look; walk starts at normal speed and decelerates to approximately 30% speed as he looks into the lens.\n• Exit: a light breeze moves the fabric as the shot holds, then a whip pan right.\n\nSHOT 2 (0:02–0:04) — Detail punch-in\n• EFFECT: whip pan (motion-blur smear) entry + digital zoom (scale-in)\n• Arrives from the whip-pan blur onto a tight close-up of the waistband and pocket; fabric texture fills the frame.\n• Camera: static macro, slow push-in of about 10% over 2 seconds.\n• Exit: hard cut on his hand adjusting the waist.\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: 180° orbit\n• EFFECT: orbit (arc move) + slow motion at approximately 50% speed\n• Medium shot; the camera arcs 180° around him as he turns his head toward the light, showing the fit from front to side.\n• Warm rim light catches the fabric edge. This is the SIGNATURE VISUAL EFFECT.\n• Exit: light bloom flash (soft white) bridges to the next shot.\n\nSHOT 4 (0:06–0:08) — Social moment\n• EFFECT: handheld micro-shake + natural speed\n• He sits and laughs with two friends (men, modern Western clothing, no traditional clothing) at a table; the garment stays clearly visible and unwrinkled.\n• Camera: handheld medium-wide, eye level.\n• Exit: match cut on a hand reaching for a coffee cup.\n\nSHOT 5 (0:08–0:10) — Hero resolve\n• EFFECT: slow dolly-out + clean hold\n• Full three-quarter shot, he stands, looks at camera with a relaxed smile; background softly blurred.\n• Camera: slow dolly back, ending in a still frame for the final second (space at top for text overlay added in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Speed ramp (deceleration) — used 1x — Shot 1 — stops the scroll on the walk-in.\n2. Whip pan (motion-blur smear) — used 1x — Shots 1→2 — energetic bridge into detail.\n3. Digital zoom (scale-in) — used 1x — Shot 2 — pulls attention to fabric and emblem.\n4. 180° orbit (arc move) — used 1x — Shot 3 — SIGNATURE: shows the full fit.\n5. Slow motion (~50%) — used 1x — Shot 3 — luxury beat.\n6. Light bloom flash — used 1x — Shots 3→4 — soft transition.\n7. Handheld micro-shake — used 1x — Shot 4 — real, social feel.\n8. Match cut — used 1x — Shots 4→5 — keeps flow.\n9. Slow dolly-out + hold — used 1x — Shot 5 — clean resolve for end card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = HIGH DENSITY (speed ramp, shallow DOF, whip pan, digital zoom — 4 effects in 4s)\n0:04–0:06 = MEDIUM DENSITY (orbit, slow motion, bloom flash — 3 effects in 2s)\n0:06–0:10 = LOW DENSITY (handheld, match cut, dolly-out hold — calm landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Grab — the slowed walk-in and whip-pan punch to the fabric stop the scroll.\nAct 2 (0:04–0:06): Signature — the slow orbit shows the full fit, the moment people remember.\nAct 3 (0:06–0:10): Land — real social moment, then a calm hero hold that leaves room for the offer card."
+   },
+   {
+    "title": "Fabric macro → wear",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: texture macro\n• EFFECT: extreme macro + rack focus\n• Extreme close-up of the fabric of ice-white lightweight gabardine chino trousers, button and zip fly, belt loops, slanted side pockets, straight leg, clean flat front; focus racks from soft to razor-sharp across the weave.\n• Camera: slow lateral slide, 100mm macro look, warm side light.\n• Exit: a gust of air lifts the fabric toward the lens.\n\nSHOT 2 (0:02–0:04) — Air and lightness\n• EFFECT: slow motion at approximately 25% speed + backlight\n• The garment hangs on a wooden hanger in a sunlit modern room; a breeze makes it float and ripple.\n• Camera: static, slightly low angle; sun flare behind the fabric.\n• Exit: fabric fills the frame (wipe transition).\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: fabric-wipe reveal\n• EFFECT: fabric wipe + reveal\n• As the fabric clears the frame, a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) is revealed already wearing it, with a beige t-shirt and white sneakers, in an upscale modern restaurant terrace in Riyadh at dusk, warm string lights, softly blurred.\n• Camera: medium shot, slow push-in. This is the SIGNATURE VISUAL EFFECT.\n• Exit: hard cut.\n\nSHOT 4 (0:06–0:08) — Movement check\n• EFFECT: tracking shot + natural speed\n• He walks and turns, the garment moves naturally and stays neat, no wrinkles, no sweat marks.\n• Camera: side tracking shot at walking pace.\n• Exit: speed ramp (acceleration) into the final frame.\n\nSHOT 5 (0:08–0:10) — Resolve\n• EFFECT: speed ramp (deceleration to stillness) + clean hold\n• Waist-up, he looks into the lens and gives a small nod; frame settles to still for the final second (top space kept for text overlay in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Extreme macro + rack focus — used 1x — Shot 1 — sells the fabric in the first second.\n2. Slow motion (~25%) — used 1x — Shot 2 — shows lightness and breathability.\n3. Backlight / sun flare — used 1x — Shot 2 — warm summer feel.\n4. Fabric wipe reveal — used 1x — Shots 2→3 — SIGNATURE: garment turns into the worn look.\n5. Push-in — used 1x — Shot 3 — focus on the wearer.\n6. Tracking shot — used 1x — Shot 4 — proves it moves well.\n7. Speed ramp (acceleration → deceleration) — used 1x — Shots 4→5 — energy into the ending.\n8. Clean hold — used 1x — Shot 5 — space for the offer card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = MEDIUM DENSITY (macro, rack focus, slow motion, backlight — 4 effects in 4s, calm pace)\n0:04–0:06 = HIGH DENSITY (fabric wipe, reveal, push-in — the signature moment)\n0:06–0:10 = LOW→MEDIUM DENSITY (tracking, speed ramp, hold — landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Curiosity — the texture macro and floating fabric make people look closer.\nAct 2 (0:04–0:06): Signature — the fabric wipe reveals the man wearing it.\nAct 3 (0:06–0:10): Proof and land — it moves well, stays neat, ends on a calm hold for the offer."
+   }
+  ],
+  "ad": {
+   "primary_text": "بنطلون جبردين خفيف ثلجي — البنطلون اللي يرفع مستوى أي لبسة.\nجبردين خفيف للصيف، لون ثلجي نظيف، قصة مستقيمة.\nبـ ١٤٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر.\nيشحن في نفس اليوم — اطلبه الحين من ريفرز ورلد.",
+   "headline": "بنطلون جبردين خفيف ثلجي بـ ١٤٩٫٥ ر.س",
+   "cta": "SHOP_NOW",
+   "link": "https://riversworld.net/products/بنطلون-جبردين-خفيف-رجالي-ثلجي،-بقصة-مستقيمة"
+  }
+ },
+ {
+  "product": {
+   "key": "19_linen_navy_band",
+   "n": 19,
+   "sku": "EMN1S26-SH171-3",
+   "ar_name": "قميص كتان كحلي ياقة صينية",
+   "short": "قميص الكتان الكحلي",
+   "en": "Navy Linen Band-Collar Shirt",
+   "price": 127.6,
+   "was": 319,
+   "pct": 60,
+   "cat": "linen",
+   "kind": "top",
+   "slug": "قميص-كتان-رجالي-كحلي،-بقصة-مريحة",
+   "lock": "dark navy linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, small blue embroidered chest emblem, natural linen slub texture, relaxed fit",
+   "pair": "beige chino trousers",
+   "feats": [
+    "كتان يتنفس",
+    "ياقة صينية",
+    "أكمام طويلة",
+    "كحلي يركب مع كل شي"
+   ],
+   "reasons": [
+    "كحلي فخم ما يبين فيه التعب",
+    "ياقة صينية بشكل عصري",
+    "كتان طبيعي للحر",
+    "يركب مع البيج والأبيض",
+    "قصة مريحة"
+   ],
+   "identity": "الكحلي… لون الواثقين",
+   "bad": "قميص قطن عادي",
+   "pain": "حرارة، تعرّق، وشكل عادي",
+   "scene": "a modern Riyadh rooftop at blue hour, city lights softly blurred, cool evening tones"
+  },
+  "statics": [
+   {
+    "id": "04",
+    "slug": "checklist_rail",
+    "archetype": "04 checklist_rail_portrait (identity)",
+    "headline": "مصمم الكحلي… لون الواثقين",
+    "rail": [
+     "كتان يتنفس",
+     "ياقة صينية",
+     "أكمام طويلة",
+     "كحلي يركب مع كل شي"
+    ],
+    "pill": "١٢٧٫٦ ر.س · تخفيضات حتى ٧٠٪",
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Lifestyle photo, a modern Riyadh rooftop at blue hour, city lights softly blurred, cool evening tones. a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing), standing confidently on the LEFT half of the frame, three-quarter body, wearing the product from the reference images, IDENTICAL: dark navy linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, small blue embroidered chest emblem, natural linen slub texture, relaxed fit, with beige chino trousers. The garment is large and sharp. The RIGHT 40% of the frame is softly blurred background (space for a checklist). Natural cinematic grade. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "05",
+    "slug": "before_after",
+    "archetype": "05 before_after (comparison)",
+    "label_left": "قميص قطن عادي",
+    "label_right": "قميص الكتان الكحلي",
+    "band": "حرارة، تعرّق، وشكل عادي… مع قميص الكتان الكحلي تنساها",
+    "strip": "١٢٧٫٦ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Before/after split photo with a clean vertical divider in the middle, a modern Riyadh rooftop at blue hour, city lights softly blurred, cool evening tones. The same a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) on both sides, waist-up. LEFT side (before): wearing a cheap, wrinkled, faded generic shirt that looks uncomfortable, unimpressed expression, slightly duller light. RIGHT side (after): wearing the product from the reference images, IDENTICAL: dark navy linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, small blue embroidered chest emblem, natural linen slub texture, relaxed fit, with beige chino trousers, crisp, confident relaxed smile, warmer light. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "09",
+    "slug": "five_reasons",
+    "archetype": "09 five_numbered (mechanism)",
+    "headline": "٥ أسباب تخلي قميص الكتان الكحلي أول قطعة تلبسها",
+    "boxes": [
+     "كحلي فخم ما يبين فيه التعب",
+     "ياقة صينية بشكل عصري",
+     "كتان طبيعي للحر",
+     "يركب مع البيج والأبيض",
+     "قصة مريحة"
+    ],
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Clean e-commerce flat-lay on a cream (#F3F1EC) background: the product from the reference images, IDENTICAL: dark navy linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, small blue embroidered chest emblem, natural linen slub texture, relaxed fit, neatly laid flat (or folded with the collar visible) in the CENTER, filling about 45% of the frame, soft natural shadow, fabric texture clearly visible. Generous empty cream space around it on both sides for 5 numbered callout boxes. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "11",
+    "slug": "price_integrity",
+    "archetype": "11 price_integrity (offer)",
+    "headline": "تخفيضات حتى ٧٠٪… وما نزّلنا شي من الجودة",
+    "icons": [
+     "كتان يتنفس",
+     "ياقة صينية",
+     "أكمام طويلة",
+     "كحلي يركب مع كل شي"
+    ],
+    "price": "١٢٧٫٦ ر.س",
+    "redbar": "تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Premium product photo on a cream (#F3F1EC) seamless background: the product from the reference images, IDENTICAL: dark navy linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, small blue embroidered chest emblem, natural linen slub texture, relaxed fit, shown large on an invisible mannequin (ghost mannequin), centered slightly high, filling about 55% of the frame, soft studio light, crisp fabric detail. Empty cream space below for four small icons and a price line. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   }
+  ],
+  "videos": [
+   {
+    "title": "Lifestyle hero",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: product in motion\n• EFFECT: speed ramp (deceleration) + shallow depth of field\n• a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) walks toward camera through a modern Riyadh rooftop at blue hour, city lights softly blurred, cool evening tones, wearing dark navy linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, small blue embroidered chest emblem, natural linen slub texture, relaxed fit, with beige chino trousers.\n• Camera: low-angle tracking shot moving backward, 35mm look; walk starts at normal speed and decelerates to approximately 30% speed as he looks into the lens.\n• Exit: a light breeze moves the fabric as the shot holds, then a whip pan right.\n\nSHOT 2 (0:02–0:04) — Detail punch-in\n• EFFECT: whip pan (motion-blur smear) entry + digital zoom (scale-in)\n• Arrives from the whip-pan blur onto a tight close-up of the collar and chest emblem; fabric texture fills the frame.\n• Camera: static macro, slow push-in of about 10% over 2 seconds.\n• Exit: hard cut on his hand adjusting the collar.\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: 180° orbit\n• EFFECT: orbit (arc move) + slow motion at approximately 50% speed\n• Medium shot; the camera arcs 180° around him as he turns his head toward the light, showing the fit from front to side.\n• Warm rim light catches the fabric edge. This is the SIGNATURE VISUAL EFFECT.\n• Exit: light bloom flash (soft white) bridges to the next shot.\n\nSHOT 4 (0:06–0:08) — Social moment\n• EFFECT: handheld micro-shake + natural speed\n• He sits and laughs with two friends (men, modern Western clothing, no traditional clothing) at a table; the garment stays clearly visible and unwrinkled.\n• Camera: handheld medium-wide, eye level.\n• Exit: match cut on a hand reaching for a coffee cup.\n\nSHOT 5 (0:08–0:10) — Hero resolve\n• EFFECT: slow dolly-out + clean hold\n• Full three-quarter shot, he stands, looks at camera with a relaxed smile; background softly blurred.\n• Camera: slow dolly back, ending in a still frame for the final second (space at top for text overlay added in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Speed ramp (deceleration) — used 1x — Shot 1 — stops the scroll on the walk-in.\n2. Whip pan (motion-blur smear) — used 1x — Shots 1→2 — energetic bridge into detail.\n3. Digital zoom (scale-in) — used 1x — Shot 2 — pulls attention to fabric and emblem.\n4. 180° orbit (arc move) — used 1x — Shot 3 — SIGNATURE: shows the full fit.\n5. Slow motion (~50%) — used 1x — Shot 3 — luxury beat.\n6. Light bloom flash — used 1x — Shots 3→4 — soft transition.\n7. Handheld micro-shake — used 1x — Shot 4 — real, social feel.\n8. Match cut — used 1x — Shots 4→5 — keeps flow.\n9. Slow dolly-out + hold — used 1x — Shot 5 — clean resolve for end card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = HIGH DENSITY (speed ramp, shallow DOF, whip pan, digital zoom — 4 effects in 4s)\n0:04–0:06 = MEDIUM DENSITY (orbit, slow motion, bloom flash — 3 effects in 2s)\n0:06–0:10 = LOW DENSITY (handheld, match cut, dolly-out hold — calm landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Grab — the slowed walk-in and whip-pan punch to the fabric stop the scroll.\nAct 2 (0:04–0:06): Signature — the slow orbit shows the full fit, the moment people remember.\nAct 3 (0:06–0:10): Land — real social moment, then a calm hero hold that leaves room for the offer card."
+   },
+   {
+    "title": "Fabric macro → wear",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: texture macro\n• EFFECT: extreme macro + rack focus\n• Extreme close-up of the fabric of dark navy linen shirt, band (mandarin) collar with no lapels, long sleeves, full button placket, small blue embroidered chest emblem, natural linen slub texture, relaxed fit; focus racks from soft to razor-sharp across the weave.\n• Camera: slow lateral slide, 100mm macro look, warm side light.\n• Exit: a gust of air lifts the fabric toward the lens.\n\nSHOT 2 (0:02–0:04) — Air and lightness\n• EFFECT: slow motion at approximately 25% speed + backlight\n• The garment hangs on a wooden hanger in a sunlit modern room; a breeze makes it float and ripple.\n• Camera: static, slightly low angle; sun flare behind the fabric.\n• Exit: fabric fills the frame (wipe transition).\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: fabric-wipe reveal\n• EFFECT: fabric wipe + reveal\n• As the fabric clears the frame, a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) is revealed already wearing it, with beige chino trousers, in a modern Riyadh rooftop at blue hour, city lights softly blurred, cool evening tones.\n• Camera: medium shot, slow push-in. This is the SIGNATURE VISUAL EFFECT.\n• Exit: hard cut.\n\nSHOT 4 (0:06–0:08) — Movement check\n• EFFECT: tracking shot + natural speed\n• He walks and turns, the garment moves naturally and stays neat, no wrinkles, no sweat marks.\n• Camera: side tracking shot at walking pace.\n• Exit: speed ramp (acceleration) into the final frame.\n\nSHOT 5 (0:08–0:10) — Resolve\n• EFFECT: speed ramp (deceleration to stillness) + clean hold\n• Waist-up, he looks into the lens and gives a small nod; frame settles to still for the final second (top space kept for text overlay in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Extreme macro + rack focus — used 1x — Shot 1 — sells the fabric in the first second.\n2. Slow motion (~25%) — used 1x — Shot 2 — shows lightness and breathability.\n3. Backlight / sun flare — used 1x — Shot 2 — warm summer feel.\n4. Fabric wipe reveal — used 1x — Shots 2→3 — SIGNATURE: garment turns into the worn look.\n5. Push-in — used 1x — Shot 3 — focus on the wearer.\n6. Tracking shot — used 1x — Shot 4 — proves it moves well.\n7. Speed ramp (acceleration → deceleration) — used 1x — Shots 4→5 — energy into the ending.\n8. Clean hold — used 1x — Shot 5 — space for the offer card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = MEDIUM DENSITY (macro, rack focus, slow motion, backlight — 4 effects in 4s, calm pace)\n0:04–0:06 = HIGH DENSITY (fabric wipe, reveal, push-in — the signature moment)\n0:06–0:10 = LOW→MEDIUM DENSITY (tracking, speed ramp, hold — landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Curiosity — the texture macro and floating fabric make people look closer.\nAct 2 (0:04–0:06): Signature — the fabric wipe reveals the man wearing it.\nAct 3 (0:06–0:10): Proof and land — it moves well, stays neat, ends on a calm hold for the offer."
+   }
+  ],
+  "ad": {
+   "primary_text": "قميص كتان كحلي ياقة صينية — الكحلي… لون الواثقين.\nكتان يتنفس، ياقة صينية، أكمام طويلة.\nبـ ١٢٧٫٦ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر.\nيشحن في نفس اليوم — اطلبه الحين من ريفرز ورلد.",
+   "headline": "قميص كتان كحلي ياقة صينية بـ ١٢٧٫٦ ر.س",
+   "cta": "SHOP_NOW",
+   "link": "https://riversworld.net/products/قميص-كتان-رجالي-كحلي،-بقصة-مريحة"
+  }
+ },
+ {
+  "product": {
+   "key": "20_linen_navy_camp",
+   "n": 20,
+   "sku": "EMN1S26-SH127-3",
+   "ar_name": "قميص كتان كحلي ياقة مفتوحة",
+   "short": "قميص الكتان الكحلي",
+   "en": "Navy Linen Camp-Collar Shirt",
+   "price": 119.6,
+   "was": 299,
+   "pct": 60,
+   "cat": "linen",
+   "kind": "top",
+   "slug": "قميص-كتان-رجالي-كحلي،-بقصة-مريحة-2",
+   "lock": "dark navy linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small dark embroidered chest emblem, natural linen slub texture, relaxed fit",
+   "pair": "beige chino trousers",
+   "feats": [
+    "كتان يتنفس",
+    "ياقة مفتوحة",
+    "نص كم",
+    "قصة مريحة"
+   ],
+   "reasons": [
+    "نص كم للحر",
+    "ياقة مفتوحة بشكل صيفي",
+    "كحلي يركب مع الفاتح",
+    "كتان خفيف",
+    "قصة مريحة"
+   ],
+   "identity": "للطلعات الصيفية… بشكل أنيق",
+   "bad": "تيشيرت عادي",
+   "pain": "شكل كاجوال زيادة، وحرارة",
+   "scene": "a modern marina boardwalk in Jeddah at late afternoon, yachts softly blurred, warm light"
+  },
+  "statics": [
+   {
+    "id": "04",
+    "slug": "checklist_rail",
+    "archetype": "04 checklist_rail_portrait (identity)",
+    "headline": "مصمم للطلعات الصيفية… بشكل أنيق",
+    "rail": [
+     "كتان يتنفس",
+     "ياقة مفتوحة",
+     "نص كم",
+     "قصة مريحة"
+    ],
+    "pill": "١١٩٫٦ ر.س · تخفيضات حتى ٧٠٪",
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Lifestyle photo, a modern marina boardwalk in Jeddah at late afternoon, yachts softly blurred, warm light. a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing), standing confidently on the LEFT half of the frame, three-quarter body, wearing the product from the reference images, IDENTICAL: dark navy linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small dark embroidered chest emblem, natural linen slub texture, relaxed fit, with beige chino trousers. The garment is large and sharp. The RIGHT 40% of the frame is softly blurred background (space for a checklist). Natural cinematic grade. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "05",
+    "slug": "before_after",
+    "archetype": "05 before_after (comparison)",
+    "label_left": "تيشيرت عادي",
+    "label_right": "قميص الكتان الكحلي",
+    "band": "شكل كاجوال زيادة، وحرارة… مع قميص الكتان الكحلي تنساها",
+    "strip": "١١٩٫٦ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Before/after split photo with a clean vertical divider in the middle, a modern marina boardwalk in Jeddah at late afternoon, yachts softly blurred, warm light. The same a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) on both sides, waist-up. LEFT side (before): wearing a cheap, wrinkled, faded generic shirt that looks uncomfortable, unimpressed expression, slightly duller light. RIGHT side (after): wearing the product from the reference images, IDENTICAL: dark navy linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small dark embroidered chest emblem, natural linen slub texture, relaxed fit, with beige chino trousers, crisp, confident relaxed smile, warmer light. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "09",
+    "slug": "five_reasons",
+    "archetype": "09 five_numbered (mechanism)",
+    "headline": "٥ أسباب تخلي قميص الكتان الكحلي أول قطعة تلبسها",
+    "boxes": [
+     "نص كم للحر",
+     "ياقة مفتوحة بشكل صيفي",
+     "كحلي يركب مع الفاتح",
+     "كتان خفيف",
+     "قصة مريحة"
+    ],
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Clean e-commerce flat-lay on a cream (#F3F1EC) background: the product from the reference images, IDENTICAL: dark navy linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small dark embroidered chest emblem, natural linen slub texture, relaxed fit, neatly laid flat (or folded with the collar visible) in the CENTER, filling about 45% of the frame, soft natural shadow, fabric texture clearly visible. Generous empty cream space around it on both sides for 5 numbered callout boxes. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "11",
+    "slug": "price_integrity",
+    "archetype": "11 price_integrity (offer)",
+    "headline": "تخفيضات حتى ٧٠٪… وما نزّلنا شي من الجودة",
+    "icons": [
+     "كتان يتنفس",
+     "ياقة مفتوحة",
+     "نص كم",
+     "قصة مريحة"
+    ],
+    "price": "١١٩٫٦ ر.س",
+    "redbar": "تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Premium product photo on a cream (#F3F1EC) seamless background: the product from the reference images, IDENTICAL: dark navy linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small dark embroidered chest emblem, natural linen slub texture, relaxed fit, shown large on an invisible mannequin (ghost mannequin), centered slightly high, filling about 55% of the frame, soft studio light, crisp fabric detail. Empty cream space below for four small icons and a price line. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   }
+  ],
+  "videos": [
+   {
+    "title": "Lifestyle hero",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: product in motion\n• EFFECT: speed ramp (deceleration) + shallow depth of field\n• a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) walks toward camera through a modern marina boardwalk in Jeddah at late afternoon, yachts softly blurred, warm light, wearing dark navy linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small dark embroidered chest emblem, natural linen slub texture, relaxed fit, with beige chino trousers.\n• Camera: low-angle tracking shot moving backward, 35mm look; walk starts at normal speed and decelerates to approximately 30% speed as he looks into the lens.\n• Exit: a light breeze moves the fabric as the shot holds, then a whip pan right.\n\nSHOT 2 (0:02–0:04) — Detail punch-in\n• EFFECT: whip pan (motion-blur smear) entry + digital zoom (scale-in)\n• Arrives from the whip-pan blur onto a tight close-up of the collar and chest emblem; fabric texture fills the frame.\n• Camera: static macro, slow push-in of about 10% over 2 seconds.\n• Exit: hard cut on his hand adjusting the collar.\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: 180° orbit\n• EFFECT: orbit (arc move) + slow motion at approximately 50% speed\n• Medium shot; the camera arcs 180° around him as he turns his head toward the light, showing the fit from front to side.\n• Warm rim light catches the fabric edge. This is the SIGNATURE VISUAL EFFECT.\n• Exit: light bloom flash (soft white) bridges to the next shot.\n\nSHOT 4 (0:06–0:08) — Social moment\n• EFFECT: handheld micro-shake + natural speed\n• He sits and laughs with two friends (men, modern Western clothing, no traditional clothing) at a table; the garment stays clearly visible and unwrinkled.\n• Camera: handheld medium-wide, eye level.\n• Exit: match cut on a hand reaching for a coffee cup.\n\nSHOT 5 (0:08–0:10) — Hero resolve\n• EFFECT: slow dolly-out + clean hold\n• Full three-quarter shot, he stands, looks at camera with a relaxed smile; background softly blurred.\n• Camera: slow dolly back, ending in a still frame for the final second (space at top for text overlay added in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Speed ramp (deceleration) — used 1x — Shot 1 — stops the scroll on the walk-in.\n2. Whip pan (motion-blur smear) — used 1x — Shots 1→2 — energetic bridge into detail.\n3. Digital zoom (scale-in) — used 1x — Shot 2 — pulls attention to fabric and emblem.\n4. 180° orbit (arc move) — used 1x — Shot 3 — SIGNATURE: shows the full fit.\n5. Slow motion (~50%) — used 1x — Shot 3 — luxury beat.\n6. Light bloom flash — used 1x — Shots 3→4 — soft transition.\n7. Handheld micro-shake — used 1x — Shot 4 — real, social feel.\n8. Match cut — used 1x — Shots 4→5 — keeps flow.\n9. Slow dolly-out + hold — used 1x — Shot 5 — clean resolve for end card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = HIGH DENSITY (speed ramp, shallow DOF, whip pan, digital zoom — 4 effects in 4s)\n0:04–0:06 = MEDIUM DENSITY (orbit, slow motion, bloom flash — 3 effects in 2s)\n0:06–0:10 = LOW DENSITY (handheld, match cut, dolly-out hold — calm landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Grab — the slowed walk-in and whip-pan punch to the fabric stop the scroll.\nAct 2 (0:04–0:06): Signature — the slow orbit shows the full fit, the moment people remember.\nAct 3 (0:06–0:10): Land — real social moment, then a calm hero hold that leaves room for the offer card."
+   },
+   {
+    "title": "Fabric macro → wear",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: texture macro\n• EFFECT: extreme macro + rack focus\n• Extreme close-up of the fabric of dark navy linen shirt, open camp (Cuban) collar, short sleeves, straight hem, button placket, small dark embroidered chest emblem, natural linen slub texture, relaxed fit; focus racks from soft to razor-sharp across the weave.\n• Camera: slow lateral slide, 100mm macro look, warm side light.\n• Exit: a gust of air lifts the fabric toward the lens.\n\nSHOT 2 (0:02–0:04) — Air and lightness\n• EFFECT: slow motion at approximately 25% speed + backlight\n• The garment hangs on a wooden hanger in a sunlit modern room; a breeze makes it float and ripple.\n• Camera: static, slightly low angle; sun flare behind the fabric.\n• Exit: fabric fills the frame (wipe transition).\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: fabric-wipe reveal\n• EFFECT: fabric wipe + reveal\n• As the fabric clears the frame, a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) is revealed already wearing it, with beige chino trousers, in a modern marina boardwalk in Jeddah at late afternoon, yachts softly blurred, warm light.\n• Camera: medium shot, slow push-in. This is the SIGNATURE VISUAL EFFECT.\n• Exit: hard cut.\n\nSHOT 4 (0:06–0:08) — Movement check\n• EFFECT: tracking shot + natural speed\n• He walks and turns, the garment moves naturally and stays neat, no wrinkles, no sweat marks.\n• Camera: side tracking shot at walking pace.\n• Exit: speed ramp (acceleration) into the final frame.\n\nSHOT 5 (0:08–0:10) — Resolve\n• EFFECT: speed ramp (deceleration to stillness) + clean hold\n• Waist-up, he looks into the lens and gives a small nod; frame settles to still for the final second (top space kept for text overlay in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Extreme macro + rack focus — used 1x — Shot 1 — sells the fabric in the first second.\n2. Slow motion (~25%) — used 1x — Shot 2 — shows lightness and breathability.\n3. Backlight / sun flare — used 1x — Shot 2 — warm summer feel.\n4. Fabric wipe reveal — used 1x — Shots 2→3 — SIGNATURE: garment turns into the worn look.\n5. Push-in — used 1x — Shot 3 — focus on the wearer.\n6. Tracking shot — used 1x — Shot 4 — proves it moves well.\n7. Speed ramp (acceleration → deceleration) — used 1x — Shots 4→5 — energy into the ending.\n8. Clean hold — used 1x — Shot 5 — space for the offer card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = MEDIUM DENSITY (macro, rack focus, slow motion, backlight — 4 effects in 4s, calm pace)\n0:04–0:06 = HIGH DENSITY (fabric wipe, reveal, push-in — the signature moment)\n0:06–0:10 = LOW→MEDIUM DENSITY (tracking, speed ramp, hold — landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Curiosity — the texture macro and floating fabric make people look closer.\nAct 2 (0:04–0:06): Signature — the fabric wipe reveals the man wearing it.\nAct 3 (0:06–0:10): Proof and land — it moves well, stays neat, ends on a calm hold for the offer."
+   }
+  ],
+  "ad": {
+   "primary_text": "قميص كتان كحلي ياقة مفتوحة — للطلعات الصيفية… بشكل أنيق.\nكتان يتنفس، ياقة مفتوحة، نص كم.\nبـ ١١٩٫٦ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر.\nيشحن في نفس اليوم — اطلبه الحين من ريفرز ورلد.",
+   "headline": "قميص كتان كحلي ياقة مفتوحة بـ ١١٩٫٦ ر.س",
+   "cta": "SHOP_NOW",
+   "link": "https://riversworld.net/products/قميص-كتان-رجالي-كحلي،-بقصة-مريحة-2"
+  }
+ },
+ {
+  "product": {
+   "key": "21_polo_red",
+   "n": 21,
+   "sku": "ES226-MPO1001-RED",
+   "ar_name": "بولو بيكيه أحمر",
+   "short": "البولو الأحمر",
+   "en": "Red Piqué Polo",
+   "price": 89.5,
+   "was": 179,
+   "pct": 50,
+   "cat": "polo",
+   "kind": "top",
+   "slug": "بولو-شيرت-رجالي-احمر،-بقصة-عادية،-خامة-بيكيه",
+   "lock": "bright red piqué cotton polo, white tipping stripes on the collar edge and sleeve cuffs, two white-button placket, short sleeves, small white embroidered horse-rider chest emblem",
+   "pair": "white trousers",
+   "feats": [
+    "قطن بيكيه",
+    "خطوط بيضاء على الياقة والأكمام",
+    "قصة عادية",
+    "مقاسات لين 3XL"
+   ],
+   "reasons": [
+    "أحمر يلفت بدون مبالغة",
+    "تفاصيل بيضاء على الياقة والأكمام",
+    "قطن بيكيه يتنفس",
+    "قصة عادية مريحة",
+    "يركب مع الأبيض والكحلي"
+   ],
+   "identity": "للي ما يخاف من اللون",
+   "bad": "بولو باهت",
+   "pain": "لون يبهت، ياقة تنثني، وخامة رخيصة",
+   "scene": "a modern padel court lounge in Riyadh, bright daylight, clean architecture softly blurred"
+  },
+  "statics": [
+   {
+    "id": "04",
+    "slug": "checklist_rail",
+    "archetype": "04 checklist_rail_portrait (identity)",
+    "headline": "مصمم للي ما يخاف من اللون",
+    "rail": [
+     "قطن بيكيه",
+     "خطوط بيضاء على الياقة والأكمام",
+     "قصة عادية",
+     "مقاسات لين 3XL"
+    ],
+    "pill": "٨٩٫٥ ر.س · تخفيضات حتى ٧٠٪",
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Lifestyle photo, a modern padel court lounge in Riyadh, bright daylight, clean architecture softly blurred. a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing), standing confidently on the LEFT half of the frame, three-quarter body, wearing the product from the reference images, IDENTICAL: bright red piqué cotton polo, white tipping stripes on the collar edge and sleeve cuffs, two white-button placket, short sleeves, small white embroidered horse-rider chest emblem, with white trousers. The garment is large and sharp. The RIGHT 40% of the frame is softly blurred background (space for a checklist). Natural cinematic grade. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "05",
+    "slug": "before_after",
+    "archetype": "05 before_after (comparison)",
+    "label_left": "بولو باهت",
+    "label_right": "البولو الأحمر",
+    "band": "لون يبهت، ياقة تنثني، وخامة رخيصة… مع البولو الأحمر تنساها",
+    "strip": "٨٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Before/after split photo with a clean vertical divider in the middle, a modern padel court lounge in Riyadh, bright daylight, clean architecture softly blurred. The same a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) on both sides, waist-up. LEFT side (before): wearing a cheap, wrinkled, faded generic shirt that looks uncomfortable, unimpressed expression, slightly duller light. RIGHT side (after): wearing the product from the reference images, IDENTICAL: bright red piqué cotton polo, white tipping stripes on the collar edge and sleeve cuffs, two white-button placket, short sleeves, small white embroidered horse-rider chest emblem, with white trousers, crisp, confident relaxed smile, warmer light. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "09",
+    "slug": "five_reasons",
+    "archetype": "09 five_numbered (mechanism)",
+    "headline": "٥ أسباب تخلي البولو الأحمر أول قطعة تلبسها",
+    "boxes": [
+     "أحمر يلفت بدون مبالغة",
+     "تفاصيل بيضاء على الياقة والأكمام",
+     "قطن بيكيه يتنفس",
+     "قصة عادية مريحة",
+     "يركب مع الأبيض والكحلي"
+    ],
+    "strip": "تخفيضات حتى ٧٠٪ على كل المتجر · يشحن في نفس اليوم · استبدال ١٤ يوم",
+    "prompt": "Clean e-commerce flat-lay on a cream (#F3F1EC) background: the product from the reference images, IDENTICAL: bright red piqué cotton polo, white tipping stripes on the collar edge and sleeve cuffs, two white-button placket, short sleeves, small white embroidered horse-rider chest emblem, neatly laid flat (or folded with the collar visible) in the CENTER, filling about 45% of the frame, soft natural shadow, fabric texture clearly visible. Generous empty cream space around it on both sides for 5 numbered callout boxes. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   },
+   {
+    "id": "11",
+    "slug": "price_integrity",
+    "archetype": "11 price_integrity (offer)",
+    "headline": "تخفيضات حتى ٧٠٪… وما نزّلنا شي من الجودة",
+    "icons": [
+     "قطن بيكيه",
+     "خطوط بيضاء على الياقة والأكمام",
+     "قصة عادية",
+     "مقاسات لين 3XL"
+    ],
+    "price": "٨٩٫٥ ر.س",
+    "redbar": "تخفيضات حتى ٧٠٪ على كل المتجر",
+    "prompt": "Premium product photo on a cream (#F3F1EC) seamless background: the product from the reference images, IDENTICAL: bright red piqué cotton polo, white tipping stripes on the collar edge and sleeve cuffs, two white-button placket, short sleeves, small white embroidered horse-rider chest emblem, shown large on an invisible mannequin (ghost mannequin), centered slightly high, filling about 55% of the frame, soft studio light, crisp fabric detail. Empty cream space below for four small icons and a price line. No people. Absolutely no text, letters, numbers, logos or watermarks anywhere in the image (only the garment's own small emblem). Leave the top 20% and bottom 14% of the frame calm and uncluttered for text overlay. Photorealistic, 4:5 portrait."
+   }
+  ],
+  "videos": [
+   {
+    "title": "Lifestyle hero",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: product in motion\n• EFFECT: speed ramp (deceleration) + shallow depth of field\n• a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) walks toward camera through a modern padel court lounge in Riyadh, bright daylight, clean architecture softly blurred, wearing bright red piqué cotton polo, white tipping stripes on the collar edge and sleeve cuffs, two white-button placket, short sleeves, small white embroidered horse-rider chest emblem, with white trousers.\n• Camera: low-angle tracking shot moving backward, 35mm look; walk starts at normal speed and decelerates to approximately 30% speed as he looks into the lens.\n• Exit: a light breeze moves the fabric as the shot holds, then a whip pan right.\n\nSHOT 2 (0:02–0:04) — Detail punch-in\n• EFFECT: whip pan (motion-blur smear) entry + digital zoom (scale-in)\n• Arrives from the whip-pan blur onto a tight close-up of the collar and chest emblem; fabric texture fills the frame.\n• Camera: static macro, slow push-in of about 10% over 2 seconds.\n• Exit: hard cut on his hand adjusting the collar.\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: 180° orbit\n• EFFECT: orbit (arc move) + slow motion at approximately 50% speed\n• Medium shot; the camera arcs 180° around him as he turns his head toward the light, showing the fit from front to side.\n• Warm rim light catches the fabric edge. This is the SIGNATURE VISUAL EFFECT.\n• Exit: light bloom flash (soft white) bridges to the next shot.\n\nSHOT 4 (0:06–0:08) — Social moment\n• EFFECT: handheld micro-shake + natural speed\n• He sits and laughs with two friends (men, modern Western clothing, no traditional clothing) at a table; the garment stays clearly visible and unwrinkled.\n• Camera: handheld medium-wide, eye level.\n• Exit: match cut on a hand reaching for a coffee cup.\n\nSHOT 5 (0:08–0:10) — Hero resolve\n• EFFECT: slow dolly-out + clean hold\n• Full three-quarter shot, he stands, looks at camera with a relaxed smile; background softly blurred.\n• Camera: slow dolly back, ending in a still frame for the final second (space at top for text overlay added in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Speed ramp (deceleration) — used 1x — Shot 1 — stops the scroll on the walk-in.\n2. Whip pan (motion-blur smear) — used 1x — Shots 1→2 — energetic bridge into detail.\n3. Digital zoom (scale-in) — used 1x — Shot 2 — pulls attention to fabric and emblem.\n4. 180° orbit (arc move) — used 1x — Shot 3 — SIGNATURE: shows the full fit.\n5. Slow motion (~50%) — used 1x — Shot 3 — luxury beat.\n6. Light bloom flash — used 1x — Shots 3→4 — soft transition.\n7. Handheld micro-shake — used 1x — Shot 4 — real, social feel.\n8. Match cut — used 1x — Shots 4→5 — keeps flow.\n9. Slow dolly-out + hold — used 1x — Shot 5 — clean resolve for end card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = HIGH DENSITY (speed ramp, shallow DOF, whip pan, digital zoom — 4 effects in 4s)\n0:04–0:06 = MEDIUM DENSITY (orbit, slow motion, bloom flash — 3 effects in 2s)\n0:06–0:10 = LOW DENSITY (handheld, match cut, dolly-out hold — calm landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Grab — the slowed walk-in and whip-pan punch to the fabric stop the scroll.\nAct 2 (0:04–0:06): Signature — the slow orbit shows the full fit, the moment people remember.\nAct 3 (0:06–0:10): Land — real social moment, then a calm hero hold that leaves room for the offer card."
+   },
+   {
+    "title": "Fabric macro → wear",
+    "prompt": "Global rules: 9:16 vertical, 10 seconds, the garment must stay IDENTICAL to the reference/start frame (same colour, collar, buttons, emblem, sleeve length); no text or logos generated; no shemagh, thobe or any traditional clothing; men only; no alcohol; online-store context only (never a physical shop).\n\nSECTION 1 — SHOT-BY-SHOT EFFECTS TIMELINE\nSHOT 1 (0:00–0:02) — Hook: texture macro\n• EFFECT: extreme macro + rack focus\n• Extreme close-up of the fabric of bright red piqué cotton polo, white tipping stripes on the collar edge and sleeve cuffs, two white-button placket, short sleeves, small white embroidered horse-rider chest emblem; focus racks from soft to razor-sharp across the weave.\n• Camera: slow lateral slide, 100mm macro look, warm side light.\n• Exit: a gust of air lifts the fabric toward the lens.\n\nSHOT 2 (0:02–0:04) — Air and lightness\n• EFFECT: slow motion at approximately 25% speed + backlight\n• The garment hangs on a wooden hanger in a sunlit modern room; a breeze makes it float and ripple.\n• Camera: static, slightly low angle; sun flare behind the fabric.\n• Exit: fabric fills the frame (wipe transition).\n\nSHOT 3 (0:04–0:06) — SIGNATURE VISUAL EFFECT: fabric-wipe reveal\n• EFFECT: fabric wipe + reveal\n• As the fabric clears the frame, a Saudi man in his late 20s, short black hair, neatly trimmed beard, warm olive skin, modern Western clothing only (no shemagh, no thobe, no traditional clothing) is revealed already wearing it, with white trousers, in a modern padel court lounge in Riyadh, bright daylight, clean architecture softly blurred.\n• Camera: medium shot, slow push-in. This is the SIGNATURE VISUAL EFFECT.\n• Exit: hard cut.\n\nSHOT 4 (0:06–0:08) — Movement check\n• EFFECT: tracking shot + natural speed\n• He walks and turns, the garment moves naturally and stays neat, no wrinkles, no sweat marks.\n• Camera: side tracking shot at walking pace.\n• Exit: speed ramp (acceleration) into the final frame.\n\nSHOT 5 (0:08–0:10) — Resolve\n• EFFECT: speed ramp (deceleration to stillness) + clean hold\n• Waist-up, he looks into the lens and gives a small nod; frame settles to still for the final second (top space kept for text overlay in edit).\n• End: hold on frame.\n\nSECTION 2 — MASTER EFFECTS INVENTORY\n1. Extreme macro + rack focus — used 1x — Shot 1 — sells the fabric in the first second.\n2. Slow motion (~25%) — used 1x — Shot 2 — shows lightness and breathability.\n3. Backlight / sun flare — used 1x — Shot 2 — warm summer feel.\n4. Fabric wipe reveal — used 1x — Shots 2→3 — SIGNATURE: garment turns into the worn look.\n5. Push-in — used 1x — Shot 3 — focus on the wearer.\n6. Tracking shot — used 1x — Shot 4 — proves it moves well.\n7. Speed ramp (acceleration → deceleration) — used 1x — Shots 4→5 — energy into the ending.\n8. Clean hold — used 1x — Shot 5 — space for the offer card.\n\nSECTION 3 — EFFECTS DENSITY MAP\n0:00–0:04 = MEDIUM DENSITY (macro, rack focus, slow motion, backlight — 4 effects in 4s, calm pace)\n0:04–0:06 = HIGH DENSITY (fabric wipe, reveal, push-in — the signature moment)\n0:06–0:10 = LOW→MEDIUM DENSITY (tracking, speed ramp, hold — landing)\n\nSECTION 4 — ENERGY ARC\nAct 1 (0:00–0:04): Curiosity — the texture macro and floating fabric make people look closer.\nAct 2 (0:04–0:06): Signature — the fabric wipe reveals the man wearing it.\nAct 3 (0:06–0:10): Proof and land — it moves well, stays neat, ends on a calm hold for the offer."
+   }
+  ],
+  "ad": {
+   "primary_text": "بولو بيكيه أحمر — للي ما يخاف من اللون.\nقطن بيكيه، خطوط بيضاء على الياقة والأكمام، قصة عادية.\nبـ ٨٩٫٥ ر.س · تخفيضات حتى ٧٠٪ على كل المتجر.\nيشحن في نفس اليوم — اطلبه الحين من ريفرز ورلد.",
+   "headline": "بولو بيكيه أحمر بـ ٨٩٫٥ ر.س",
+   "cta": "SHOP_NOW",
+   "link": "https://riversworld.net/products/بولو-شيرت-رجالي-احمر،-بقصة-عادية،-خامة-بيكيه"
+  }
+ }
+]
