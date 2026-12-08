@@ -1,0 +1,41 @@
+{
+  "campaign": "2026-12_MK_Jeans_TrendTrack_Statics",
+  "assets": [
+    {
+      "file": "rw_jeans_1_comfort.jpg",
+      "type": "image",
+      "product_key": "",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/statics/rw_jeans_1_comfort.jpg"
+    },
+    {
+      "file": "rw_jeans_2_fit.jpg",
+      "type": "image",
+      "product_key": "",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/statics/rw_jeans_2_fit.jpg"
+    },
+    {
+      "file": "rw_jeans_3_sale70.jpg",
+      "type": "image",
+      "product_key": "",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/statics/rw_jeans_3_sale70.jpg"
+    },
+    {
+      "file": "rw_jeans_4_washes.jpg",
+      "type": "image",
+      "product_key": "",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/statics/rw_jeans_4_washes.jpg"
+    },
+    {
+      "file": "rw_jeans_5_set.jpg",
+      "type": "image",
+      "product_key": "",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/statics/rw_jeans_5_set.jpg"
+    },
+    {
+      "file": "rw_jeans_6_shipping.jpg",
+      "type": "image",
+      "product_key": "",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Jeans_TrendTrack_Statics/statics/rw_jeans_6_shipping.jpg"
+    }
+  ]
+}
