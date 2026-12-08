@@ -26,3 +26,6 @@ Rules: never delete or overwrite old files — new versions go in a `v2/` subfol
 
 ## Prop sheets
 `prop_sheets/PROP_<nn>_<product>.jpg` — built from real store photos (front, back, real logo on garment + official logo). Use as the reference for every AI image/video. Rules: never zoom in on the logo; whole outfit must be Riversworld products.
+
+## Wave 2 videos v2 (2026-12-08)
+`campaigns/2026-12_MK_Wave2_10Products/videos/v2/` — regenerated from scratch: logo taken from the garment in store listing photos, no logo zoom, full Riversworld outfits. v1 videos are kept untouched.
