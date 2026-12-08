@@ -1,0 +1,47 @@
+{
+  "campaign": "2026-12_MK_Wave2_22_BlackOxford",
+  "assets": [
+    {
+      "file": "RW_22_oxford_black_01_three_looks.jpg",
+      "type": "image",
+      "product_key": "22_oxford_black",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Wave2_22_BlackOxford/statics/RW_22_oxford_black_01_three_looks.jpg"
+    },
+    {
+      "file": "RW_22_oxford_black_02_blunt_claim.jpg",
+      "type": "image",
+      "product_key": "22_oxford_black",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Wave2_22_BlackOxford/statics/RW_22_oxford_black_02_blunt_claim.jpg"
+    },
+    {
+      "file": "RW_22_oxford_black_03_ama_story.jpg",
+      "type": "image",
+      "product_key": "22_oxford_black",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Wave2_22_BlackOxford/statics/RW_22_oxford_black_03_ama_story.jpg"
+    },
+    {
+      "file": "RW_22_oxford_black_04_four_callouts.jpg",
+      "type": "image",
+      "product_key": "22_oxford_black",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Wave2_22_BlackOxford/statics/RW_22_oxford_black_04_four_callouts.jpg"
+    },
+    {
+      "file": "RW_22_oxford_black_Video1OneShirtAllDay_edit.mp4",
+      "type": "video",
+      "product_key": "22_oxford_black",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Wave2_22_BlackOxford/videos/RW_22_oxford_black_Video1OneShirtAllDay_edit.mp4"
+    },
+    {
+      "file": "RW_22_oxford_black_Video2Quality_edit.mp4",
+      "type": "video",
+      "product_key": "22_oxford_black",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Wave2_22_BlackOxford/videos/RW_22_oxford_black_Video2Quality_edit.mp4"
+    },
+    {
+      "file": "RW_22_oxford_black_Video3Compliment_edit.mp4",
+      "type": "video",
+      "product_key": "22_oxford_black",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Wave2_22_BlackOxford/videos/RW_22_oxford_black_Video3Compliment_edit.mp4"
+    }
+  ]
+}
