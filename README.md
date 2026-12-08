@@ -23,3 +23,6 @@ tools/build_manifest.py
 URL format: `https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/<path>`
 
 Rules: never delete or overwrite old files — new versions go in a `v2/` subfolder.
+
+## Prop sheets
+`prop_sheets/PROP_<nn>_<product>.jpg` — built from real store photos (front, back, real logo on garment + official logo). Use as the reference for every AI image/video. Rules: never zoom in on the logo; whole outfit must be Riversworld products.
