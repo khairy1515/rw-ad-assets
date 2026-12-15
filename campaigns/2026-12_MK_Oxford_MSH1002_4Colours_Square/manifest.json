@@ -1,0 +1,47 @@
+{
+  "campaign": "2026-12_MK_Oxford_MSH1002_4Colours_Square",
+  "assets": [
+    {
+      "file": "01_Oxford_Dark_Podium_1x1.jpg",
+      "type": "image",
+      "product_key": "Oxford",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Oxford_MSH1002_4Colours_Square/statics/01_Oxford_Dark_Podium_1x1.jpg"
+    },
+    {
+      "file": "02_Oxford_Hanger_1x1.jpg",
+      "type": "image",
+      "product_key": "",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Oxford_MSH1002_4Colours_Square/statics/02_Oxford_Hanger_1x1.jpg"
+    },
+    {
+      "file": "03_Oxford_Colour_Lovers_1x1.jpg",
+      "type": "image",
+      "product_key": "Oxford",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Oxford_MSH1002_4Colours_Square/statics/03_Oxford_Colour_Lovers_1x1.jpg"
+    },
+    {
+      "file": "04_Oxford_Quality_Checklist_1x1.jpg",
+      "type": "image",
+      "product_key": "Oxford",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Oxford_MSH1002_4Colours_Square/statics/04_Oxford_Quality_Checklist_1x1.jpg"
+    },
+    {
+      "file": "V1_Adi_Grey_MAGI2_1080.mp4",
+      "type": "video",
+      "product_key": "Adi_Grey",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Oxford_MSH1002_4Colours_Square/videos/V1_Adi_Grey_MAGI2_1080.mp4"
+    },
+    {
+      "file": "V2_Wardrobe_MAGI2_1080.mp4",
+      "type": "video",
+      "product_key": "Wardrobe",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Oxford_MSH1002_4Colours_Square/videos/V2_Wardrobe_MAGI2_1080.mp4"
+    },
+    {
+      "file": "V3_Jeddah_Kling4_720.mp4",
+      "type": "video",
+      "product_key": "Jeddah",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Oxford_MSH1002_4Colours_Square/videos/V3_Jeddah_Kling4_720.mp4"
+    }
+  ]
+}
