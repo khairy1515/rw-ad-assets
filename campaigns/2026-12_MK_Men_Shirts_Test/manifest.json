@@ -2,10 +2,28 @@
   "campaign": "2026-12_MK_Men_Shirts_Test",
   "assets": [
     {
+      "file": "RW_Square_01_Olive_CloseCrop.jpg",
+      "type": "image",
+      "product_key": "Square",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_01_Olive_CloseCrop.jpg"
+    },
+    {
+      "file": "RW_Square_02_Olive_Offer.jpg",
+      "type": "image",
+      "product_key": "Square",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_02_Olive_Offer.jpg"
+    },
+    {
       "file": "RW_Square_03_Burgundy_4Colours.jpg",
       "type": "image",
       "product_key": "Square",
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_03_Burgundy_4Colours.jpg"
+    },
+    {
+      "file": "RW_Square_04_Burgundy_Model.jpg",
+      "type": "image",
+      "product_key": "Square",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_04_Burgundy_Model.jpg"
     },
     {
       "file": "RW_Square_05_Navy_Khairy.jpg",
@@ -14,10 +32,46 @@
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_05_Navy_Khairy.jpg"
     },
     {
+      "file": "RW_Square_06_Navy_Offer.jpg",
+      "type": "image",
+      "product_key": "Square",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_06_Navy_Offer.jpg"
+    },
+    {
+      "file": "RW_Square_07_White_Studio.jpg",
+      "type": "image",
+      "product_key": "Square",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_07_White_Studio.jpg"
+    },
+    {
+      "file": "RW_Square_08_White_Offer.jpg",
+      "type": "image",
+      "product_key": "Square",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_08_White_Offer.jpg"
+    },
+    {
       "file": "RW_Square_09_Orange_Khairy_BlackJeans.jpg",
       "type": "image",
       "product_key": "Square_09",
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_09_Orange_Khairy_BlackJeans.jpg"
+    },
+    {
+      "file": "RW_Square_10_Orange_Offer.jpg",
+      "type": "image",
+      "product_key": "Square",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_10_Orange_Offer.jpg"
+    },
+    {
+      "file": "RW_Square_11_LightBeige_Folded.jpg",
+      "type": "image",
+      "product_key": "Square",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_11_LightBeige_Folded.jpg"
+    },
+    {
+      "file": "RW_Square_12_LightBeige_Street.jpg",
+      "type": "image",
+      "product_key": "Square",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_12_LightBeige_Street.jpg"
     },
     {
       "file": "RW_Square_13_Beige_Armchair.jpg",
@@ -42,6 +96,30 @@
       "type": "image",
       "product_key": "Square",
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_16_Navy_Flying.jpg"
+    },
+    {
+      "file": "RW_Square_17_Collection_Polo_Rail_Beige.jpg",
+      "type": "image",
+      "product_key": "Square_17_Collection",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_17_Collection_Polo_Rail_Beige.jpg"
+    },
+    {
+      "file": "RW_Square_18_Collection_Polo_Rail_Green.jpg",
+      "type": "image",
+      "product_key": "Square_18_Collection",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_18_Collection_Polo_Rail_Green.jpg"
+    },
+    {
+      "file": "RW_Square_19_Beige_Invisible_Man.jpg",
+      "type": "image",
+      "product_key": "Square_19",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_19_Beige_Invisible_Man.jpg"
+    },
+    {
+      "file": "RW_Square_20_Navy_Polo_Saddle.jpg",
+      "type": "image",
+      "product_key": "Square_20",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Shirts_Test/statics/RW_Square_20_Navy_Polo_Saddle.jpg"
     },
     {
       "file": "RW_Video_1_Olive_Gabardine_4x5_Final.mp4",
