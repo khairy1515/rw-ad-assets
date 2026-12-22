@@ -39,7 +39,7 @@
     empty: 'ما اخترت قطع بعد. اختر من فوق وشوفها عليك.',
     pieces: 'قطع', piece: 'قطعة', total: 'الإجمالي', order: 'اطلب الطقم الآن 🛒', pickfirst: 'اختر قطعك للبدء',
     freeship: '📦 شحن مجاني على طلبك', t1: '🚚 يشحن في نفس اليوم', t2: '📦 شحن مجاني فوق 99 ريال', t3: '🔄 تبديل مجاني', t4: '🔒 دفع آمن',
-    soldout: 'نفد', view: 'تفاصيل المنتج', you: 'صورتك'
+    soldout: 'نفد', view: 'تفاصيل المنتج', you: 'صورتك', fab: '✨ شوف الطقم عليك', buy: 'عجبك؟ اطلب الطقم الآن 🛒'
   } : {
     badge: '⚡ Year-end sale · up to 70% off',
     h1a: 'Try the outfit on yourself', h1b: 'before you order',
@@ -66,11 +66,11 @@
     empty: 'No pieces yet. Pick some above and see them on you.',
     pieces: 'pieces', piece: 'piece', total: 'Total', order: 'Order the outfit now 🛒', pickfirst: 'Pick your pieces to start',
     freeship: '📦 Free shipping on your order', t1: '🚚 Ships the same day', t2: '📦 Free shipping over SAR 99', t3: '🔄 Free exchange', t4: '🔒 Secure payment',
-    soldout: 'Sold out', view: 'Product details', you: 'Your photo'
+    soldout: 'Sold out', view: 'Product details', you: 'Your photo', fab: '✨ See it on you', buy: 'Like it? Order the outfit now 🛒'
   };
 
   var CSS = '' +
-'.rwto{--navy:#0b1d51;--blue:#2a4bb8;--ink:#0f172a;--mut:#64748b;--line:#e5e9f2;--gold:#f5b301;--bg:#f6f8fc;font-family:inherit;color:var(--ink);max-width:1180px;margin:0 auto;padding:0 0 120px;line-height:1.5}' +
+'.rwto,.rwto-bar,.rwto-fab{--navy:#0b1d51;--blue:#2a4bb8;--ink:#0f172a;--mut:#64748b;--line:#e5e9f2;--gold:#f5b301;--bg:#f6f8fc}.rwto{font-family:inherit;color:var(--ink);max-width:1180px;margin:0 auto;padding:0 0 120px;line-height:1.5}' +
 '.rwto *{box-sizing:border-box}.rwto button{font-family:inherit;cursor:pointer}' +
 '.rwto-hero{background:linear-gradient(160deg,#2a4bb8,#0b1d51 55%,#050c26);color:#fff;text-align:center;padding:26px 18px 30px;border-radius:0 0 26px 26px}' +
 '.rwto-badge{display:inline-block;background:var(--gold);color:#1a1300;font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px;margin-bottom:12px}' +
@@ -97,7 +97,9 @@
 '.rwto-meta{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--mut);margin-top:8px;font-weight:700}.rwto-note{font-size:11.5px;color:var(--mut);margin:8px 0 0}.rwto-err{display:none;background:#fff4e5;border:1px solid #ffd08a;color:#7a4a00;border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:700;margin-top:10px}.rwto-err.on{display:block}' +
 '.rwto-it{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.rwto-it:first-of-type{border-top:0}.rwto-it img{width:64px;aspect-ratio:3/4;object-fit:cover;border-radius:10px;background:#f1f3f8}.rwto-it .nm{font-size:13px;font-weight:800;margin:0 0 2px}.rwto-it .row{display:flex;justify-content:space-between;align-items:center;gap:8px}.rwto-sz{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.rwto-sz button{min-width:42px;min-height:38px;border:1.5px solid var(--line);background:#fff;border-radius:10px;font-weight:800;font-size:13px;padding:0 8px;color:var(--ink)}.rwto-sz button.on{background:var(--navy);color:#fff;border-color:var(--navy)}.rwto-sz button[disabled]{opacity:.35;text-decoration:line-through}.rwto-sz.miss button:not([disabled]){border-color:#e11d48}.rwto-mini{background:none;border:0;color:var(--mut);font-weight:700;font-size:12px;text-decoration:underline;padding:4px 0}.rwto-on{border:1.5px solid var(--line);background:#fff;border-radius:999px;font-size:11.5px;font-weight:800;padding:4px 9px;color:var(--mut)}.rwto-on.on{background:#e8f7ee;border-color:#9ad9b3;color:#127a3e}.rwto-warn{color:#e11d48;font-size:12px;font-weight:800;margin-top:4px}' +
 '.rwto-trust{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.rwto-trust span{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:12.5px;font-weight:800;text-align:center}@media(min-width:640px){.rwto-trust{grid-template-columns:repeat(4,minmax(0,1fr))}}' +
-'.rwto-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(11,29,81,.12);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}.rwto-bar>div{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center}.rwto-bar .sum{font-size:12px;color:var(--mut);font-weight:700;line-height:1.25}.rwto-bar .sum b{display:block;color:var(--navy);font-size:18px;font-weight:900}.rwto-bar button{background:var(--navy);color:#fff;border:0;border-radius:14px;font-weight:900;font-size:16.5px;padding:14px 10px;min-height:54px}.rwto-bar button.hot{background:linear-gradient(135deg,#f5b301,#ffd24d);color:#1a1300;box-shadow:0 6px 18px rgba(245,179,1,.45)}.rwto-ship{font-size:11.5px;color:#127a3e;font-weight:800}';
+'.rwto-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(11,29,81,.12);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}.rwto-bar>div{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center}.rwto-bar .sum{font-size:12px;color:var(--mut);font-weight:700;line-height:1.25}.rwto-bar .sum b{display:block;color:var(--navy);font-size:18px;font-weight:900}.rwto-bar button{background:var(--navy);color:#fff;border:0;border-radius:14px;font-weight:900;font-size:16.5px;padding:14px 10px;min-height:54px}.rwto-bar button.hot{background:linear-gradient(135deg,#f5b301,#ffd24d);color:#1a1300;box-shadow:0 6px 18px rgba(245,179,1,.45)}.rwto-ship{font-size:11.5px;color:#127a3e;font-weight:800}' +
+'.rwto-fab{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom));z-index:2147483001;display:none;background:linear-gradient(135deg,#f5b301,#ffd24d);color:#1a1300;border:0;border-radius:999px;font-weight:900;font-size:15px;padding:12px 20px;box-shadow:0 10px 26px rgba(11,29,81,.35);white-space:nowrap;font-family:inherit}.rwto-fab.on{display:block}@media(min-width:960px){.rwto-fab{display:none!important}}' +
+'.rwto-buy{display:none;width:100%;margin-top:10px;background:var(--navy);color:#fff;border:0;border-radius:14px;font-weight:900;font-size:16.5px;padding:14px;min-height:54px}.rwto-buy.on{display:block}';
 
   /* ---------- helpers ---------- */
   function h(tag, attrs, kids) {
@@ -346,7 +348,7 @@
     if (!S.photo) { err(T.need_photo); el.upCard.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
     if (!S.active.top && !S.active.bottom) { err(T.need_piece); el.pick.scrollIntoView({ behavior: 'smooth' }); return; }
     if (triesLeft() <= 0) { err(T.e_limit); return; }
-    err(''); S.busy = true; el.gen.setAttribute('disabled', '');
+    err(''); S.busy = true; el.gen.setAttribute('disabled', ''); el.fab.className = 'rwto-fab';
     var key = lookKey(), base = view === 'front' ? null : S.views.front;
     var msgI = 0; el.scan.className = 'rwto-scan on'; el.scanTxt.textContent = T.working[0];
     var tick = setInterval(function () { msgI = Math.min(T.working.length - 1, msgI + 1); el.scanTxt.textContent = T.working[msgI]; }, 2200);
@@ -396,6 +398,8 @@
     el.gen.style.display = fresh ? 'none' : '';
     el.left.textContent = T.left.replace('{n}', String(triesLeft()));
     el.dragHint.textContent = fresh ? T.drag : '';
+    el.buy.className = 'rwto-buy' + (fresh && S.sel.length ? ' on' : '');
+    el.fab.className = 'rwto-fab' + (!fresh && !S.busy && (S.active.top || S.active.bottom) ? ' on' : '');
   }
   function bindDrag() {
     var sx = null, start = 0;
@@ -439,7 +443,9 @@
     el.viewBtns = h('div', { class: 'rwto-views' }, VIEWS.map(function (v, i) { return h('button', { type: 'button', text: T[v], onclick: function () { S.angle = i; renderStage(); } }); }));
     el.gen = h('button', { type: 'button', class: 'rwto-gen', text: T.gen, onclick: function () { generate('front'); } });
     el.left = h('span'); el.dragHint = h('span'); el.err = h('div', { class: 'rwto-err' });
-    var stageCard = h('div', { class: 'rwto-card' }, [h('h2', { class: 'rwto-h' }, [h('i', { text: '3' }), T.st_t]), el.stage, el.viewBtns, el.gen, el.err,
+    el.buy = h('button', { type: 'button', class: 'rwto-buy', text: T.buy, onclick: order });
+    el.fab = h('button', { type: 'button', class: 'rwto-fab', text: T.fab, onclick: function () { el.stage.scrollIntoView({ behavior: 'smooth', block: 'center' }); generate('front'); } });
+    var stageCard = h('div', { class: 'rwto-card' }, [h('h2', { class: 'rwto-h' }, [h('i', { text: '3' }), T.st_t]), el.stage, el.viewBtns, el.gen, el.buy, el.err,
       h('div', { class: 'rwto-meta' }, [el.left, el.dragHint]), h('p', { class: 'rwto-note', text: T.note })]);
     el.trayTitle = h('h2', { class: 'rwto-h', text: T.tray }); el.tray = h('div');
     el.trayCard = h('div', { class: 'rwto-card' }, [el.trayTitle, el.tray]);
@@ -454,12 +460,12 @@
       h('div', { class: 'rwto-grid' }, [h('div', null, [el.upCard, el.pick]), h('div', { class: 'rwto-side' }, [stageCard, el.trayCard])]),
       h('div', { style: 'padding:0 12px' }, [h('div', { class: 'rwto-trust' }, [T.t1, T.t2, T.t3, T.t4].map(function (t) { return h('span', { text: t }); }))])
     ]);
-    root.textContent = ''; root.appendChild(app); document.body.appendChild(bar);
+    root.textContent = ''; root.appendChild(app); document.body.appendChild(bar); document.body.appendChild(el.fab);
     bindDrag(); renderSeg(); renderChips(); renderProducts(); renderTray(); renderBar(); renderStage();
     // hide the store's own fixed bottom tab bar on this page so it does not cover the order button
     setTimeout(function () {
       Array.prototype.forEach.call(document.querySelectorAll('nav,div,footer'), function (n) {
-        if (n === bar || bar.contains(n) || n.contains(bar)) return;
+        if (n === bar || n === el.fab || bar.contains(n) || n.contains(bar)) return;
         var cs = getComputedStyle(n);
         if (cs.position === 'fixed' && parseFloat(cs.bottom) === 0 && n.offsetHeight > 30 && n.offsetHeight < 110 && n.offsetWidth > window.innerWidth * 0.8) n.style.display = 'none';
       });
