@@ -8,7 +8,7 @@
 
   var API = location.origin, STORE = 'https://riversworld.net';
   var CART_KEY = 'shofni-v2-cart';
-  var DAILY = 10;
+  var DAILY = 50;
   var SPIN_ON = false; // side and rear views (360 spin) are off: the engine changed the person's face in them. Front view only.
   var SAMPLE_MODEL = '/uploads/cmt7oolr8000011chg2aqco5f/1797230200709-xyafz7i-ES226-MPO1036-YLW_2.jpg';
   var AR = (document.documentElement.lang || 'ar').toLowerCase().indexOf('en') !== 0;
