@@ -1,4 +1,4 @@
-/* RW TRY-ON page app v1 — runs only on /pages/try-on (riversworld.net)
+/* RW TRY-ON page app v2 (360 spin) — runs only on /pages/try-on (riversworld.net)
  * Loaded by a one-line loader. Self-contained: no dependencies, no store internals except the cart key.
  */
 (function () {
@@ -27,7 +27,8 @@
     tops: 'تيشيرتات وقمصان', bottoms: 'بناطيل',
     tryit: 'جرّبها', picked: '✓ مختارة', off: 'خصم',
     st_t: 'شكل الطقم عليك', gen: '✨ جرّب الطقم عليّ الآن', regen: '✨ حدّث التجربة بالقطع الجديدة',
-    left: 'باقي لك {n} تجارب مجانية اليوم', drag: 'اسحب للتدوير ↔',
+    left: 'باقي لك {n} تجارب مجانية اليوم', drag: 'اسحب للتدوير بحرية ↔',
+    spin: '↻ شوفه 3D ودوّره بحرية', tab_photo: '📷 صورتك', tab_3d: '↻ 3D', spinning: 'نجهّز الزوايا {n}/8…', e_spin: 'ما قدرنا نجهّز الدوران. جرّب مرة ثانية.',
     front: 'أمام', side: 'جانب', back: 'خلف',
     genview: 'شوف هذه الزاوية', working: ['نجهّز صورتك…', 'نلبّسك القطع…', 'اللمسات الأخيرة…'],
     need_photo: 'ارفع صورتك أولاً', need_piece: 'اختر قطعة واحدة على الأقل',
@@ -54,7 +55,8 @@
     tops: 'Tees & shirts', bottoms: 'Trousers',
     tryit: 'Try it', picked: '✓ Selected', off: 'off',
     st_t: 'The outfit on you', gen: '✨ Try the outfit on me', regen: '✨ Update with the new pieces',
-    left: '{n} free try-ons left today', drag: 'Drag to rotate ↔',
+    left: '{n} free try-ons left today', drag: 'Drag to rotate freely ↔',
+    spin: '↻ See it in 3D and rotate freely', tab_photo: '📷 Your photo', tab_3d: '↻ 3D', spinning: 'Preparing the angles {n}/8…', e_spin: 'We could not prepare the spin. Please try again.',
     front: 'Front', side: 'Side', back: 'Back',
     genview: 'See this angle', working: ['Preparing your photo…', 'Dressing you…', 'Final touches…'],
     need_photo: 'Upload your photo first', need_piece: 'Pick at least one piece',
@@ -88,11 +90,11 @@
 '.rwto-prods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(min-width:640px){.rwto-prods{grid-template-columns:repeat(3,minmax(0,1fr))}}' +
 '.rwto-p{position:relative;border:2px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}.rwto-p.on{border-color:var(--navy);box-shadow:0 6px 18px rgba(11,29,81,.16)}.rwto-p .im{aspect-ratio:3/4;background:#f1f3f8;display:block;width:100%;object-fit:cover}.rwto-p .pct{position:absolute;top:8px;inset-inline-start:8px;background:#e11d48;color:#fff;font-weight:800;font-size:11.5px;border-radius:8px;padding:3px 7px}.rwto-p .ck{position:absolute;top:8px;inset-inline-end:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:none;place-items:center;font-weight:900}.rwto-p.on .ck{display:grid}' +
 '.rwto-p .nm{font-size:12.5px;font-weight:700;margin:8px 10px 2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:37px}.rwto-pr{margin:0 10px 8px;font-weight:900;font-size:15px;color:var(--navy)}.rwto-pr s{color:#94a3b8;font-weight:600;font-size:12px;margin-inline-start:6px}.rwto-p .go{margin:auto 8px 8px;border:0;border-radius:11px;background:var(--navy);color:#fff;font-weight:800;padding:10px;font-size:14px;min-height:42px}.rwto-p.on .go{background:#e8f7ee;color:#127a3e}' +
-'.rwto-stage{position:relative;height:min(64vh,520px);perspective:1100px;border-radius:18px;background:radial-gradient(ellipse at 50% 20%,#eef2fb,#dfe6f6 60%,#cfd8ee);overflow:hidden;touch-action:pan-y;user-select:none}.rwto-turn{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1)}.rwto-turn.drag{transition:none}' +
-'.rwto-face{position:absolute;top:5%;left:50%;height:86%;aspect-ratio:3/4;margin-left:calc(var(--fw) / -2);backface-visibility:hidden;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 22px 40px rgba(11,29,81,.28)}.rwto-face img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}.rwto-face .ov{position:absolute;inset:0;display:grid;place-items:center;background:rgba(11,29,81,.45);backdrop-filter:blur(6px);padding:14px;text-align:center}.rwto-face .ov button{background:var(--gold);border:0;border-radius:12px;padding:12px 16px;font-weight:900;color:#1a1300;font-size:14.5px}' +
+'.rwto-stage{position:relative;height:min(66vh,540px);perspective:1100px;border-radius:18px;background:radial-gradient(ellipse at 50% 18%,#f4f6fb,#e3e8f4 55%,#cfd8ee);overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}.rwto-stage.spin{cursor:grab}.rwto-stage.spin:active{cursor:grabbing}' +
+'.rwto-face{position:absolute;top:4%;left:50%;height:88%;aspect-ratio:3/4;transform:translateX(-50%);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 22px 40px rgba(11,29,81,.28);transform-style:preserve-3d;will-change:transform}.rwto-stage.spin .rwto-face{aspect-ratio:2/3;background:#e6e8ee}.rwto-face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;-webkit-user-drag:none}.rwto-face .ph{position:absolute;inset:0;display:grid;place-items:center;font-size:40px}.rwto-deg{position:absolute;top:10px;inset-inline-end:10px;z-index:4;background:rgba(11,29,81,.78);color:#fff;font-weight:800;font-size:12px;border-radius:999px;padding:4px 10px;display:none}.rwto-stage.spin .rwto-deg{display:block}' +
 '.rwto-floor{position:absolute;bottom:3%;left:50%;width:46%;height:18px;margin-left:-23%;border-radius:50%;background:radial-gradient(ellipse,rgba(11,29,81,.35),transparent 70%);filter:blur(4px)}' +
 '.rwto-scan{position:absolute;inset:0;display:none;z-index:5;background:rgba(5,12,38,.55);color:#fff;place-items:center;text-align:center;font-weight:800}.rwto-scan.on{display:grid}.rwto-scan:before{content:"";position:absolute;left:0;right:0;height:90px;background:linear-gradient(180deg,transparent,rgba(245,179,1,.55),transparent);animation:rwtoscan 1.6s linear infinite}@keyframes rwtoscan{0%{top:-90px}100%{top:100%}}.rwto-scan span{position:relative;font-size:16px;padding:0 20px}' +
-'.rwto-views{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.rwto-views button{border:1.5px solid var(--line);background:#fff;border-radius:11px;padding:9px 4px;font-weight:800;font-size:13.5px;color:var(--ink)}.rwto-views button.on{background:var(--navy);color:#fff;border-color:var(--navy)}' +
+'.rwto-views{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}.rwto-views button{border:1.5px solid var(--line);background:#fff;border-radius:11px;padding:10px 4px;font-weight:800;font-size:14px;color:var(--ink)}.rwto-views button.on{background:var(--navy);color:#fff;border-color:var(--navy)}.rwto-spinbtn{display:none;width:100%;margin-top:10px;background:linear-gradient(135deg,#f5b301,#ffd24d);color:#1a1300;border:0;border-radius:14px;font-weight:900;font-size:16.5px;padding:14px;min-height:54px;box-shadow:0 8px 22px rgba(245,179,1,.4)}.rwto-spinbtn.on{display:block}' +
 '.rwto-gen{width:100%;margin-top:10px;background:linear-gradient(135deg,#f5b301,#ffd24d);color:#1a1300;border:0;border-radius:14px;font-weight:900;font-size:17px;padding:15px;min-height:54px;box-shadow:0 8px 22px rgba(245,179,1,.4);animation:rwtopulse 2.2s ease-in-out infinite}.rwto-gen[disabled]{opacity:.55;animation:none}@keyframes rwtopulse{0%,100%{transform:scale(1)}50%{transform:scale(1.018)}}' +
 '.rwto-meta{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--mut);margin-top:8px;font-weight:700}.rwto-note{font-size:11.5px;color:var(--mut);margin:8px 0 0}.rwto-err{display:none;background:#fff4e5;border:1px solid #ffd08a;color:#7a4a00;border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:700;margin-top:10px}.rwto-err.on{display:block}' +
 '.rwto-it{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.rwto-it:first-of-type{border-top:0}.rwto-it img{width:64px;aspect-ratio:3/4;object-fit:cover;border-radius:10px;background:#f1f3f8}.rwto-it .nm{font-size:13px;font-weight:800;margin:0 0 2px}.rwto-it .row{display:flex;justify-content:space-between;align-items:center;gap:8px}.rwto-sz{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.rwto-sz button{min-width:42px;min-height:38px;border:1.5px solid var(--line);background:#fff;border-radius:10px;font-weight:800;font-size:13px;padding:0 8px;color:var(--ink)}.rwto-sz button.on{background:var(--navy);color:#fff;border-color:var(--navy)}.rwto-sz button[disabled]{opacity:.35;text-decoration:line-through}.rwto-sz.miss button:not([disabled]){border-color:#e11d48}.rwto-mini{background:none;border:0;color:var(--mut);font-weight:700;font-size:12px;text-decoration:underline;padding:4px 0}.rwto-on{border:1.5px solid var(--line);background:#fff;border-radius:999px;font-size:11.5px;font-weight:800;padding:4px 9px;color:var(--mut)}.rwto-on.on{background:#e8f7ee;border-color:#9ad9b3;color:#127a3e}.rwto-warn{color:#e11d48;font-size:12px;font-weight:800;margin-top:4px}' +
@@ -152,7 +154,8 @@
     photo: null,            // { im, url }
     sel: [],                // [{ p, detail, combo }]
     active: { top: null, bottom: null },
-    views: {}, lookKey: '', angle: 0, busy: false
+    views: {}, lookKey: '', busy: false,
+    spin: null, mode: 'photo', rot: 0, tilt: 0, auto: false
   };
   var el = {};
 
@@ -325,8 +328,8 @@
   /* ---------- photo ---------- */
   function setPhoto(src) {
     return loadImage(src).then(function (im) {
-      S.photo = { im: im, url: src }; S.views = {}; S.lookKey = '';
-      el.ph.textContent = ''; el.ph.appendChild(h('img', { src: src, alt: T.you }));
+      S.photo = { im: im, url: src }; S.views = {}; S.lookKey = ''; S.spin = null; S.mode = 'photo';
+      el.upPh.textContent = ''; el.upPh.appendChild(h('img', { src: src, alt: T.you }));
       el.galBtn.textContent = T.change;
       renderStage(); track('TryOnPhoto', {});
     });
@@ -343,80 +346,144 @@
     var it = find(id); if (!it) return Promise.resolve(null);
     return loadImage(it.p.img).then(function (im) { return toBlob(im, 504, isTop ? [0, 0.17, 1, 1] : null); }).catch(function () { return null; });
   }
-  function generate(view) {
+  function callTryOn(fd) {
+    return fetch(API + '/tryon', { method: 'POST', body: fd }).then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j || {} }; }); });
+  }
+  function generate() {
     if (S.busy) return;
     if (!S.photo) { err(T.need_photo); el.upCard.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
     if (!S.active.top && !S.active.bottom) { err(T.need_piece); el.pick.scrollIntoView({ behavior: 'smooth' }); return; }
     if (triesLeft() <= 0) { err(T.e_limit); return; }
     err(''); S.busy = true; el.gen.setAttribute('disabled', ''); el.fab.className = 'rwto-fab';
-    var key = lookKey(), base = view === 'front' ? null : S.views.front;
+    var key = lookKey();
     var msgI = 0; el.scan.className = 'rwto-scan on'; el.scanTxt.textContent = T.working[0];
     var tick = setInterval(function () { msgI = Math.min(T.working.length - 1, msgI + 1); el.scanTxt.textContent = T.working[msgI]; }, 2200);
-    var person = base ? loadImage(base).then(function (im) { return toBlob(im, 504); }) : toBlob(S.photo.im, 504);
-    var face = base ? Promise.resolve(null) : toBlob(S.photo.im, 504, [0.2, 0, 0.8, 0.3]);
-    Promise.all([person, garmentBlob(S.active.top, true), garmentBlob(S.active.bottom, false), face]).then(function (b) {
+    Promise.all([toBlob(S.photo.im, 504), garmentBlob(S.active.top, true), garmentBlob(S.active.bottom, false), toBlob(S.photo.im, 504, [0.2, 0, 0.8, 0.3])]).then(function (b) {
       var fd = new FormData();
       fd.append('person', b[0], 'person.jpg');
       if (b[1]) fd.append('top', b[1], 'top.jpg');
       if (b[2]) fd.append('bottom', b[2], 'bottom.jpg');
       if (b[3]) fd.append('face', b[3], 'face.jpg');
-      fd.append('view', view);
-      return fetch(API + '/tryon', { method: 'POST', body: fd });
-    }).then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); }).then(function (o) {
-      if (o.j && o.j.image) {
-        if (key !== S.lookKey) { S.views = {}; S.lookKey = key; }
-        S.views[view] = 'data:image/jpeg;base64,' + o.j.image;
+      fd.append('view', 'front');
+      return callTryOn(fd);
+    }).then(function (o) {
+      if (o.j.image) {
+        S.views = { front: 'data:image/jpeg;base64,' + o.j.image }; S.lookKey = key; S.spin = null; S.mode = 'photo';
         setTriesLeft(typeof o.j.remaining === 'number' ? o.j.remaining : Math.max(0, triesLeft() - 1));
-        S.angle = view === 'front' ? 0 : view === 'side' ? 1 : 2;
-        track('TryOnGenerated', { view: view });
-      } else if (o.j && o.j.error === 'daily_limit') { setTriesLeft(0); err(T.e_limit); }
-      else if (o.j && o.j.error === 'free_quota_reached') err(T.e_quota);
+        track('TryOnGenerated', { view: 'front' });
+      } else if (o.j.error === 'daily_limit') { setTriesLeft(0); err(T.e_limit); }
+      else if (o.j.error === 'free_quota_reached') err(T.e_quota);
       else err(T.e_fail);
     }).catch(function () { err(T.e_fail); }).then(function () {
       clearInterval(tick); S.busy = false; el.scan.className = 'rwto-scan'; el.gen.removeAttribute('disabled'); renderStage();
     });
   }
 
-  var VIEWS = ['front', 'side', 'back'];
-  function renderStage() {
-    var fw = el.stage.clientHeight * 0.86 * 0.75;
-    el.stage.style.setProperty('--fw', fw + 'px');
-    var r = fw * 0.2887, fresh = S.lookKey === lookKey() && !!S.views.front;
-    el.turn.style.transform = 'translateZ(' + (-r) + 'px) rotateY(' + (-S.angle * 120) + 'deg)';
-    VIEWS.forEach(function (v, i) {
-      var f = el.faces[i]; f.textContent = '';
-      f.style.transform = 'rotateY(' + (i * 120) + 'deg) translateZ(' + r + 'px)';
-      var src = (fresh && S.views[v]) || (fresh && S.views.front) || (S.photo && S.photo.url);
-      if (src) f.appendChild(h('img', { src: src, alt: '' }));
-      else f.appendChild(h('div', { class: 'ov', style: 'background:none;color:#64748b;font-weight:800;font-size:40px' }, ['🧍']));
-      if (fresh && v !== 'front' && !S.views[v]) {
-        f.appendChild(h('div', { class: 'ov' }, [h('button', { type: 'button', text: '✨ ' + T.genview, onclick: function () { generate(v); } })]));
+  /* 360 spin: eight angle frames made from the finished front image, then a free drag-to-rotate viewer */
+  var ANGLES = ['a0', 'a45', 'a90', 'a135', 'a180', 'a225', 'a270', 'a315'];
+  function generateSpin() {
+    if (S.busy || !S.views.front) return;
+    if (S.spin) { S.mode = 'spin'; S.auto = true; renderStage(); return; }
+    if (triesLeft() <= 0) { err(T.e_limit); return; }
+    err(''); S.busy = true; el.spinBtn.setAttribute('disabled', '');
+    var key = S.lookKey, done = 0, frames = [], minLeft = null, quota = false, limit = false;
+    el.scan.className = 'rwto-scan on'; el.scanTxt.textContent = T.spinning.replace('{n}', '0');
+    loadImage(S.views.front).then(function (im) { return toBlob(im, 504); }).then(function (pb) {
+      function one(v, i) {
+        var fd = new FormData(); fd.append('person', pb, 'person.jpg'); fd.append('view', v);
+        return callTryOn(fd).then(function (o) {
+          if (o.j.image) frames[i] = 'data:image/jpeg;base64,' + o.j.image;
+          else if (o.j.error === 'free_quota_reached') quota = true;
+          else if (o.j.error === 'daily_limit') limit = true;
+          if (typeof o.j.remaining === 'number') minLeft = minLeft === null ? o.j.remaining : Math.min(minLeft, o.j.remaining);
+        }).catch(function () {}).then(function () { done++; el.scanTxt.textContent = T.spinning.replace('{n}', String(done)); });
       }
+      // two batches of four keep the free AI service from being flooded
+      return Promise.all(ANGLES.slice(0, 4).map(function (v, i) { return one(v, i); }))
+        .then(function () { return Promise.all(ANGLES.slice(4).map(function (v, i) { return one(v, i + 4); })); });
+    }).then(function () {
+      var ok = frames.filter(Boolean).length;
+      if (minLeft !== null) setTriesLeft(minLeft);
+      if (ok >= 6 && key === S.lookKey) {
+        for (var i = 0; i < 8; i++) if (!frames[i]) frames[i] = frames[(i + 7) % 8] || frames[(i + 1) % 8];
+        S.spin = frames; S.mode = 'spin'; S.rot = 0; S.tilt = 0; S.auto = true;
+        track('TryOnSpin', {});
+      } else err(limit ? T.e_limit : quota ? T.e_quota : T.e_spin);
+    }).catch(function () { err(T.e_spin); }).then(function () {
+      S.busy = false; el.scan.className = 'rwto-scan'; el.spinBtn.removeAttribute('disabled'); renderStage();
     });
-    Array.prototype.forEach.call(el.viewBtns.children, function (b, i) { b.className = S.angle === i ? 'on' : ''; });
+  }
+
+  /* a short cross-dissolve around the midpoint: two different frames never sit half-mixed on screen */
+  function smooth(x) { x = Math.max(0, Math.min(1, (x - 0.4) / 0.2)); return x * x * (3 - 2 * x); }
+  function drawSpin() {
+    if (!S.spin) return;
+    var a = ((S.rot % 360) + 360) % 360, i = Math.floor(a / 45) % 8, f = (a - i * 45) / 45;
+    if (el.imgA._i !== i) { el.imgA.src = S.spin[i]; el.imgA._i = i; }
+    var j = (i + 1) % 8;
+    if (el.imgB._i !== j) { el.imgB.src = S.spin[j]; el.imgB._i = j; }
+    el.imgB.style.opacity = String(smooth(f));
+    el.face.style.transform = 'translateX(-50%) rotateX(' + S.tilt.toFixed(1) + 'deg)';
+    el.deg.textContent = Math.round(a) + '°';
+  }
+  function renderStage() {
+    var fresh = S.lookKey === lookKey() && !!S.views.front, spin = fresh && S.mode === 'spin' && !!S.spin;
+    el.stage.className = 'rwto-stage' + (spin ? ' spin' : '');
+    el.imgA.style.display = el.imgB.style.display = el.ph.style.display = 'none';
+    if (spin) {
+      el.imgA.style.display = el.imgB.style.display = ''; el.imgA._i = el.imgB._i = -1; drawSpin();
+    } else {
+      el.face.style.transform = 'translateX(-50%)';
+      var src = (fresh && S.views.front) || (S.photo && S.photo.url);
+      if (src) { el.imgA.style.display = ''; el.imgA._i = -1; el.imgA.src = src; el.imgB.style.opacity = '0'; }
+      else el.ph.style.display = '';
+    }
+    el.viewBtns.style.display = fresh && S.spin ? '' : 'none';
+    el.viewBtns.children[0].className = spin ? '' : 'on'; el.viewBtns.children[1].className = spin ? 'on' : '';
+    el.spinBtn.className = 'rwto-spinbtn' + (fresh && !S.spin ? ' on' : '');
     el.gen.textContent = S.views.front && !fresh ? T.regen : T.gen;
     el.gen.style.display = fresh ? 'none' : '';
     el.left.textContent = T.left.replace('{n}', String(triesLeft()));
-    el.dragHint.textContent = fresh ? T.drag : '';
+    el.dragHint.textContent = spin ? T.drag : '';
     el.buy.className = 'rwto-buy' + (fresh && S.sel.length ? ' on' : '');
     el.fab.className = 'rwto-fab' + (!fresh && !S.busy && (S.active.top || S.active.bottom) ? ' on' : '');
   }
   function bindDrag() {
-    var sx = null, start = 0;
-    el.stage.addEventListener('pointerdown', function (e) { if (e.target.tagName === 'BUTTON') return; sx = e.clientX; start = S.angle; el.turn.className = 'rwto-turn drag'; });
-    window.addEventListener('pointermove', function (e) {
-      if (sx === null) return;
-      var d = (e.clientX - sx) / (el.stage.clientWidth * 0.6), fw = el.stage.clientHeight * 0.86 * 0.75, r = fw * 0.2887;
-      el.turn.style.transform = 'translateZ(' + (-r) + 'px) rotateY(' + (-(start - d) * 120) + 'deg)';
-      el.turn._d = d;
+    var down = false, lx = 0, ly = 0, vel = 0, last = 0, autoT = 0, wasAuto = false;
+    function spinning() { return el.stage.className.indexOf('spin') > -1; }
+    el.stage.addEventListener('pointerdown', function (e) {
+      if (!spinning()) return;
+      down = true; S.auto = false; lx = e.clientX; ly = e.clientY; vel = 0;
+      try { el.stage.setPointerCapture(e.pointerId); } catch (x) {}
     });
-    window.addEventListener('pointerup', function () {
-      if (sx === null) return; sx = null; el.turn.className = 'rwto-turn';
-      var d = el.turn._d || 0; el.turn._d = 0;
-      if (Math.abs(d) > 0.18) S.angle = ((start - Math.sign(d)) % 3 + 3) % 3;
-      renderStage();
+    el.stage.addEventListener('pointermove', function (e) {
+      if (!down) return;
+      var dx = e.clientX - lx, dy = e.clientY - ly, k = 300 / Math.max(240, el.stage.clientWidth);
+      S.rot += dx * k; vel = dx * k;
+      S.tilt = Math.max(-14, Math.min(14, S.tilt - dy * 0.12));
+      lx = e.clientX; ly = e.clientY; drawSpin();
     });
-    window.addEventListener('resize', renderStage);
+    function up() { down = false; }
+    el.stage.addEventListener('pointerup', up); el.stage.addEventListener('pointercancel', up);
+    function frame(t) {
+      var dt = last ? Math.min(50, t - last) : 16; last = t;
+      if (S.auto && !wasAuto) autoT = Math.round(S.rot / 45) * 900;
+      wasAuto = S.auto;
+      if (spinning() && !down) {
+        if (S.auto) {
+          // show-off turn: hold each angle briefly, then glide to the next one
+          autoT += dt; var st = Math.floor(autoT / 900), p = Math.max(0, (autoT % 900 - 550) / 350);
+          S.rot = (st + p * p * (3 - 2 * p)) * 45; drawSpin();
+        } else if (Math.abs(vel) > 0.05) { vel = Math.max(-14, Math.min(14, vel)); S.rot += vel; vel *= 0.9; S.tilt *= 0.95; drawSpin(); }
+        else {
+          // settle on the nearest real angle
+          var target = Math.round(S.rot / 45) * 45;
+          if (Math.abs(target - S.rot) > 0.2 || Math.abs(S.tilt) > 0.2) { S.rot += (target - S.rot) * 0.18; S.tilt *= 0.9; drawSpin(); }
+        }
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
   }
 
   /* ---------- build ---------- */
@@ -424,11 +491,11 @@
     var style = document.createElement('style'); style.textContent = CSS; document.head.appendChild(style);
     var fileCam = h('input', { type: 'file', accept: 'image/*', capture: 'environment', style: 'display:none', onchange: onFile });
     var fileGal = h('input', { type: 'file', accept: 'image/*', style: 'display:none', onchange: onFile });
-    el.ph = h('div', { class: 'rwto-ph' }, ['🧍']);
+    el.upPh = h('div', { class: 'rwto-ph' }, ['🧍']);
     el.galBtn = h('button', { type: 'button', class: 'rwto-b alt', text: T.gal, onclick: function () { fileGal.click(); } });
     el.upCard = h('div', { class: 'rwto-card' }, [
       h('h2', { class: 'rwto-h' }, [h('i', { text: '1' }), T.up_t]), h('p', { class: 'rwto-sub', text: T.up_s }),
-      h('div', { class: 'rwto-up' }, [el.ph, h('div', null, [
+      h('div', { class: 'rwto-up' }, [el.upPh, h('div', null, [
         h('div', { class: 'rwto-btns' }, [h('button', { type: 'button', class: 'rwto-b', text: T.cam, onclick: function () { fileCam.click(); } }), el.galBtn]),
         h('button', { type: 'button', class: 'rwto-link', text: T.model, onclick: function () { setPhoto(SAMPLE_MODEL).then(function () { el.pick.scrollIntoView({ behavior: 'smooth' }); }); } }),
         h('p', { class: 'rwto-priv', text: T.priv })
@@ -437,15 +504,19 @@
     el.seg = h('div', { class: 'rwto-seg' }); el.chips = h('div', { class: 'rwto-chips' }); el.prods = h('div', { class: 'rwto-prods' });
     el.pick = h('div', { class: 'rwto-card' }, [h('h2', { class: 'rwto-h' }, [h('i', { text: '2' }), T.pick_t]), h('p', { class: 'rwto-sub', text: T.pick_s }), el.seg, el.chips, el.prods]);
 
-    el.turn = h('div', { class: 'rwto-turn' }); el.faces = VIEWS.map(function () { var f = h('div', { class: 'rwto-face' }); el.turn.appendChild(f); return f; });
+    el.imgA = h('img', { alt: '', draggable: 'false' }); el.imgB = h('img', { alt: '', draggable: 'false', style: 'opacity:0' });
+    el.ph = h('div', { class: 'ph', text: '🧍' }); el.face = h('div', { class: 'rwto-face' }, [el.imgA, el.imgB, el.ph]); el.deg = h('span', { class: 'rwto-deg', text: '0°' });
     el.scanTxt = h('span'); el.scan = h('div', { class: 'rwto-scan' }, [el.scanTxt]);
-    el.stage = h('div', { class: 'rwto-stage' }, [h('div', { class: 'rwto-floor' }), el.turn, el.scan]);
-    el.viewBtns = h('div', { class: 'rwto-views' }, VIEWS.map(function (v, i) { return h('button', { type: 'button', text: T[v], onclick: function () { S.angle = i; renderStage(); } }); }));
-    el.gen = h('button', { type: 'button', class: 'rwto-gen', text: T.gen, onclick: function () { generate('front'); } });
+    el.stage = h('div', { class: 'rwto-stage' }, [h('div', { class: 'rwto-floor' }), el.face, el.deg, el.scan]);
+    el.viewBtns = h('div', { class: 'rwto-views' }, [
+      h('button', { type: 'button', text: T.tab_photo, onclick: function () { S.mode = 'photo'; renderStage(); } }),
+      h('button', { type: 'button', text: T.tab_3d, onclick: function () { S.mode = 'spin'; S.auto = true; renderStage(); } })]);
+    el.spinBtn = h('button', { type: 'button', class: 'rwto-spinbtn', text: T.spin, onclick: generateSpin });
+    el.gen = h('button', { type: 'button', class: 'rwto-gen', text: T.gen, onclick: function () { generate(); } });
     el.left = h('span'); el.dragHint = h('span'); el.err = h('div', { class: 'rwto-err' });
     el.buy = h('button', { type: 'button', class: 'rwto-buy', text: T.buy, onclick: order });
-    el.fab = h('button', { type: 'button', class: 'rwto-fab', text: T.fab, onclick: function () { el.stage.scrollIntoView({ behavior: 'smooth', block: 'center' }); generate('front'); } });
-    var stageCard = h('div', { class: 'rwto-card' }, [h('h2', { class: 'rwto-h' }, [h('i', { text: '3' }), T.st_t]), el.stage, el.viewBtns, el.gen, el.buy, el.err,
+    el.fab = h('button', { type: 'button', class: 'rwto-fab', text: T.fab, onclick: function () { el.stage.scrollIntoView({ behavior: 'smooth', block: 'center' }); generate(); } });
+    var stageCard = h('div', { class: 'rwto-card' }, [h('h2', { class: 'rwto-h' }, [h('i', { text: '3' }), T.st_t]), el.stage, el.viewBtns, el.gen, el.spinBtn, el.buy, el.err,
       h('div', { class: 'rwto-meta' }, [el.left, el.dragHint]), h('p', { class: 'rwto-note', text: T.note })]);
     el.trayTitle = h('h2', { class: 'rwto-h', text: T.tray }); el.tray = h('div');
     el.trayCard = h('div', { class: 'rwto-card' }, [el.trayTitle, el.tray]);
