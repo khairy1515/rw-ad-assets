@@ -1,4 +1,4 @@
-/* RW TRY-ON backend v7 (Cloudflare Worker, free Workers AI allowance)
+/* RW TRY-ON backend v8 (Cloudflare Worker, free Workers AI allowance)
  * GET  /try        the standalone try-on page (one instant HTML file with the product data and page code inside)
  * GET  /img        same-origin copy of a store product image, for the standalone page
  * GET  /order-items  cart lines for the pieces chosen on the standalone page, built from the store's own product data
@@ -19,6 +19,7 @@ const MAX_IMAGE_BYTES = 900 * 1024;
 const ASSETS = 'https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/tryon/';
 // measured on 2026-12-22: roughly 240 neurons per output megapixel
 const COST_FRONT = 190, COST_SPIN = 430, SPIN_UNTIL = 7000; // after SPIN_UNTIL neurons today, keep the rest for photo-only try-ons
+const SPIN_ENABLED = false;          // side and rear views (360 spin) are off: the engine changed the person's face in them
 const CACHE_SECONDS = 1800;          // product data cache (KV free plan allows 1,000 writes a day, so keep this long)
 
 const SPIN_BASE = 'The same person from image 0, with the same face, hair, body and exactly the same outfit and shoes. No logos, emblems or text on the clothes. Full body from head to shoes, standing straight, arms relaxed at the sides, centred in the frame, small margin above the head and below the shoes. Plain light grey seamless studio background, soft even light, soft shadow on the floor. Realistic photograph. ';
@@ -164,7 +165,7 @@ export default {
     const path = url.pathname;
 
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
-    if (path === '/health') return json({ ok: true, ai: !!env.AI, limit: !!env.RL, v: 7 }, 200, origin);
+    if (path === '/health') return json({ ok: true, ai: !!env.AI, limit: !!env.RL, v: 8, spin: SPIN_ENABLED }, 200, origin);
 
     // standalone page: product data + page code inside one HTML file, so it is usable as soon as it arrives
     if (request.method === 'GET' && (path === '/' || path === '/try')) {
@@ -238,6 +239,7 @@ export default {
     const view = String(form.get('view') || 'front');
     if (!isImage(person)) return json({ error: 'person_required' }, 400, origin);
     const spin = SPIN[view] || '';
+    if (spin && !SPIN_ENABLED) return json({ error: 'spin_disabled' }, 403, origin);
     const hasTop = !spin && isImage(top), hasBottom = !spin && isImage(bottom);
     if (!spin && !hasTop && !hasBottom) return json({ error: 'garment_required' }, 400, origin);
 
@@ -253,7 +255,7 @@ export default {
       } else {
         if (used >= DAILY_PER_VISITOR) return json({ error: 'daily_limit', remaining: 0 }, 429, origin);
         try { g = JSON.parse((await env.RL.get(gkey)) || '{"n":0}'); } catch (e) { g = { n: 0 }; }
-        auto3d = String(form.get('want3d') || '') === '1' && (g.n + COST_FRONT + COST_SPIN) <= SPIN_UNTIL;
+        auto3d = SPIN_ENABLED && String(form.get('want3d') || '') === '1' && (g.n + COST_FRONT + COST_SPIN) <= SPIN_UNTIL;
       }
     }
 
