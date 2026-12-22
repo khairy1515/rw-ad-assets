@@ -139,6 +139,13 @@ function pageHtml(en, bootJson, code) {
     '<script>window.__RWTO_BOOT=' + bootJson.replace(/</g, '\\u003c') + ';</script>' +
     '<script>' + code.replace(/<\/script/gi, '<\\/script') + '</script></body></html>';
 }
+/* page code for /try: kept in KV for fifteen minutes so the page does not wait on the repo; /try?fresh=1 reloads it now */
+async function pageCode(env, fresh) {
+  if (env.RL && !fresh) { const hit = await env.RL.get('apps1'); if (hit) return hit; }
+  const code = await fetch(ASSETS + 'app.s.js', fresh ? {} : { cf: { cacheTtl: 60, cacheEverything: true } }).then((r) => (r.ok ? r.text() : '')).catch(() => '');
+  if (env.RL && code) { try { await env.RL.put('apps1', code, { expirationTtl: 900 }); } catch (e) {} }
+  return code;
+}
 async function bootText(env) {
   let bootJson = env.RL ? await env.RL.get('boot5') : null;
   if (!bootJson) {
@@ -161,11 +168,10 @@ export default {
     // standalone page: product data + page code inside one HTML file, so it is usable as soon as it arrives
     if (request.method === 'GET' && (path === '/' || path === '/try')) {
       try {
-        const codeP = fetch(ASSETS + 'app.s.js', { cf: { cacheTtl: 60, cacheEverything: true } }).then((r) => (r.ok ? r.text() : ''));
-        const bootJson = await bootText(env);
-        const code = await codeP;
+        const fresh = url.searchParams.get('fresh') === '1';
+        const [bootJson, code] = await Promise.all([bootText(env), pageCode(env, fresh)]);
         if (!code) return new Response('Temporarily unavailable', { status: 502 });
-        return new Response(pageHtml(url.searchParams.get('lang') === 'en', bootJson, code), { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=60', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Content-Security-Policy': "frame-ancestors 'self'" } });
+        return new Response(pageHtml(url.searchParams.get('lang') === 'en', bootJson, code), { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': fresh ? 'no-store' : 'public, max-age=60', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Content-Security-Policy': "frame-ancestors 'self'" } });
       } catch (e) {
         return new Response('Temporarily unavailable', { status: 502 });
       }
