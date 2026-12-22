@@ -116,7 +116,7 @@
     return e;
   }
   function money(n) { return (Math.round(n * 100) / 100).toFixed(2).replace(/\.00$/, '') + ' ' + SAR; }
-  function thumb(u, w) { return STORE + '/_next/image?url=' + encodeURIComponent(u) + '&w=' + w + '&q=70'; }
+  function thumb(u, w) { return /^https?:/.test(u) ? u : STORE + u; }
   /* same-origin copy of a store image, so it can be drawn on a canvas */
   function cv(u, w) { return /^(data:|blob:)/.test(u) ? u : API + '/img?u=' + encodeURIComponent(u) + '&w=' + (w || 640); }
   function imgEl(u, w, cls) {
