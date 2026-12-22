@@ -1,4 +1,4 @@
-/* RW TRY-ON backend v6 (Cloudflare Worker, free Workers AI allowance)
+/* RW TRY-ON backend v7 (Cloudflare Worker, free Workers AI allowance)
  * GET  /try        the standalone try-on page (one instant HTML file with the product data and page code inside)
  * GET  /img        same-origin copy of a store product image, for the standalone page
  * GET  /order-items  cart lines for the pieces chosen on the standalone page, built from the store's own product data
@@ -21,7 +21,7 @@ const ASSETS = 'https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/t
 const COST_FRONT = 190, COST_SPIN = 430, SPIN_UNTIL = 7000; // after SPIN_UNTIL neurons today, keep the rest for photo-only try-ons
 const CACHE_SECONDS = 1800;          // product data cache (KV free plan allows 1,000 writes a day, so keep this long)
 
-const SPIN_BASE = 'The same person from image 0, with the same face, hair, body and exactly the same outfit and shoes. Full body from head to shoes, standing straight, arms relaxed at the sides, centred in the frame, small margin above the head and below the shoes. Plain light grey seamless studio background, soft even light, soft shadow on the floor. Realistic photograph. ';
+const SPIN_BASE = 'The same person from image 0, with the same face, hair, body and exactly the same outfit and shoes. No logos, emblems or text on the clothes. Full body from head to shoes, standing straight, arms relaxed at the sides, centred in the frame, small margin above the head and below the shoes. Plain light grey seamless studio background, soft even light, soft shadow on the floor. Realistic photograph. ';
 const SPIN = {
   a0: 'Front view, facing the camera.',
   a45: 'Front three-quarter view: the body and the face are turned 45 degrees toward the right edge of the image.',
@@ -60,7 +60,8 @@ function buildPrompt(hasTop, hasBottom, faceIndex) {
   else parts.push('Dress the person from image 0 in the trousers from image 1. Keep their own top.');
   parts.push('Keep the same face, hair, beard, skin tone, body shape and height.');
   if (faceIndex) parts.push('Image ' + faceIndex + ' is a close-up of the same person: match this face exactly.');
-  parts.push('Copy each garment exactly: same colour, fabric, collar, buttons, pockets, chest logo and fit. Do not invent prints or logos.');
+  parts.push('Copy each garment: same colour, fabric texture, collar, buttons, pockets and fit. If the fabric has stripes or an all-over pattern, keep it.');
+  parts.push('Leave out every logo, emblem, embroidery, badge, label and all text or lettering: the chest, sleeves and pockets are completely plain, with no logo and no writing anywhere on the clothes.');
   parts.push('Full body from head to shoes, full-length trousers, fully dressed, modest.');
   parts.push('Front view, facing the camera. Realistic photograph, natural light, sharp details.');
   return parts.join(' ');
@@ -163,7 +164,7 @@ export default {
     const path = url.pathname;
 
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
-    if (path === '/health') return json({ ok: true, ai: !!env.AI, limit: !!env.RL, v: 6 }, 200, origin);
+    if (path === '/health') return json({ ok: true, ai: !!env.AI, limit: !!env.RL, v: 7 }, 200, origin);
 
     // standalone page: product data + page code inside one HTML file, so it is usable as soon as it arrives
     if (request.method === 'GET' && (path === '/' || path === '/try')) {
