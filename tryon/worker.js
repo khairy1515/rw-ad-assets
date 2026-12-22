@@ -1,5 +1,5 @@
 /* RW TRY-ON backend (Cloudflare Worker, free Workers AI allowance)
- * POST /tryon  multipart: person, top?, bottom?, face? (images under 512px), view=front|side|back|sheet (sheet = 8-angle turnaround)
+ * POST /tryon  multipart: person, top?, bottom?, face? (images under 512px), view=front|side|back, or a0..a315 for one 360-spin frame made from the front result
  * GET /app.js, /catalog.json  page code and product list, served from the GitHub repo
  * Returns { image: <base64 jpeg/png>, remaining: <tries left today> }
  * Photos are processed in memory only. Nothing is stored.
@@ -38,13 +38,19 @@ function isImage(f) {
   return f && typeof f === 'object' && typeof f.arrayBuffer === 'function' &&
     /^image\/(jpeg|png|webp)$/.test(f.type || '') && f.size > 0 && f.size <= MAX_IMAGE_BYTES;
 }
-const SHEET_BASE = 'Character turnaround sheet of the person from image 0: same face, hair, body and exactly the same outfit and shoes in every view. ';
-const SHEET_END = ' Full body from head to shoes, standing straight, arms relaxed at the sides, same pose and same size in every view, each view centred in its own cell. Plain light grey studio background, even soft light, no text, no labels, no lines. Realistic photograph.';
-const SHEETS = {
-  a: { w: 1920, h: 1920, p: 'Eight views in a grid of 4 columns and 2 rows. Top row, left to right: front view; turned 45 degrees; side profile; back three-quarter view. Bottom row, left to right: back view; back three-quarter view from the other side; opposite side profile; front three-quarter view from the other side.' },
-  b: { w: 1920, h: 960, p: 'Four views side by side in one row, left to right: front view; side profile facing right; back view; side profile facing left.' },
-  c: { w: 1920, h: 640, p: 'Six views side by side in one row, like a rotating turntable, left to right: front view; front three-quarter view; side profile; back three-quarter view; back view; opposite side profile.' },
+/* 360 spin: eight angle frames made from the finished front image (image 0), on one shared studio backdrop */
+const SPIN_BASE = 'The same person from image 0, with the same face, hair, body and exactly the same outfit and shoes. Full body from head to shoes, standing straight, arms relaxed at the sides, centred in the frame, small margin above the head and below the shoes. Plain light grey seamless studio background, soft even light, soft shadow on the floor. Realistic photograph. ';
+const SPIN = {
+  a0: 'Front view, facing the camera.',
+  a45: 'Front three-quarter view: the body and the face are turned 45 degrees toward the right edge of the image.',
+  a90: 'Exact side profile view: the whole body and the face point toward the right edge of the image.',
+  a135: 'Back three-quarter view: seen from behind at an angle, the body points away from the camera and toward the right edge of the image, the face is mostly hidden.',
+  a180: 'Back view: seen directly from behind, the back of the head and the back of the outfit, no face visible.',
+  a225: 'Back three-quarter view: seen from behind at an angle, the body points away from the camera and toward the left edge of the image, the face is mostly hidden.',
+  a270: 'Exact side profile view: the whole body and the face point toward the left edge of the image.',
+  a315: 'Front three-quarter view: the body and the face are turned 45 degrees toward the left edge of the image.',
 };
+const UNIT_FRONT = 4, UNIT_SPIN = 1; // quarter-units: one photo try-on = 1 try, one spin frame = a quarter try
 function buildPrompt(hasTop, hasBottom, view, faceIndex) {
   const parts = [];
   if (hasTop && hasBottom) {
@@ -86,26 +92,26 @@ export default {
     const face = form.get('face');
     const view = String(form.get('view') || 'front');
     if (!isImage(person)) return json({ error: 'person_required' }, 400, origin);
-    const isSheet = view === 'sheet';
-    const hasTop = !isSheet && isImage(top), hasBottom = !isSheet && isImage(bottom);
-    if (!isSheet && !hasTop && !hasBottom) return json({ error: 'garment_required' }, 400, origin);
-    const sheet = isSheet ? (SHEETS[String(form.get('layout') || 'a')] || SHEETS.a) : null;
+    const spin = SPIN[view] || '';
+    const hasTop = !spin && isImage(top), hasBottom = !spin && isImage(bottom);
+    if (!spin && !hasTop && !hasBottom) return json({ error: 'garment_required' }, 400, origin);
+    const cost = spin ? UNIT_SPIN : UNIT_FRONT;
 
     // Per-visitor daily limit (optional KV binding RL)
     let used = 0, key = null;
     if (env.RL) {
       const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
-      key = 'rl:' + new Date().toISOString().slice(0, 10) + ':' + ip;
+      key = 'rl4:' + new Date().toISOString().slice(0, 10) + ':' + ip;
       used = parseInt((await env.RL.get(key)) || '0', 10) || 0;
-      if (used >= DAILY_PER_VISITOR) return json({ error: 'daily_limit', remaining: 0 }, 429, origin);
+      if (used + cost > DAILY_PER_VISITOR * 4) return json({ error: 'daily_limit', remaining: Math.floor(Math.max(0, DAILY_PER_VISITOR * 4 - used) / 4) }, 429, origin);
     }
 
     const ai = new FormData();
-    const hasFace = !isSheet && isImage(face);
+    const hasFace = !spin && isImage(face);
     const faceIndex = hasFace ? 1 + (hasTop ? 1 : 0) + (hasBottom ? 1 : 0) : 0;
-    ai.append('prompt', sheet ? SHEET_BASE + sheet.p + SHEET_END : buildPrompt(hasTop, hasBottom, view, faceIndex));
-    ai.append('width', String(sheet ? sheet.w : 768));
-    ai.append('height', String(sheet ? sheet.h : 1024));
+    ai.append('prompt', spin ? SPIN_BASE + spin : buildPrompt(hasTop, hasBottom, view, faceIndex));
+    ai.append('width', spin ? '512' : '768');
+    ai.append('height', spin ? '768' : '1024');
     let i = 0;
     ai.append('input_image_' + (i++), person);
     if (hasTop) ai.append('input_image_' + (i++), top);
@@ -127,7 +133,8 @@ export default {
     const image = out && (out.image || (out.result && out.result.image));
     if (!image) return json({ error: 'ai_failed', detail: 'no image' }, 502, origin);
 
-    if (env.RL && key) await env.RL.put(key, String(used + 1), { expirationTtl: 60 * 60 * 26 });
-    return json({ image, remaining: env.RL ? Math.max(0, DAILY_PER_VISITOR - used - 1) : null }, 200, origin);
+    // parallel spin frames can race on this counter; that only makes the limit slightly more generous
+    if (env.RL && key) await env.RL.put(key, String(used + cost), { expirationTtl: 60 * 60 * 26 });
+    return json({ image, remaining: env.RL ? Math.floor(Math.max(0, DAILY_PER_VISITOR * 4 - used - cost) / 4) : null }, 200, origin);
   },
 };
