@@ -1,4 +1,4 @@
-/* RW TRY-ON backend v8 (Cloudflare Worker, free Workers AI allowance)
+/* RW TRY-ON backend v9 (Cloudflare Worker, free Workers AI allowance)
  * GET  /try        the standalone try-on page (one instant HTML file with the product data and page code inside)
  * GET  /img        same-origin copy of a store product image, for the standalone page
  * GET  /order-items  cart lines for the pieces chosen on the standalone page, built from the store's own product data
@@ -19,6 +19,7 @@ const MAX_IMAGE_BYTES = 900 * 1024;
 const ASSETS = 'https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/tryon/';
 // measured on 2026-12-22: roughly 240 neurons per output megapixel
 const COST_FRONT = 190, COST_SPIN = 430, SPIN_UNTIL = 7000; // after SPIN_UNTIL neurons today, keep the rest for photo-only try-ons
+const DAILY_NEURON_CAP = 60000;       // about 300 try-ons a day; with 10,000 free, at most about $0.55 a day on Workers Paid
 const SPIN_ENABLED = false;          // side and rear views (360 spin) are off: the engine changed the person's face in them
 const CACHE_SECONDS = 1800;          // product data cache (KV free plan allows 1,000 writes a day, so keep this long)
 
@@ -165,7 +166,7 @@ export default {
     const path = url.pathname;
 
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
-    if (path === '/health') return json({ ok: true, ai: !!env.AI, limit: !!env.RL, v: 8, spin: SPIN_ENABLED }, 200, origin);
+    if (path === '/health') return json({ ok: true, ai: !!env.AI, limit: !!env.RL, v: 9, spin: SPIN_ENABLED, cap: DAILY_NEURON_CAP }, 200, origin);
 
     // standalone page: product data + page code inside one HTML file, so it is usable as soon as it arrives
     if (request.method === 'GET' && (path === '/' || path === '/try')) {
@@ -255,6 +256,7 @@ export default {
       } else {
         if (used >= DAILY_PER_VISITOR) return json({ error: 'daily_limit', remaining: 0 }, 429, origin);
         try { g = JSON.parse((await env.RL.get(gkey)) || '{"n":0}'); } catch (e) { g = { n: 0 }; }
+        if ((g.n || 0) + COST_FRONT > DAILY_NEURON_CAP) return json({ error: 'free_quota_reached', detail: 'daily cap reached' }, 429, origin);
         auto3d = SPIN_ENABLED && String(form.get('want3d') || '') === '1' && (g.n + COST_FRONT + COST_SPIN) <= SPIN_UNTIL;
       }
     }
