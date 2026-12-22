@@ -9,6 +9,7 @@
   var API = 'https://rw-tryon.khairy15.workers.dev';
   var CART_KEY = 'shofni-v2-cart';
   var DAILY = 10;
+  var SPIN_ON = false; // side and rear views (360 spin) are off: the engine changed the person's face in them. Front view only.
   var SAMPLE_MODEL = '/uploads/cmt7oolr8000011chg2aqco5f/1797230200709-xyafz7i-ES226-MPO1036-YLW_2.jpg';
   var AR = (document.documentElement.lang || 'ar').toLowerCase().indexOf('en') !== 0;
   var SAR = '\u20C1';
@@ -353,12 +354,12 @@
       if (b[1]) fd.append('top', b[1], 'top.jpg');
       if (b[2]) fd.append('bottom', b[2], 'bottom.jpg');
       if (b[3]) fd.append('face', b[3], 'face.jpg');
-      fd.append('view', 'front'); fd.append('want3d', '1');
+      fd.append('view', 'front'); if (SPIN_ON) fd.append('want3d', '1');
       return callTryOn(fd);
     }).then(function (o) {
       if (o.j.image) {
         S.views = { front: 'data:image/jpeg;base64,' + o.j.image }; S.lookKey = key; S.spin = null; S.mode = 'photo';
-        S.no3d = o.j.auto3d === false; S.spinFail = false; want3d = !S.no3d;
+        S.no3d = !SPIN_ON || o.j.auto3d === false; S.spinFail = false; want3d = !S.no3d;
         setTriesLeft(typeof o.j.remaining === 'number' ? o.j.remaining : Math.max(0, triesLeft() - 1));
         track('TryOnGenerated', { view: 'front' });
       } else if (o.j.error === 'daily_limit') { setTriesLeft(0); err(T.e_limit); }
@@ -373,6 +374,7 @@
   /* 360 spin: eight angle frames made from the finished front image, then a free drag-to-rotate viewer */
   var ANGLES = ['a0', 'a45', 'a90', 'a135', 'a180', 'a225', 'a270', 'a315'];
   function generateSpin() {
+    if (!SPIN_ON) return;
     if (!S.views.front || S.spinKey === S.lookKey) return;
     if (S.spin) { S.mode = 'spin'; S.auto = true; renderStage(); return; }
     err(''); S.spinFail = false;
