@@ -414,7 +414,8 @@
     });
   }
 
-  function smooth(x) { x = Math.max(0, Math.min(1, (x - 0.2) / 0.6)); return x * x * (3 - 2 * x); }
+  /* a short cross-dissolve around the midpoint: two different frames never sit half-mixed on screen */
+  function smooth(x) { x = Math.max(0, Math.min(1, (x - 0.4) / 0.2)); return x * x * (3 - 2 * x); }
   function drawSpin() {
     if (!S.spin) return;
     var a = ((S.rot % 360) + 360) % 360, i = Math.floor(a / 45) % 8, f = (a - i * 45) / 45;
@@ -448,7 +449,7 @@
     el.fab.className = 'rwto-fab' + (!fresh && !S.busy && (S.active.top || S.active.bottom) ? ' on' : '');
   }
   function bindDrag() {
-    var down = false, lx = 0, ly = 0, vel = 0, last = 0;
+    var down = false, lx = 0, ly = 0, vel = 0, last = 0, autoT = 0, wasAuto = false;
     function spinning() { return el.stage.className.indexOf('spin') > -1; }
     el.stage.addEventListener('pointerdown', function (e) {
       if (!spinning()) return;
@@ -466,9 +467,19 @@
     el.stage.addEventListener('pointerup', up); el.stage.addEventListener('pointercancel', up);
     function frame(t) {
       var dt = last ? Math.min(50, t - last) : 16; last = t;
+      if (S.auto && !wasAuto) autoT = Math.round(S.rot / 45) * 900;
+      wasAuto = S.auto;
       if (spinning() && !down) {
-        if (S.auto) { S.rot += dt * 0.03; drawSpin(); }
-        else if (Math.abs(vel) > 0.05) { S.rot += vel; vel *= 0.94; S.tilt *= 0.97; drawSpin(); }
+        if (S.auto) {
+          // show-off turn: hold each angle briefly, then glide to the next one
+          autoT += dt; var st = Math.floor(autoT / 900), p = Math.max(0, (autoT % 900 - 550) / 350);
+          S.rot = (st + p * p * (3 - 2 * p)) * 45; drawSpin();
+        } else if (Math.abs(vel) > 0.05) { S.rot += vel; vel *= 0.94; S.tilt *= 0.97; drawSpin(); }
+        else {
+          // settle on the nearest real angle
+          var target = Math.round(S.rot / 45) * 45;
+          if (Math.abs(target - S.rot) > 0.2 || Math.abs(S.tilt) > 0.2) { S.rot += (target - S.rot) * 0.18; S.tilt *= 0.9; drawSpin(); }
+        }
       }
       requestAnimationFrame(frame);
     }
