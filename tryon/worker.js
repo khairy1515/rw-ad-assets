@@ -165,7 +165,7 @@ export default {
         const bootJson = await bootText(env);
         const code = await codeP;
         if (!code) return new Response('Temporarily unavailable', { status: 502 });
-        return new Response(pageHtml(url.searchParams.get('lang') === 'en', bootJson, code), { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=60', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin' } });
+        return new Response(pageHtml(url.searchParams.get('lang') === 'en', bootJson, code), { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=60', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Content-Security-Policy': "frame-ancestors 'self'" } });
       } catch (e) {
         return new Response('Temporarily unavailable', { status: 502 });
       }
@@ -174,11 +174,9 @@ export default {
     if (request.method === 'GET' && path === '/img') {
       let rel = url.searchParams.get('u') || '';
       if (rel.startsWith(STORE + '/')) rel = rel.slice(STORE.length);
-      const w = [128, 256, 384, 640, 750, 828, 1080].includes(+url.searchParams.get('w')) ? +url.searchParams.get('w') : 640;
       if (!/^\/uploads\/[A-Za-z0-9._\-\/%]{3,300}$/.test(rel) || rel.includes('..') || rel.includes('//')) return json({ error: 'bad_request' }, 400, origin);
       try {
-        let r = await fetch(STORE + '/_next/image?url=' + encodeURIComponent(rel) + '&w=' + w + '&q=75', { headers: { accept: 'image/webp,image/jpeg,image/png' }, cf: { cacheTtl: 86400, cacheEverything: true } });
-        if (!r.ok) r = await fetch(STORE + rel, { cf: { cacheTtl: 86400, cacheEverything: true } });
+        const r = await fetch(STORE + rel, { cf: { cacheTtl: 86400, cacheEverything: true } });
         const ct = r.headers.get('content-type') || '';
         if (!r.ok || !/^image\/(jpeg|png|webp|avif)/.test(ct)) return json({ error: 'not_found' }, 404, origin);
         return new Response(r.body, { status: 200, headers: { 'Content-Type': ct, 'Cache-Control': 'public, max-age=86400', 'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff' } });
