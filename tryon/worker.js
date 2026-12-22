@@ -1,4 +1,4 @@
-/* RW TRY-ON backend v9 (Cloudflare Worker, free Workers AI allowance)
+/* RW TRY-ON backend v10 (Cloudflare Worker, free Workers AI allowance)
  * GET  /try        the standalone try-on page (one instant HTML file with the product data and page code inside)
  * GET  /img        same-origin copy of a store product image, for the standalone page
  * GET  /order-items  cart lines for the pieces chosen on the standalone page, built from the store's own product data
@@ -14,7 +14,7 @@ const MODEL = '@cf/black-forest-labs/flux-2-klein-4b';
 const STORE = 'https://riversworld.net';
 const SELF = 'https://rw-tryon.khairy15.workers.dev';
 const ALLOWED_ORIGINS = [STORE, 'https://www.riversworld.net', SELF];
-const DAILY_PER_VISITOR = 10;          // complete try-ons per visitor per day
+const DAILY_PER_VISITOR = 50;          // complete try-ons per visitor per day
 const MAX_IMAGE_BYTES = 900 * 1024;
 const ASSETS = 'https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/tryon/';
 // measured on 2026-12-22: roughly 240 neurons per output megapixel
@@ -166,7 +166,7 @@ export default {
     const path = url.pathname;
 
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
-    if (path === '/health') return json({ ok: true, ai: !!env.AI, limit: !!env.RL, v: 9, spin: SPIN_ENABLED, cap: DAILY_NEURON_CAP }, 200, origin);
+    if (path === '/health') return json({ ok: true, ai: !!env.AI, limit: !!env.RL, v: 10, spin: SPIN_ENABLED, cap: DAILY_NEURON_CAP, perVisitor: DAILY_PER_VISITOR }, 200, origin);
 
     // standalone page: product data + page code inside one HTML file, so it is usable as soon as it arrives
     if (request.method === 'GET' && (path === '/' || path === '/try')) {
