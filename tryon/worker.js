@@ -1,4 +1,7 @@
-/* RW TRY-ON backend v5 (Cloudflare Worker, free Workers AI allowance)
+/* RW TRY-ON backend v6 (Cloudflare Worker, free Workers AI allowance)
+ * GET  /try        the standalone try-on page (one instant HTML file with the product data and page code inside)
+ * GET  /img        same-origin copy of a store product image, for the standalone page
+ * GET  /order-items  cart lines for the pieces chosen on the standalone page, built from the store's own product data
  * POST /tryon      multipart: person, top?, bottom?, face? (images under 512px), view=front, want3d=1
  *                  or view=a0..a315 for one 360-spin frame made from the front result
  * GET  /app.js     page code with the product list and first categories already inside (one request, cached)
@@ -9,7 +12,8 @@
  */
 const MODEL = '@cf/black-forest-labs/flux-2-klein-4b';
 const STORE = 'https://riversworld.net';
-const ALLOWED_ORIGINS = [STORE, 'https://www.riversworld.net'];
+const SELF = 'https://rw-tryon.khairy15.workers.dev';
+const ALLOWED_ORIGINS = [STORE, 'https://www.riversworld.net', SELF];
 const DAILY_PER_VISITOR = 10;          // complete try-ons per visitor per day
 const MAX_IMAGE_BYTES = 900 * 1024;
 const ASSETS = 'https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/tryon/';
@@ -102,6 +106,49 @@ async function getBoot(env) {
   return cats.map((c) => ({ k: c.k, part: c.part, ar: c.ar, en: c.en, items: map[c.k] || undefined }));
 }
 
+/* ---------- standalone page (/try) ---------- */
+function cartLine(p, c) {
+  return {
+    id: p.id + '|c:' + c.k + '|v:' + p.vid + '=' + c.l,
+    productId: p.id, name: p.ar + ' (' + c.l + ')', nameEn: p.en + ' (' + c.le + ')',
+    price: c.p || p.price, quantity: 1, imageUrl: p.img,
+    selectedVariant: c.l, selectedVariantEn: c.le, selectedVariantOptions: [c.l],
+    combinationId: c.id, combinationKey: c.k, sku: c.sku || p.sku, selectedAddons: [], isGift: false,
+    comparePrice: c.cp || p.cmp || null,
+  };
+}
+/* runs on riversworld.net/pages/try-on only when the address carries an order from the standalone page */
+const HANDOFF = ";(function(){try{var m=/^#rwto-order=([A-Za-z0-9_-]{8,900})$/.exec(location.hash||'');if(!m)return;window.__RWTO_LOADED=true;var tok=m[1],en=(document.documentElement.lang||'ar').toLowerCase().indexOf('en')===0;try{history.replaceState(null,'',location.pathname)}catch(e){}var o=document.createElement('div');o.style.cssText='position:fixed;inset:0;z-index:2147483600;background:#0b1d51;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font-size:20px;font-weight:800;line-height:1.6';o.textContent=en?'Preparing your order\\u2026':'\\u062c\\u0627\\u0631\\u064a \\u062a\\u062c\\u0647\\u064a\\u0632 \\u0637\\u0644\\u0628\\u0643\\u2026';(document.body||document.documentElement).appendChild(o);function go(u){location.replace(u)}var done='';try{done=sessionStorage.getItem('rwto_o')||''}catch(e){}if(done===tok){go('/checkout');return}fetch('" + SELF + "/order-items?i='+tok).then(function(r){return r.json()}).then(function(j){if(!j||!j.items||!j.items.length)throw 0;var K='shofni-v2-cart',raw=localStorage.getItem(K),d=raw?JSON.parse(raw):null;if(!d||!d.state)d={state:{cart:[],favorites:[],storeId:j.sid,selectedCity:null,selectedBranch:null,cartNote:''},version:0};if(!Array.isArray(d.state.cart))d.state.cart=[];var v=0,ids=[];j.items.forEach(function(ci){var ex=d.state.cart.filter(function(x){return x.id===ci.id})[0];if(ex)ex.quantity=(ex.quantity||1)+1;else d.state.cart.push(ci);v+=ci.price||0;ids.push(ci.productId)});localStorage.setItem(K,JSON.stringify(d));try{sessionStorage.setItem('rwto_o',tok)}catch(e){}var a={content_ids:ids,content_type:'product',value:v,currency:'SAR',num_items:ids.length};try{if(window.fbq)window.fbq('track','AddToCart',a)}catch(e){}try{if(window.ttq)window.ttq.track('AddToCart',a)}catch(e){}try{if(window.snaptr)window.snaptr('track','ADD_CART',{price:v,currency:'SAR',item_ids:ids})}catch(e){}try{if(window.gtag)window.gtag('event','add_to_cart',a)}catch(e){}setTimeout(function(){go('/checkout')},350)}).catch(function(){go('/pages/try-on')})}catch(e){}})();\n";
+
+function pageHtml(en, bootJson, code) {
+  const t = en
+    ? { title: 'Virtual Try-On | Rivers World', store: 'Store', other: 'العربية', otherHref: '/try', js: 'Please turn on JavaScript to use the try-on.' }
+    : { title: 'جرّب الطقم عليك | ريفرز ورلد', store: 'المتجر', other: 'English', otherHref: '/try?lang=en', js: 'فعّل JavaScript لاستخدام تجربة المقاسات.' };
+  return '<!doctype html><html lang="' + (en ? 'en' : 'ar') + '" dir="' + (en ? 'ltr' : 'rtl') + '"><head><meta charset="utf-8">' +
+    '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>' + t.title + '</title>' +
+    '<meta name="robots" content="noindex"><meta name="theme-color" content="#0b1d51"><link rel="preconnect" href="' + STORE + '">' +
+    '<link rel="icon" href="' + STORE + '/favicon.ico">' +
+    '<style>*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:#f6f8fc;color:#0f172a;' +
+    'font-family:system-ui,-apple-system,"Segoe UI","SF Arabic","Noto Sans Arabic",Tahoma,Arial,sans-serif;-webkit-font-smoothing:antialiased}' +
+    'img,video,canvas{max-width:100%}h1,h2,h3,h4,p{margin:0}button{font:inherit;color:inherit}a{color:inherit}' +
+    '.rw-top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1180px;margin:0 auto;padding:12px 14px}' +
+    '.rw-top b{font-size:17px;font-weight:900;letter-spacing:.22em;color:#0b1d51}.rw-top a{font-size:13px;font-weight:700;color:#2a4bb8;text-decoration:none;padding:6px 10px;border-radius:999px;background:#eef2fb}' +
+    '.rw-top nav{display:flex;gap:6px}.rwto-mount{padding:0 10px}</style></head><body>' +
+    '<header class="rw-top"><b>RIVERS WORLD</b><nav><a href="' + t.otherHref + '">' + t.other + '</a><a href="' + STORE + '">' + t.store + ' ↗</a></nav></header>' +
+    '<div class="rwto-mount"></div><noscript><p style="padding:24px;text-align:center">' + t.js + '</p></noscript>' +
+    '<script>window.__RWTO_BOOT=' + bootJson.replace(/</g, '\\u003c') + ';</script>' +
+    '<script>' + code.replace(/<\/script/gi, '<\\/script') + '</script></body></html>';
+}
+async function bootText(env) {
+  let bootJson = env.RL ? await env.RL.get('boot5') : null;
+  if (!bootJson) {
+    const boot = await getBoot(env).catch(() => null);
+    bootJson = JSON.stringify(boot);
+    if (env.RL && boot) { try { await env.RL.put('boot5', bootJson, { expirationTtl: 900 }); } catch (e) {} }
+  }
+  return bootJson;
+}
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get('Origin') || '';
@@ -109,7 +156,52 @@ export default {
     const path = url.pathname;
 
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
-    if (path === '/health') return json({ ok: true, ai: !!env.AI, limit: !!env.RL, v: 5 }, 200, origin);
+    if (path === '/health') return json({ ok: true, ai: !!env.AI, limit: !!env.RL, v: 6 }, 200, origin);
+
+    // standalone page: product data + page code inside one HTML file, so it is usable as soon as it arrives
+    if (request.method === 'GET' && (path === '/' || path === '/try')) {
+      try {
+        const codeP = fetch(ASSETS + 'app.s.js', { cf: { cacheTtl: 60, cacheEverything: true } }).then((r) => (r.ok ? r.text() : ''));
+        const bootJson = await bootText(env);
+        const code = await codeP;
+        if (!code) return new Response('Temporarily unavailable', { status: 502 });
+        return new Response(pageHtml(url.searchParams.get('lang') === 'en', bootJson, code), { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=60', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin' } });
+      } catch (e) {
+        return new Response('Temporarily unavailable', { status: 502 });
+      }
+    }
+    // same-origin copy of a store image (only files under the store's /uploads/), so the page can resize it for the try-on
+    if (request.method === 'GET' && path === '/img') {
+      let rel = url.searchParams.get('u') || '';
+      if (rel.startsWith(STORE + '/')) rel = rel.slice(STORE.length);
+      const w = [128, 256, 384, 640, 750, 828, 1080].includes(+url.searchParams.get('w')) ? +url.searchParams.get('w') : 640;
+      if (!/^\/uploads\/[A-Za-z0-9._\-\/%]{3,300}$/.test(rel) || rel.includes('..') || rel.includes('//')) return json({ error: 'bad_request' }, 400, origin);
+      try {
+        let r = await fetch(STORE + '/_next/image?url=' + encodeURIComponent(rel) + '&w=' + w + '&q=75', { headers: { accept: 'image/webp,image/jpeg,image/png' }, cf: { cacheTtl: 86400, cacheEverything: true } });
+        if (!r.ok) r = await fetch(STORE + rel, { cf: { cacheTtl: 86400, cacheEverything: true } });
+        const ct = r.headers.get('content-type') || '';
+        if (!r.ok || !/^image\/(jpeg|png|webp|avif)/.test(ct)) return json({ error: 'not_found' }, 404, origin);
+        return new Response(r.body, { status: 200, headers: { 'Content-Type': ct, 'Cache-Control': 'public, max-age=86400', 'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff' } });
+      } catch (e) {
+        return json({ error: 'not_found' }, 404, origin);
+      }
+    }
+    // cart lines for an order coming from the standalone page: names, prices and sizes are read from the store, never from the link
+    if (request.method === 'GET' && path === '/order-items') {
+      let pairs = null;
+      try { pairs = JSON.parse(atob((url.searchParams.get('i') || '').replace(/-/g, '+').replace(/_/g, '/'))); } catch (e) {}
+      if (!Array.isArray(pairs) || !pairs.length || pairs.length > 8) return json({ error: 'bad_request' }, 400, origin);
+      const found = (await Promise.all(pairs.map(async (pr) => {
+        const id = String((pr && pr[0]) || ''), k = String((pr && pr[1]) || '');
+        if (!/^[A-Za-z0-9_-]{8,40}$/.test(id)) return null;
+        const d = await fetch(STORE + '/api/storefront/products/' + id, { headers: { accept: 'application/json' } }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+        const p = compact(d, '');
+        if (!p || !p.vid) return null;
+        const c = p.c.find((x) => x.k === k && x.s > 0);
+        return c ? { sid: p.sid, line: cartLine(p, c) } : null;
+      }))).filter(Boolean);
+      return json({ items: found.map((x) => x.line), sid: found.length ? found[0].sid : null, asked: pairs.length }, 200, origin);
+    }
 
     if (request.method === 'GET' && (path === '/app.js' || path === '/boot.json' || path === '/catalog.json' || path.startsWith('/cat/'))) {
       try {
@@ -121,16 +213,11 @@ export default {
         }
         if (path === '/boot.json') return json(await getBoot(env), 200, origin, 'public, max-age=120');
         // /app.js: product data (cached in KV) + page code (from the repo), sent as one file
-        let bootJson = env.RL ? await env.RL.get('boot5') : null;
         const codeP = fetch(ASSETS + 'app.js', { cf: { cacheTtl: 60, cacheEverything: true } }).then((r) => (r.ok ? r.text() : ''));
-        if (!bootJson) {
-          const boot = await getBoot(env).catch(() => null);
-          bootJson = JSON.stringify(boot);
-          if (env.RL && boot) { try { await env.RL.put('boot5', bootJson, { expirationTtl: 900 }); } catch (e) {} }
-        }
+        const bootJson = await bootText(env);
         const code = await codeP;
         if (!code) return json({ error: 'asset_unavailable' }, 502, origin);
-        const body = 'window.__RWTO_BOOT=' + bootJson + ';\n' + code;
+        const body = HANDOFF + 'window.__RWTO_BOOT=' + bootJson + ';\n' + code;
         return new Response(body, { status: 200, headers: { 'Content-Type': 'application/javascript; charset=utf-8', 'Cache-Control': 'public, max-age=300, stale-while-revalidate=3600', 'Access-Control-Allow-Origin': '*', 'X-Content-Type-Options': 'nosniff' } });
       } catch (e) {
         return json({ error: 'asset_unavailable' }, 502, origin);
