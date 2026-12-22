@@ -168,13 +168,9 @@
         S.active[partOf(p)] = other ? other.p.id : null;
       }
     } else {
-      it = { p: p, detail: null, combo: null };
+      it = { p: p, detail: p.detail || false, combo: null };
       S.sel.push(it);
       S.active[partOf(p)] = p.id;
-      fetch('/api/storefront/products/' + p.id, { headers: { accept: 'application/json' } })
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (d) { it.detail = d || false; renderTray(); renderBar(); })
-        .catch(function () { it.detail = false; renderTray(); });
       track('TryOnPick', { id: p.id });
     }
     renderProducts(); renderTray(); renderBar(); renderStage();
@@ -197,11 +193,34 @@
       el.chips.appendChild(h('button', { type: 'button', class: S.cat === c.k ? 'on' : '', text: AR ? c.ar : c.en, onclick: function () { S.cat = c.k; renderChips(); renderProducts(); } }));
     });
   }
+  /* live product data (name, price, sizes, stock) straight from the store, so the page never shows stale prices */
+  function inStock(d) {
+    if (!d || d.isActive === false || d.isHidden || d.status !== 'PUBLISHED' || !d.images || !d.images.length) return false;
+    if (!d.trackStock) return true;
+    var cs = d.combinations || [];
+    if (!cs.length) return (d.stock || 0) > 0;
+    return cs.some(function (c) { return c.isEnabled !== false && (c.stock || 0) > 0; });
+  }
+  function loadCat(c) {
+    if (c._loading) return; c._loading = true;
+    Promise.all(c.ids.map(function (id) {
+      return fetch('/api/storefront/products/' + id, { headers: { accept: 'application/json' } }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    })).then(function (list) {
+      c.items = list.filter(inStock).map(function (d) {
+        return { id: d.id, ar: d.name, en: d.nameEn || d.name, price: d.price, cmp: d.comparePrice, img: d.images[0], slug: d.slugEn || d.slug, detail: d, _part: c.part };
+      });
+      if (S.cat === c.k) renderProducts();
+    });
+  }
   function renderProducts() {
     renderSeg();
     var c = S.cats.filter(function (x) { return x.k === S.cat; })[0];
     el.prods.textContent = '';
     if (!c) return;
+    if (!c.items) {
+      for (var sk = 0; sk < 6; sk++) el.prods.appendChild(h('div', { class: 'rwto-p' }, [h('div', { class: 'im' }), h('div', { class: 'nm', text: '…' })]));
+      loadCat(c); return;
+    }
     c.items.forEach(function (p) {
       p._part = c.part;
       var on = !!find(p.id);
@@ -244,7 +263,7 @@
             h('button', { type: 'button', class: 'rwto-on' + (isOn ? ' on' : ''), text: (isOn ? '✓ ' : '') + T.onphoto, onclick: function () { S.active[part] = p.id; renderTray(); renderStage(); } })]),
           h('div', { class: 'row' }, [h('span', { class: 'rwto-pr', text: money(it.combo && it.combo.resolvedPrice ? it.combo.resolvedPrice : p.price) }),
             h('button', { type: 'button', class: 'rwto-mini', text: T.remove, onclick: function () { toggle(p); } })]),
-          it.detail === null ? h('div', { class: 'rwto-sub', text: '…' }) : sz,
+          sz,
           it._miss && !it.combo ? h('div', { class: 'rwto-warn', text: T.choose_size }) : null
         ])
       ]));
@@ -452,7 +471,7 @@
     if (!root && window.__RWTO_FORCE) { root = h('div', { class: 'rwto-mount', style: 'position:fixed;inset:0;overflow:auto;background:#f6f8fc;z-index:2147482000' }); document.body.appendChild(root); }
     if (!root) return;
     fetch(API + '/catalog.json').then(function (r) { return r.json(); }).then(function (cats) {
-      S.cats = (cats || []).filter(function (c) { return c.items && c.items.length; });
+      S.cats = (cats || []).filter(function (c) { return c.ids && c.ids.length; });
       build(root); track('TryOnView', {});
     }).catch(function () {});
   }
