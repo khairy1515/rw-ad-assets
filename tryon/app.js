@@ -535,6 +535,7 @@
       h('div', { class: 'rwto-grid' }, [h('div', null, [el.upCard, el.pick]), h('div', { class: 'rwto-side' }, [stageCard, el.trayCard])]),
       h('div', { style: 'padding:0 12px' }, [h('div', { class: 'rwto-trust' }, [T.t1, T.t2, T.t3, T.t4].map(function (t) { return h('span', { text: t }); }))])
     ]);
+    el.app = app; el.bar = bar;
     root.textContent = ''; root.appendChild(app); document.body.appendChild(bar); document.body.appendChild(el.fab);
     bindDrag(); renderSeg(); renderChips(); renderProducts(); renderTray(); renderBar(); renderStage();
     // hide the store's own fixed bottom tab bar on this page so it does not cover the order button
@@ -547,18 +548,37 @@
     }, 1200);
   }
 
-  function start() {
+  function findRoot() {
     var root = document.querySelector('.rwto-mount');
-    if (!root && window.__RWTO_FORCE) { root = h('div', { class: 'rwto-mount', style: 'position:fixed;inset:0;overflow:auto;background:#f6f8fc;z-index:2147482000' }); document.body.appendChild(root); }
-    if (!root) return;
+    if (!root && window.__RWTO_FORCE && document.body) { root = h('div', { class: 'rwto-mount', style: 'position:fixed;inset:0;overflow:auto;background:#f6f8fc;z-index:2147482000' }); document.body.appendChild(root); }
+    return root;
+  }
+  var started = false;
+  function start() {
+    if (started) return true;
+    var root = findRoot();
+    if (!root) return false;
+    started = true;
     function go(cats) {
       S.cats = (cats || []).filter(function (c) { return c && c.k; });
       build(root); track('TryOnView', {});
       var saved = null; try { saved = localStorage.getItem('rwto_photo'); } catch (e) {}
       if (saved && saved.indexOf('data:image/') === 0) setPhoto(saved).catch(function () {});
+      // if the store re-renders the page after we mounted, put the app back where it belongs
+      var n = 0, keep = setInterval(function () {
+        if (++n > 40) { clearInterval(keep); return; }
+        if (el.app && !document.body.contains(el.app)) { var m = document.querySelector('.rwto-mount'); if (m) { m.textContent = ''; m.appendChild(el.app); } }
+        if (el.bar && !document.body.contains(el.bar)) document.body.appendChild(el.bar);
+        if (el.fab && !document.body.contains(el.fab)) document.body.appendChild(el.fab);
+      }, 500);
     }
     if (window.__RWTO_BOOT && window.__RWTO_BOOT.length) go(window.__RWTO_BOOT);
-    else fetch(API + '/boot.json').then(function (r) { return r.json(); }).then(go).catch(function () {});
+    else fetch(API + '/boot.json').then(function (r) { return r.json(); }).then(go).catch(function () { started = false; });
+    return true;
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  // start the moment the page's placeholder exists, without waiting for the rest of the store page to finish loading
+  if (!start()) {
+    var tries = 0, wait = setInterval(function () { if (start() || ++tries > 300) clearInterval(wait); }, 50);
+    document.addEventListener('DOMContentLoaded', start);
+  }
 })();
