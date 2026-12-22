@@ -1,4 +1,4 @@
-/* RW TRY-ON page app v2 (360 spin) — runs only on /pages/try-on (riversworld.net)
+/* RW TRY-ON page app v3 (instant load, automatic 360 spin) — runs only on /pages/try-on (riversworld.net)
  * Loaded by a one-line loader. Self-contained: no dependencies, no store internals except the cart key.
  */
 (function () {
@@ -28,7 +28,7 @@
     tryit: 'جرّبها', picked: '✓ مختارة', off: 'خصم',
     st_t: 'شكل الطقم عليك', gen: '✨ جرّب الطقم عليّ الآن', regen: '✨ حدّث التجربة بالقطع الجديدة',
     left: 'باقي لك {n} تجارب مجانية اليوم', drag: 'اسحب للتدوير بحرية ↔',
-    spin: '↻ شوفه 3D ودوّره بحرية', tab_photo: '📷 صورتك', tab_3d: '↻ 3D', spinning: 'نجهّز الزوايا {n}/8…', e_spin: 'ما قدرنا نجهّز الدوران. جرّب مرة ثانية.',
+    spin: '↻ جرّب عرض 3D مرة ثانية', tab_photo: '📷 صورتك', tab_3d: '↻ 3D', spinning: '3D ↻ {n}/8', rm: 'حذف صورتي', save: '⬇ احفظ الصورة', e_spin: 'ما قدرنا نجهّز الدوران. جرّب مرة ثانية.',
     front: 'أمام', side: 'جانب', back: 'خلف',
     genview: 'شوف هذه الزاوية', working: ['نجهّز صورتك…', 'نلبّسك القطع…', 'اللمسات الأخيرة…'],
     need_photo: 'ارفع صورتك أولاً', need_piece: 'اختر قطعة واحدة على الأقل',
@@ -56,7 +56,7 @@
     tryit: 'Try it', picked: '✓ Selected', off: 'off',
     st_t: 'The outfit on you', gen: '✨ Try the outfit on me', regen: '✨ Update with the new pieces',
     left: '{n} free try-ons left today', drag: 'Drag to rotate freely ↔',
-    spin: '↻ See it in 3D and rotate freely', tab_photo: '📷 Your photo', tab_3d: '↻ 3D', spinning: 'Preparing the angles {n}/8…', e_spin: 'We could not prepare the spin. Please try again.',
+    spin: '↻ Try the 3D view again', tab_photo: '📷 Your photo', tab_3d: '↻ 3D', spinning: '3D ↻ {n}/8', rm: 'Remove my photo', save: '⬇ Save image', e_spin: 'We could not prepare the spin. Please try again.',
     front: 'Front', side: 'Side', back: 'Back',
     genview: 'See this angle', working: ['Preparing your photo…', 'Dressing you…', 'Final touches…'],
     need_photo: 'Upload your photo first', need_piece: 'Pick at least one piece',
@@ -91,7 +91,7 @@
 '.rwto-p{position:relative;border:2px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}.rwto-p.on{border-color:var(--navy);box-shadow:0 6px 18px rgba(11,29,81,.16)}.rwto-p .im{aspect-ratio:3/4;background:#f1f3f8;display:block;width:100%;object-fit:cover}.rwto-p .pct{position:absolute;top:8px;inset-inline-start:8px;background:#e11d48;color:#fff;font-weight:800;font-size:11.5px;border-radius:8px;padding:3px 7px}.rwto-p .ck{position:absolute;top:8px;inset-inline-end:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:none;place-items:center;font-weight:900}.rwto-p.on .ck{display:grid}' +
 '.rwto-p .nm{font-size:12.5px;font-weight:700;margin:8px 10px 2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:37px}.rwto-pr{margin:0 10px 8px;font-weight:900;font-size:15px;color:var(--navy)}.rwto-pr s{color:#94a3b8;font-weight:600;font-size:12px;margin-inline-start:6px}.rwto-p .go{margin:auto 8px 8px;border:0;border-radius:11px;background:var(--navy);color:#fff;font-weight:800;padding:10px;font-size:14px;min-height:42px}.rwto-p.on .go{background:#e8f7ee;color:#127a3e}' +
 '.rwto-stage{position:relative;height:min(66vh,540px);perspective:1100px;border-radius:18px;background:radial-gradient(ellipse at 50% 18%,#f4f6fb,#e3e8f4 55%,#cfd8ee);overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}.rwto-stage.spin{cursor:grab}.rwto-stage.spin:active{cursor:grabbing}' +
-'.rwto-face{position:absolute;top:4%;left:50%;height:88%;aspect-ratio:3/4;transform:translateX(-50%);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 22px 40px rgba(11,29,81,.28);transform-style:preserve-3d;will-change:transform}.rwto-stage.spin .rwto-face{aspect-ratio:2/3;background:#e6e8ee}.rwto-face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;-webkit-user-drag:none}.rwto-face .ph{position:absolute;inset:0;display:grid;place-items:center;font-size:40px}.rwto-deg{position:absolute;top:10px;inset-inline-end:10px;z-index:4;background:rgba(11,29,81,.78);color:#fff;font-weight:800;font-size:12px;border-radius:999px;padding:4px 10px;display:none}.rwto-stage.spin .rwto-deg{display:block}' +
+'.rwto-face{position:absolute;top:4%;left:50%;height:88%;aspect-ratio:3/4;transform:translateX(-50%);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 22px 40px rgba(11,29,81,.28);transform-style:preserve-3d;will-change:transform}.rwto-stage.spin .rwto-face{aspect-ratio:2/3;background:#e6e8ee}.rwto-face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;-webkit-user-drag:none}.rwto-face .ph{position:absolute;inset:0;display:grid;place-items:center;font-size:40px}.rwto-deg{position:absolute;top:10px;inset-inline-end:10px;z-index:4;background:rgba(11,29,81,.78);color:#fff;font-weight:800;font-size:12px;border-radius:999px;padding:4px 10px;display:none}.rwto-stage.spin .rwto-deg{display:block}.rwto-deg.load{display:block;background:#f5b301;color:#1a1300;animation:rwtopulse 1.2s ease-in-out infinite}.rwto-save{display:none;background:none;border:0;color:var(--blue);font-weight:800;font-size:13.5px;text-decoration:underline;padding:10px 0 0;width:100%;text-align:center}.rwto-save.on{display:block}' +
 '.rwto-floor{position:absolute;bottom:3%;left:50%;width:46%;height:18px;margin-left:-23%;border-radius:50%;background:radial-gradient(ellipse,rgba(11,29,81,.35),transparent 70%);filter:blur(4px)}' +
 '.rwto-scan{position:absolute;inset:0;display:none;z-index:5;background:rgba(5,12,38,.55);color:#fff;place-items:center;text-align:center;font-weight:800}.rwto-scan.on{display:grid}.rwto-scan:before{content:"";position:absolute;left:0;right:0;height:90px;background:linear-gradient(180deg,transparent,rgba(245,179,1,.55),transparent);animation:rwtoscan 1.6s linear infinite}@keyframes rwtoscan{0%{top:-90px}100%{top:100%}}.rwto-scan span{position:relative;font-size:16px;padding:0 20px}' +
 '.rwto-views{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}.rwto-views button{border:1.5px solid var(--line);background:#fff;border-radius:11px;padding:10px 4px;font-weight:800;font-size:14px;color:var(--ink)}.rwto-views button.on{background:var(--navy);color:#fff;border-color:var(--navy)}.rwto-spinbtn{display:none;width:100%;margin-top:10px;background:linear-gradient(135deg,#f5b301,#ffd24d);color:#1a1300;border:0;border-radius:14px;font-weight:900;font-size:16.5px;padding:14px;min-height:54px;box-shadow:0 8px 22px rgba(245,179,1,.4)}.rwto-spinbtn.on{display:block}' +
@@ -173,7 +173,7 @@
         S.active[partOf(p)] = other ? other.p.id : null;
       }
     } else {
-      it = { p: p, detail: p.detail || false, combo: null };
+      it = { p: p, combo: null };
       S.sel.push(it);
       S.active[partOf(p)] = p.id;
       track('TryOnPick', { id: p.id });
@@ -198,24 +198,13 @@
       el.chips.appendChild(h('button', { type: 'button', class: S.cat === c.k ? 'on' : '', text: AR ? c.ar : c.en, onclick: function () { S.cat = c.k; renderChips(); renderProducts(); } }));
     });
   }
-  /* live product data (name, price, sizes, stock) straight from the store, so the page never shows stale prices */
-  function inStock(d) {
-    if (!d || d.isActive === false || d.isHidden || d.status !== 'PUBLISHED' || !d.images || !d.images.length) return false;
-    if (!d.trackStock) return true;
-    var cs = d.combinations || [];
-    if (!cs.length) return (d.stock || 0) > 0;
-    return cs.some(function (c) { return c.isEnabled !== false && (c.stock || 0) > 0; });
-  }
+  /* products of a category arrive ready-made (name, price, sizes, stock) from the backend's cache */
   function loadCat(c) {
     if (c._loading) return; c._loading = true;
-    Promise.all(c.ids.map(function (id) {
-      return fetch('/api/storefront/products/' + id, { headers: { accept: 'application/json' } }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
-    })).then(function (list) {
-      c.items = list.filter(inStock).map(function (d) {
-        return { id: d.id, ar: d.name, en: d.nameEn || d.name, price: d.price, cmp: d.comparePrice, img: d.images[0], slug: d.slugEn || d.slug, detail: d, _part: c.part };
-      });
+    fetch(API + '/cat/' + c.k).then(function (r) { return r.json(); }).then(function (items) {
+      c.items = Array.isArray(items) ? items : [];
       if (S.cat === c.k) renderProducts();
-    });
+    }).catch(function () { c._loading = false; });
   }
   function renderProducts() {
     renderSeg();
@@ -244,10 +233,7 @@
   }
 
   /* ---------- tray (selected pieces + sizes) ---------- */
-  function combos(it) {
-    var d = it.detail; if (!d || !d.combinations) return [];
-    return d.combinations.filter(function (c) { return c.isEnabled !== false; }).sort(function (a, b) { return (a.sortOrder || 0) - (b.sortOrder || 0); });
-  }
+  function combos(it) { return it.p.c || []; }
   function renderTray() {
     el.tray.textContent = '';
     el.trayTitle.textContent = T.tray + (S.sel.length ? ' (' + S.sel.length + ')' : '');
@@ -256,8 +242,8 @@
       var p = it.p, part = partOf(p), isOn = S.active[part] === p.id;
       var sz = h('div', { class: 'rwto-sz' + (it._miss && !it.combo ? ' miss' : '') });
       combos(it).forEach(function (c) {
-        var o = (c.options && c.options[0]) || {}, out = it.detail.trackStock && (c.stock || 0) <= 0;
-        var b = h('button', { type: 'button', class: it.combo === c ? 'on' : '', text: AR ? (o.label || c.key) : (o.labelEn || o.label || c.key), onclick: function () { it.combo = c; it._miss = false; renderTray(); renderBar(); } });
+        var out = (c.s || 0) <= 0;
+        var b = h('button', { type: 'button', class: it.combo === c ? 'on' : '', text: AR ? c.l : c.le, onclick: function () { it.combo = c; it._miss = false; renderTray(); renderBar(); } });
         if (out) b.setAttribute('disabled', '');
         sz.appendChild(b);
       });
@@ -266,7 +252,7 @@
         h('div', null, [
           h('div', { class: 'row' }, [h('p', { class: 'nm', text: AR ? p.ar : p.en }),
             h('button', { type: 'button', class: 'rwto-on' + (isOn ? ' on' : ''), text: (isOn ? '✓ ' : '') + T.onphoto, onclick: function () { S.active[part] = p.id; renderTray(); renderStage(); } })]),
-          h('div', { class: 'row' }, [h('span', { class: 'rwto-pr', text: money(it.combo && it.combo.resolvedPrice ? it.combo.resolvedPrice : p.price) }),
+          h('div', { class: 'row' }, [h('span', { class: 'rwto-pr', text: money(it.combo && it.combo.p ? it.combo.p : p.price) }),
             h('button', { type: 'button', class: 'rwto-mini', text: T.remove, onclick: function () { toggle(p); } })]),
           sz,
           it._miss && !it.combo ? h('div', { class: 'rwto-warn', text: T.choose_size }) : null
@@ -274,7 +260,7 @@
       ]));
     });
   }
-  function total() { return S.sel.reduce(function (s, it) { return s + (it.combo && it.combo.resolvedPrice ? it.combo.resolvedPrice : it.p.price); }, 0); }
+  function total() { return S.sel.reduce(function (s, it) { return s + (it.combo && it.combo.p ? it.combo.p : it.p.price); }, 0); }
   function renderBar() {
     var n = S.sel.length, t = total();
     el.barSum.textContent = '';
@@ -289,15 +275,14 @@
 
   /* ---------- cart ---------- */
   function cartItem(it) {
-    var d = it.detail, c = it.combo, o = (c.options && c.options[0]) || {}, v = (d.variants && d.variants[0]) || {};
-    var label = o.label || '', labelEn = o.labelEn || label;
+    var p = it.p, c = it.combo;
     return {
-      id: d.id + '|c:' + c.key + '|v:' + (v.id || '') + '=' + label,
-      productId: d.id, name: d.name + ' (' + label + ')', nameEn: (d.nameEn || d.name) + ' (' + labelEn + ')',
-      price: c.resolvedPrice || d.price, quantity: 1, imageUrl: (d.images && d.images[0]) || it.p.img,
-      selectedVariant: label, selectedVariantEn: labelEn, selectedVariantOptions: [label],
-      combinationId: c.id, combinationKey: c.key, sku: c.sku || d.sku, selectedAddons: [], isGift: false,
-      comparePrice: c.resolvedComparePrice || d.comparePrice || null
+      id: p.id + '|c:' + c.k + '|v:' + p.vid + '=' + c.l,
+      productId: p.id, name: p.ar + ' (' + c.l + ')', nameEn: p.en + ' (' + c.le + ')',
+      price: c.p || p.price, quantity: 1, imageUrl: p.img,
+      selectedVariant: c.l, selectedVariantEn: c.le, selectedVariantOptions: [c.l],
+      combinationId: c.id, combinationKey: c.k, sku: c.sku || p.sku, selectedAddons: [], isGift: false,
+      comparePrice: c.cp || p.cmp || null
     };
   }
   function order() {
@@ -305,14 +290,14 @@
     var miss = S.sel.filter(function (it) { return !it.combo; });
     if (miss.length) {
       // products we could not read live fall back to their own page
-      var broken = miss.filter(function (it) { return it.detail === false || (it.detail && (!it.detail.combinations || !it.detail.combinations.length || (it.detail.variants || []).length !== 1)); });
+      var broken = miss.filter(function (it) { return !it.p.vid || !(it.p.c || []).length; });
       if (broken.length && broken.length === S.sel.length) { location.href = '/products/' + broken[0].p.slug; return; }
       miss.forEach(function (it) { it._miss = true; });
       renderTray(); el.trayCard.scrollIntoView({ behavior: 'smooth', block: 'center' }); return;
     }
     try {
       var raw = localStorage.getItem(CART_KEY), data = raw ? JSON.parse(raw) : null;
-      if (!data || !data.state) data = { state: { cart: [], favorites: [], storeId: S.sel[0].detail.storeId, selectedCity: null, selectedBranch: null, cartNote: '' }, version: 0 };
+      if (!data || !data.state) data = { state: { cart: [], favorites: [], storeId: S.sel[0].p.sid, selectedCity: null, selectedBranch: null, cartNote: '' }, version: 0 };
       if (!Array.isArray(data.state.cart)) data.state.cart = [];
       S.sel.forEach(function (it) {
         var ci = cartItem(it), ex = data.state.cart.filter(function (x) { return x.id === ci.id; })[0];
@@ -330,13 +315,17 @@
     return loadImage(src).then(function (im) {
       S.photo = { im: im, url: src }; S.views = {}; S.lookKey = ''; S.spin = null; S.mode = 'photo';
       el.upPh.textContent = ''; el.upPh.appendChild(h('img', { src: src, alt: T.you }));
-      el.galBtn.textContent = T.change;
+      el.galBtn.textContent = T.change; el.rm.style.display = '';
       renderStage(); track('TryOnPhoto', {});
     });
   }
   function onFile(e) {
     var f = e.target.files && e.target.files[0]; if (!f) return;
-    setPhoto(URL.createObjectURL(f)).then(function () { el.pick.scrollIntoView({ behavior: 'smooth' }); });
+    setPhoto(URL.createObjectURL(f)).then(function () {
+      el.pick.scrollIntoView({ behavior: 'smooth' });
+      // keep a small copy on this device only, so the customer does not upload again next visit
+      toBlob(S.photo.im, 640).then(function (b) { var fr = new FileReader(); fr.onload = function () { try { localStorage.setItem('rwto_photo', fr.result); } catch (e) {} }; fr.readAsDataURL(b); });
+    });
     e.target.value = '';
   }
 
@@ -355,7 +344,7 @@
     if (!S.active.top && !S.active.bottom) { err(T.need_piece); el.pick.scrollIntoView({ behavior: 'smooth' }); return; }
     if (triesLeft() <= 0) { err(T.e_limit); return; }
     err(''); S.busy = true; el.gen.setAttribute('disabled', ''); el.fab.className = 'rwto-fab';
-    var key = lookKey();
+    var key = lookKey(), want3d = false;
     var msgI = 0; el.scan.className = 'rwto-scan on'; el.scanTxt.textContent = T.working[0];
     var tick = setInterval(function () { msgI = Math.min(T.working.length - 1, msgI + 1); el.scanTxt.textContent = T.working[msgI]; }, 2200);
     Promise.all([toBlob(S.photo.im, 504), garmentBlob(S.active.top, true), garmentBlob(S.active.bottom, false), toBlob(S.photo.im, 504, [0.2, 0, 0.8, 0.3])]).then(function (b) {
@@ -364,11 +353,12 @@
       if (b[1]) fd.append('top', b[1], 'top.jpg');
       if (b[2]) fd.append('bottom', b[2], 'bottom.jpg');
       if (b[3]) fd.append('face', b[3], 'face.jpg');
-      fd.append('view', 'front');
+      fd.append('view', 'front'); fd.append('want3d', '1');
       return callTryOn(fd);
     }).then(function (o) {
       if (o.j.image) {
         S.views = { front: 'data:image/jpeg;base64,' + o.j.image }; S.lookKey = key; S.spin = null; S.mode = 'photo';
+        S.no3d = o.j.auto3d === false; S.spinFail = false; want3d = !S.no3d;
         setTriesLeft(typeof o.j.remaining === 'number' ? o.j.remaining : Math.max(0, triesLeft() - 1));
         track('TryOnGenerated', { view: 'front' });
       } else if (o.j.error === 'daily_limit') { setTriesLeft(0); err(T.e_limit); }
@@ -376,41 +366,37 @@
       else err(T.e_fail);
     }).catch(function () { err(T.e_fail); }).then(function () {
       clearInterval(tick); S.busy = false; el.scan.className = 'rwto-scan'; el.gen.removeAttribute('disabled'); renderStage();
+      if (want3d) generateSpin(); // the 3D spin builds itself in the background while the photo is already on screen
     });
   }
 
   /* 360 spin: eight angle frames made from the finished front image, then a free drag-to-rotate viewer */
   var ANGLES = ['a0', 'a45', 'a90', 'a135', 'a180', 'a225', 'a270', 'a315'];
   function generateSpin() {
-    if (S.busy || !S.views.front) return;
+    if (!S.views.front || S.spinKey === S.lookKey) return;
     if (S.spin) { S.mode = 'spin'; S.auto = true; renderStage(); return; }
-    if (triesLeft() <= 0) { err(T.e_limit); return; }
-    err(''); S.busy = true; el.spinBtn.setAttribute('disabled', '');
-    var key = S.lookKey, done = 0, frames = [], minLeft = null, quota = false, limit = false;
-    el.scan.className = 'rwto-scan on'; el.scanTxt.textContent = T.spinning.replace('{n}', '0');
+    err(''); S.spinFail = false;
+    var key = S.spinKey = S.lookKey, done = 0, frames = [], quota = false;
+    function pill() { if (key === S.lookKey) { el.deg.className = 'rwto-deg load'; el.deg.textContent = T.spinning.replace('{n}', String(done)); } }
+    pill(); renderStage();
     loadImage(S.views.front).then(function (im) { return toBlob(im, 504); }).then(function (pb) {
-      function one(v, i) {
+      return Promise.all(ANGLES.map(function (v, i) {
         var fd = new FormData(); fd.append('person', pb, 'person.jpg'); fd.append('view', v);
         return callTryOn(fd).then(function (o) {
           if (o.j.image) frames[i] = 'data:image/jpeg;base64,' + o.j.image;
           else if (o.j.error === 'free_quota_reached') quota = true;
-          else if (o.j.error === 'daily_limit') limit = true;
-          if (typeof o.j.remaining === 'number') minLeft = minLeft === null ? o.j.remaining : Math.min(minLeft, o.j.remaining);
-        }).catch(function () {}).then(function () { done++; el.scanTxt.textContent = T.spinning.replace('{n}', String(done)); });
-      }
-      // two batches of four keep the free AI service from being flooded
-      return Promise.all(ANGLES.slice(0, 4).map(function (v, i) { return one(v, i); }))
-        .then(function () { return Promise.all(ANGLES.slice(4).map(function (v, i) { return one(v, i + 4); })); });
-    }).then(function () {
-      var ok = frames.filter(Boolean).length;
-      if (minLeft !== null) setTriesLeft(minLeft);
-      if (ok >= 6 && key === S.lookKey) {
+        }).catch(function () {}).then(function () { done++; pill(); });
+      }));
+    }).catch(function () {}).then(function () {
+      if (S.spinKey === key) S.spinKey = null;
+      if (key !== S.lookKey) { renderStage(); return; } // the customer already moved on to another look
+      el.deg.className = 'rwto-deg';
+      if (frames.filter(Boolean).length >= 6) {
         for (var i = 0; i < 8; i++) if (!frames[i]) frames[i] = frames[(i + 7) % 8] || frames[(i + 1) % 8];
         S.spin = frames; S.mode = 'spin'; S.rot = 0; S.tilt = 0; S.auto = true;
         track('TryOnSpin', {});
-      } else err(limit ? T.e_limit : quota ? T.e_quota : T.e_spin);
-    }).catch(function () { err(T.e_spin); }).then(function () {
-      S.busy = false; el.scan.className = 'rwto-scan'; el.spinBtn.removeAttribute('disabled'); renderStage();
+      } else { S.spinFail = !quota; S.no3d = quota; }
+      renderStage();
     });
   }
 
@@ -429,6 +415,8 @@
   function renderStage() {
     var fresh = S.lookKey === lookKey() && !!S.views.front, spin = fresh && S.mode === 'spin' && !!S.spin;
     el.stage.className = 'rwto-stage' + (spin ? ' spin' : '');
+    var spinBusy = !!S.spinKey && S.spinKey === S.lookKey;
+    if (!spinBusy) el.deg.className = 'rwto-deg';
     el.imgA.style.display = el.imgB.style.display = el.ph.style.display = 'none';
     if (spin) {
       el.imgA.style.display = el.imgB.style.display = ''; el.imgA._i = el.imgB._i = -1; drawSpin();
@@ -440,7 +428,8 @@
     }
     el.viewBtns.style.display = fresh && S.spin ? '' : 'none';
     el.viewBtns.children[0].className = spin ? '' : 'on'; el.viewBtns.children[1].className = spin ? 'on' : '';
-    el.spinBtn.className = 'rwto-spinbtn' + (fresh && !S.spin ? ' on' : '');
+    el.spinBtn.className = 'rwto-spinbtn' + (fresh && !S.spin && S.spinFail && !spinBusy ? ' on' : '');
+    el.save.className = 'rwto-save' + (fresh ? ' on' : '');
     el.gen.textContent = S.views.front && !fresh ? T.regen : T.gen;
     el.gen.style.display = fresh ? 'none' : '';
     el.left.textContent = T.left.replace('{n}', String(triesLeft()));
@@ -498,6 +487,11 @@
       h('div', { class: 'rwto-up' }, [el.upPh, h('div', null, [
         h('div', { class: 'rwto-btns' }, [h('button', { type: 'button', class: 'rwto-b', text: T.cam, onclick: function () { fileCam.click(); } }), el.galBtn]),
         h('button', { type: 'button', class: 'rwto-link', text: T.model, onclick: function () { setPhoto(SAMPLE_MODEL).then(function () { el.pick.scrollIntoView({ behavior: 'smooth' }); }); } }),
+        el.rm = h('button', { type: 'button', class: 'rwto-mini', style: 'display:none;margin-inline-start:12px', text: T.rm, onclick: function () {
+          try { localStorage.removeItem('rwto_photo'); } catch (e) {}
+          S.photo = null; S.views = {}; S.lookKey = ''; S.spin = null; S.mode = 'photo';
+          el.upPh.textContent = '🧍'; el.galBtn.textContent = T.gal; el.rm.style.display = 'none'; renderStage();
+        } }),
         h('p', { class: 'rwto-priv', text: T.priv })
       ])]), fileCam, fileGal
     ]);
@@ -515,8 +509,18 @@
     el.gen = h('button', { type: 'button', class: 'rwto-gen', text: T.gen, onclick: function () { generate(); } });
     el.left = h('span'); el.dragHint = h('span'); el.err = h('div', { class: 'rwto-err' });
     el.buy = h('button', { type: 'button', class: 'rwto-buy', text: T.buy, onclick: order });
+    el.save = h('button', { type: 'button', class: 'rwto-save', text: T.save, onclick: function () {
+      var src = (S.mode === 'spin' && S.spin) ? S.spin[Math.round((((S.rot % 360) + 360) % 360) / 45) % 8] : S.views.front;
+      if (!src) return;
+      fetch(src).then(function (r) { return r.blob(); }).then(function (b) {
+        var f = new File([b], 'riversworld-look.jpg', { type: 'image/jpeg' });
+        if (navigator.canShare && navigator.canShare({ files: [f] })) return navigator.share({ files: [f] });
+        var u = URL.createObjectURL(b), l = h('a', { href: u, download: 'riversworld-look.jpg' }); document.body.appendChild(l); l.click(); l.remove();
+      }).catch(function () {});
+      track('TryOnSave', {});
+    } });
     el.fab = h('button', { type: 'button', class: 'rwto-fab', text: T.fab, onclick: function () { el.stage.scrollIntoView({ behavior: 'smooth', block: 'center' }); generate(); } });
-    var stageCard = h('div', { class: 'rwto-card' }, [h('h2', { class: 'rwto-h' }, [h('i', { text: '3' }), T.st_t]), el.stage, el.viewBtns, el.gen, el.spinBtn, el.buy, el.err,
+    var stageCard = h('div', { class: 'rwto-card' }, [h('h2', { class: 'rwto-h' }, [h('i', { text: '3' }), T.st_t]), el.stage, el.viewBtns, el.gen, el.spinBtn, el.buy, el.save, el.err,
       h('div', { class: 'rwto-meta' }, [el.left, el.dragHint]), h('p', { class: 'rwto-note', text: T.note })]);
     el.trayTitle = h('h2', { class: 'rwto-h', text: T.tray }); el.tray = h('div');
     el.trayCard = h('div', { class: 'rwto-card' }, [el.trayTitle, el.tray]);
@@ -547,10 +551,14 @@
     var root = document.querySelector('.rwto-mount');
     if (!root && window.__RWTO_FORCE) { root = h('div', { class: 'rwto-mount', style: 'position:fixed;inset:0;overflow:auto;background:#f6f8fc;z-index:2147482000' }); document.body.appendChild(root); }
     if (!root) return;
-    fetch(API + '/catalog.json').then(function (r) { return r.json(); }).then(function (cats) {
-      S.cats = (cats || []).filter(function (c) { return c.ids && c.ids.length; });
+    function go(cats) {
+      S.cats = (cats || []).filter(function (c) { return c && c.k; });
       build(root); track('TryOnView', {});
-    }).catch(function () {});
+      var saved = null; try { saved = localStorage.getItem('rwto_photo'); } catch (e) {}
+      if (saved && saved.indexOf('data:image/') === 0) setPhoto(saved).catch(function () {});
+    }
+    if (window.__RWTO_BOOT && window.__RWTO_BOOT.length) go(window.__RWTO_BOOT);
+    else fetch(API + '/boot.json').then(function (r) { return r.json(); }).then(go).catch(function () {});
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
