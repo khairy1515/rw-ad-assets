@@ -1,0 +1,53 @@
+{
+  "campaign": "2026-12_MK_Offer149_Refresh",
+  "assets": [
+    {
+      "file": "RW_Basics_ColourStack_1x1.jpg",
+      "type": "image",
+      "product_key": "",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Offer149_Refresh/statics/RW_Basics_ColourStack_1x1.jpg"
+    },
+    {
+      "file": "RW_JeansPack_02_Stack_1x1.jpg",
+      "type": "image",
+      "product_key": "JeansPack",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Offer149_Refresh/statics/RW_JeansPack_02_Stack_1x1.jpg"
+    },
+    {
+      "file": "RW_JeansPack_Card4_2Jeans5_1x1.jpg",
+      "type": "image",
+      "product_key": "JeansPack",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Offer149_Refresh/statics/RW_JeansPack_Card4_2Jeans5_1x1.jpg"
+    },
+    {
+      "file": "RW_Oxford_Dark_Podium_1x1.jpg",
+      "type": "image",
+      "product_key": "Oxford",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Offer149_Refresh/statics/RW_Oxford_Dark_Podium_1x1.jpg"
+    },
+    {
+      "file": "RW_Oxford_Hanger_1x1.jpg",
+      "type": "image",
+      "product_key": "",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Offer149_Refresh/statics/RW_Oxford_Hanger_1x1.jpg"
+    },
+    {
+      "file": "RW_Polo_S2_Callouts_4x5.jpg",
+      "type": "image",
+      "product_key": "Polo",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Offer149_Refresh/statics/RW_Polo_S2_Callouts_4x5.jpg"
+    },
+    {
+      "file": "RW_Basics_Unboxing_1x1.mp4",
+      "type": "video",
+      "product_key": "Basics",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Offer149_Refresh/videos/RW_Basics_Unboxing_1x1.mp4"
+    },
+    {
+      "file": "RW_Polo_V4_Store_Walk_9x16.mp4",
+      "type": "video",
+      "product_key": "Polo_V4_Store",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Offer149_Refresh/videos/RW_Polo_V4_Store_Walk_9x16.mp4"
+    }
+  ]
+}
