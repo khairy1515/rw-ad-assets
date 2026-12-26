@@ -40,7 +40,7 @@
     tray: 'قطعك المختارة', size: 'المقاس', choose_size: 'اختر المقاس', onphoto: 'على الصورة', remove: 'حذف',
     empty: 'ما اخترت قطع بعد. اختر من فوق وشوفها عليك.',
     pieces: 'قطع', piece: 'قطعة', total: 'الإجمالي', order: 'اطلب الطقم الآن 🛒', pickfirst: 'اختر قطعك للبدء',
-    freeship: '📦 شحن مجاني على طلبك', t1: '🚚 يشحن في نفس اليوم', t2: '📦 شحن مجاني فوق 99 ريال', t3: '🔄 تبديل مجاني', t4: '🔒 دفع آمن',
+    freeship: '📦 شحن مجاني على طلبك', t1: '🚚 يشحن في نفس اليوم', t2: '📦 شحن مجاني فوق 149 ريال', t3: '🔄 تبديل مجاني', t4: '🔒 دفع آمن',
     soldout: 'نفد', view: 'تفاصيل المنتج', you: 'صورتك', fab: '✨ شوف الطقم عليك', buy: 'عجبك؟ اطلب الطقم الآن 🛒'
   } : {
     badge: '⚡ Year-end sale · up to 70% off',
@@ -68,7 +68,7 @@
     tray: 'Your pieces', size: 'Size', choose_size: 'Choose size', onphoto: 'On photo', remove: 'Remove',
     empty: 'No pieces yet. Pick some above and see them on you.',
     pieces: 'pieces', piece: 'piece', total: 'Total', order: 'Order the outfit now 🛒', pickfirst: 'Pick your pieces to start',
-    freeship: '📦 Free shipping on your order', t1: '🚚 Ships the same day', t2: '📦 Free shipping over SAR 99', t3: '🔄 Free exchange', t4: '🔒 Secure payment',
+    freeship: '📦 Free shipping on your order', t1: '🚚 Ships the same day', t2: '📦 Free shipping over SAR 149', t3: '🔄 Free exchange', t4: '🔒 Secure payment',
     soldout: 'Sold out', view: 'Product details', you: 'Your photo', fab: '✨ See it on you', buy: 'Like it? Order the outfit now 🛒'
   };
 
