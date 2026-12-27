@@ -2,6 +2,294 @@
   "campaign": "2026-12_MK_Men_Winter_Test",
   "assets": [
     {
+      "file": "RW_Winter_Static_A_01_Corduroy_Jacket_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A_01",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_01_Corduroy_Jacket_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_A_01_Corduroy_Jacket_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A_01",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_01_Corduroy_Jacket_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_A_02_Melton_Jacket_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A_02",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_02_Melton_Jacket_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_A_02_Melton_Jacket_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A_02",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_02_Melton_Jacket_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_A_03_Hoodie_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_03_Hoodie_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_A_03_Hoodie_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_03_Hoodie_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_A_04_Leather_Jacket_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A_04",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_04_Leather_Jacket_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_A_04_Leather_Jacket_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A_04",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_04_Leather_Jacket_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_A_05_Corduroy_Suit_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A_05",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_05_Corduroy_Suit_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_A_05_Corduroy_Suit_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A_05",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_05_Corduroy_Suit_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_A_06_Melton_Suit_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A_06",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_06_Melton_Suit_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_A_06_Melton_Suit_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_A_06",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_A_06_Melton_Suit_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_01_Corduroy_Jacket_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B_01",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_01_Corduroy_Jacket_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_01_Corduroy_Jacket_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B_01",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_01_Corduroy_Jacket_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_02_Melton_Jacket_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B_02",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_02_Melton_Jacket_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_02_Melton_Jacket_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B_02",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_02_Melton_Jacket_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_03_Hoodie_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_03_Hoodie_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_03_Hoodie_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_03_Hoodie_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_04_Leather_Jacket_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B_04",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_04_Leather_Jacket_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_04_Leather_Jacket_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B_04",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_04_Leather_Jacket_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_05_Corduroy_Suit_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B_05",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_05_Corduroy_Suit_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_05_Corduroy_Suit_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B_05",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_05_Corduroy_Suit_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_06_Melton_Suit_4x5.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B_06",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_06_Melton_Suit_4x5.jpg"
+    },
+    {
+      "file": "RW_Winter_Static_B_06_Melton_Suit_9x16.jpg",
+      "type": "image",
+      "product_key": "Winter_Static_B_06",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/statics/RW_Winter_Static_B_06_Melton_Suit_9x16.jpg"
+    },
+    {
+      "file": "RW_Winter_01_Corduroy_Jacket_EGC_Pick_One_Colour_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_01_Corduroy_Jacket_EGC_Pick_One",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_01_Corduroy_Jacket_EGC_Pick_One_Colour_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_01_Corduroy_Jacket_EGC_Pick_One_Colour_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_01_Corduroy_Jacket_EGC_Pick_One",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_01_Corduroy_Jacket_EGC_Pick_One_Colour_9x16.mp4"
+    },
+    {
+      "file": "RW_Winter_01_Corduroy_Jacket_UGC_Come_Closer_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_01_Corduroy_Jacket_UGC_Come",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_01_Corduroy_Jacket_UGC_Come_Closer_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_01_Corduroy_Jacket_UGC_Come_Closer_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_01_Corduroy_Jacket_UGC_Come",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_01_Corduroy_Jacket_UGC_Come_Closer_9x16.mp4"
+    },
+    {
+      "file": "RW_Winter_02_Melton_Jacket_EGC_AC_War_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_02_Melton_Jacket_EGC_AC",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_02_Melton_Jacket_EGC_AC_War_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_02_Melton_Jacket_EGC_AC_War_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_02_Melton_Jacket_EGC_AC",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_02_Melton_Jacket_EGC_AC_War_9x16.mp4"
+    },
+    {
+      "file": "RW_Winter_02_Melton_Jacket_UGC_Dawn_And_Noon_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_02_Melton_Jacket_UGC_Dawn_And",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_02_Melton_Jacket_UGC_Dawn_And_Noon_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_02_Melton_Jacket_UGC_Dawn_And_Noon_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_02_Melton_Jacket_UGC_Dawn_And",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_02_Melton_Jacket_UGC_Dawn_And_Noon_9x16.mp4"
+    },
+    {
+      "file": "RW_Winter_03_Hoodie_EGC_This_One_Is_Mine_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_03_Hoodie_EGC_This_One_Is",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_03_Hoodie_EGC_This_One_Is_Mine_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_03_Hoodie_EGC_This_One_Is_Mine_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_03_Hoodie_EGC_This_One_Is",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_03_Hoodie_EGC_This_One_Is_Mine_9x16.mp4"
+    },
+    {
+      "file": "RW_Winter_03_Hoodie_UGC_Old_And_New_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_03_Hoodie_UGC_Old_And",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_03_Hoodie_UGC_Old_And_New_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_03_Hoodie_UGC_Old_And_New_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_03_Hoodie_UGC_Old_And",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_03_Hoodie_UGC_Old_And_New_9x16.mp4"
+    },
+    {
+      "file": "RW_Winter_04_Leather_Jacket_EGC_The_Model_Is_Late_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_04_Leather_Jacket_EGC_The_Model_Is",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_04_Leather_Jacket_EGC_The_Model_Is_Late_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_04_Leather_Jacket_EGC_The_Model_Is_Late_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_04_Leather_Jacket_EGC_The_Model_Is",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_04_Leather_Jacket_EGC_The_Model_Is_Late_9x16.mp4"
+    },
+    {
+      "file": "RW_Winter_04_Leather_Jacket_UGC_Best_Mirror_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_04_Leather_Jacket_UGC_Best",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_04_Leather_Jacket_UGC_Best_Mirror_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_04_Leather_Jacket_UGC_Best_Mirror_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_04_Leather_Jacket_UGC_Best",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_04_Leather_Jacket_UGC_Best_Mirror_9x16.mp4"
+    },
+    {
+      "file": "RW_Winter_05_Corduroy_Suit_EGC_Ten_Seconds_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_05_Corduroy_Suit_EGC_Ten",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_05_Corduroy_Suit_EGC_Ten_Seconds_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_05_Corduroy_Suit_EGC_Ten_Seconds_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_05_Corduroy_Suit_EGC_Ten",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_05_Corduroy_Suit_EGC_Ten_Seconds_9x16.mp4"
+    },
+    {
+      "file": "RW_Winter_05_Corduroy_Suit_UGC_Top_And_Bottom_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_05_Corduroy_Suit_UGC_Top_And",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_05_Corduroy_Suit_UGC_Top_And_Bottom_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_05_Corduroy_Suit_UGC_Top_And_Bottom_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_05_Corduroy_Suit_UGC_Top_And",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_05_Corduroy_Suit_UGC_Top_And_Bottom_9x16.mp4"
+    },
+    {
+      "file": "RW_Winter_06_Melton_Suit_EGC_Five_Minutes_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_06_Melton_Suit_EGC_Five",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_06_Melton_Suit_EGC_Five_Minutes_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_06_Melton_Suit_EGC_Five_Minutes_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_06_Melton_Suit_EGC_Five",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_06_Melton_Suit_EGC_Five_Minutes_9x16.mp4"
+    },
+    {
+      "file": "RW_Winter_06_Melton_Suit_UGC_Forgot_The_Bag_4x5.mp4",
+      "type": "video",
+      "product_key": "Winter_06_Melton_Suit_UGC_Forgot_The",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_06_Melton_Suit_UGC_Forgot_The_Bag_4x5.mp4"
+    },
+    {
+      "file": "RW_Winter_06_Melton_Suit_UGC_Forgot_The_Bag_9x16.mp4",
+      "type": "video",
+      "product_key": "Winter_06_Melton_Suit_UGC_Forgot_The",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Men_Winter_Test/videos/RW_Winter_06_Melton_Suit_UGC_Forgot_The_Bag_9x16.mp4"
+    },
+    {
       "file": "RW_Winter_1_Corduroy_Wait_For_The_Third_4x5.mp4",
       "type": "video",
       "product_key": "Winter_1_Corduroy_Wait_For_The",
