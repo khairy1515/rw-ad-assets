@@ -1,0 +1,125 @@
+{
+  "campaign": "2026-12_MK_Boys_Winter_Test",
+  "assets": [
+    {
+      "file": "RW_Boys_Winter_Static_01_Red_Shirt_Boss_Approved_4x5.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_01_Red_Shirt",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_01_Red_Shirt_Boss_Approved_4x5.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_01_Red_Shirt_Boss_Approved_9x16.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_01_Red_Shirt",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_01_Red_Shirt_Boss_Approved_9x16.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_02_Four_Colours_Offer_4x5.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_02_Four",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_02_Four_Colours_Offer_4x5.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_02_Four_Colours_Offer_9x16.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_02_Four",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_02_Four_Colours_Offer_9x16.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_03_Flannel_Fourth_Day_4x5.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_03_Flannel",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_03_Flannel_Fourth_Day_4x5.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_03_Flannel_Fourth_Day_9x16.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_03_Flannel",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_03_Flannel_Fourth_Day_9x16.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_04_Hooded_Flannel_Offer_4x5.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_04_Hooded",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_04_Hooded_Flannel_Offer_4x5.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_04_Hooded_Flannel_Offer_9x16.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_04_Hooded",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_04_Hooded_Flannel_Offer_9x16.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_05_Wide_Jeans_Play_Freely_4x5.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_05_Wide_Jeans",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_05_Wide_Jeans_Play_Freely_4x5.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_05_Wide_Jeans_Play_Freely_9x16.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_05_Wide_Jeans",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_05_Wide_Jeans_Play_Freely_9x16.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_06_Jeans_Blue_Or_Black_Offer_4x5.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_06_Jeans_Blue_Or",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_06_Jeans_Blue_Or_Black_Offer_4x5.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_06_Jeans_Blue_Or_Black_Offer_9x16.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_06_Jeans_Blue_Or",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_06_Jeans_Blue_Or_Black_Offer_9x16.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_07_Full_Outfit_Flatlay_4x5.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_07_Full",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_07_Full_Outfit_Flatlay_4x5.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_07_Full_Outfit_Flatlay_9x16.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_07_Full",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_07_Full_Outfit_Flatlay_9x16.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_08_Two_Friends_Offer_4x5.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_08_Two",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_08_Two_Friends_Offer_4x5.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Static_08_Two_Friends_Offer_9x16.jpg",
+      "type": "image",
+      "product_key": "Boys_Winter_Static_08_Two",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_08_Two_Friends_Offer_9x16.jpg"
+    },
+    {
+      "file": "RW_Boys_Winter_Video_1_Gabardine_Shirts_Approved_9x16.mp4",
+      "type": "video",
+      "product_key": "Boys_Winter_Video_1_Gabardine_Shirts",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/videos/RW_Boys_Winter_Video_1_Gabardine_Shirts_Approved_9x16.mp4"
+    },
+    {
+      "file": "RW_Boys_Winter_Video_2_Hooded_Flannel_Fourth_Day_9x16.mp4",
+      "type": "video",
+      "product_key": "Boys_Winter_Video_2_Hooded_Flannel_Fourth",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/videos/RW_Boys_Winter_Video_2_Hooded_Flannel_Fourth_Day_9x16.mp4"
+    },
+    {
+      "file": "RW_Boys_Winter_Video_3_Wide_Jeans_Football_9x16.mp4",
+      "type": "video",
+      "product_key": "Boys_Winter_Video_3_Wide_Jeans",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/videos/RW_Boys_Winter_Video_3_Wide_Jeans_Football_9x16.mp4"
+    },
+    {
+      "file": "RW_Boys_Winter_Video_4_Full_Outfit_Mirror_Queue_9x16.mp4",
+      "type": "video",
+      "product_key": "Boys_Winter_Video_4_Full_Outfit_Mirror",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/videos/RW_Boys_Winter_Video_4_Full_Outfit_Mirror_Queue_9x16.mp4"
+    }
+  ]
+}
