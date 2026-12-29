@@ -1,0 +1,125 @@
+{
+  "campaign": "2026-12_MK_Girls_Winter_Test",
+  "assets": [
+    {
+      "file": "RW_Girls_Winter_Static_01_Hoodies_Each_Her_Colour_4x5.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_01_Hoodies_Each",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_01_Hoodies_Each_Her_Colour_4x5.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_01_Hoodies_Each_Her_Colour_9x16.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_01_Hoodies_Each",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_01_Hoodies_Each_Her_Colour_9x16.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_02_Hoodies_Which_Colour_Offer_4x5.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_02_Hoodies_Which",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_02_Hoodies_Which_Colour_Offer_4x5.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_02_Hoodies_Which_Colour_Offer_9x16.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_02_Hoodies_Which",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_02_Hoodies_Which_Colour_Offer_9x16.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_03_Sweatshirt_Easy_Look_4x5.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_03_Sweatshirt",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_03_Sweatshirt_Easy_Look_4x5.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_03_Sweatshirt_Easy_Look_9x16.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_03_Sweatshirt",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_03_Sweatshirt_Easy_Look_9x16.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_04_Sweatshirt_Outfit_Ready_Offer_4x5.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_04_Sweatshirt_Outfit",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_04_Sweatshirt_Outfit_Ready_Offer_4x5.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_04_Sweatshirt_Outfit_Ready_Offer_9x16.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_04_Sweatshirt_Outfit",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_04_Sweatshirt_Outfit_Ready_Offer_9x16.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_05_Jeans_Moves_Freely_4x5.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_05_Jeans",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_05_Jeans_Moves_Freely_4x5.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_05_Jeans_Moves_Freely_9x16.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_05_Jeans",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_05_Jeans_Moves_Freely_9x16.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_06_Jeans_Light_Or_Dark_Offer_4x5.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_06_Jeans_Light_Or",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_06_Jeans_Light_Or_Dark_Offer_4x5.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_06_Jeans_Light_Or_Dark_Offer_9x16.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_06_Jeans_Light_Or",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_06_Jeans_Light_Or_Dark_Offer_9x16.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_07_Polo_Goes_With_All_4x5.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_07_Polo_Goes",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_07_Polo_Goes_With_All_4x5.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_07_Polo_Goes_With_All_9x16.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_07_Polo_Goes",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_07_Polo_Goes_With_All_9x16.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_08_Polo_Three_Pieces_Offer_4x5.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_08_Polo_Three",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_08_Polo_Three_Pieces_Offer_4x5.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Static_08_Polo_Three_Pieces_Offer_9x16.jpg",
+      "type": "image",
+      "product_key": "Girls_Winter_Static_08_Polo_Three",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_08_Polo_Three_Pieces_Offer_9x16.jpg"
+    },
+    {
+      "file": "RW_Girls_Winter_Video_1_Hoodies_9x16.mp4",
+      "type": "video",
+      "product_key": "Girls_Winter_Video_1",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/videos/RW_Girls_Winter_Video_1_Hoodies_9x16.mp4"
+    },
+    {
+      "file": "RW_Girls_Winter_Video_2_Cropped_Sweatshirts_9x16.mp4",
+      "type": "video",
+      "product_key": "Girls_Winter_Video_2_Cropped",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/videos/RW_Girls_Winter_Video_2_Cropped_Sweatshirts_9x16.mp4"
+    },
+    {
+      "file": "RW_Girls_Winter_Video_3_WideLeg_Jeans_9x16.mp4",
+      "type": "video",
+      "product_key": "Girls_Winter_Video_3_WideLeg",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/videos/RW_Girls_Winter_Video_3_WideLeg_Jeans_9x16.mp4"
+    },
+    {
+      "file": "RW_Girls_Winter_Video_4_White_Polo_9x16.mp4",
+      "type": "video",
+      "product_key": "Girls_Winter_Video_4_White",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/videos/RW_Girls_Winter_Video_4_White_Polo_9x16.mp4"
+    }
+  ]
+}
