@@ -122,10 +122,22 @@
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Women_Winter_Test/statics/RW_Women_Winter_Static_10_Pants_Black_Or_OffWhite_Offer_9x16.jpg"
     },
     {
+      "file": "RW_Women_Winter_Video_1_Gabardine_Shirts_4x5.mp4",
+      "type": "video",
+      "product_key": "Women_Winter_Video_1_Gabardine",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Women_Winter_Test/videos/RW_Women_Winter_Video_1_Gabardine_Shirts_4x5.mp4"
+    },
+    {
       "file": "RW_Women_Winter_Video_1_Gabardine_Shirts_9x16.mp4",
       "type": "video",
       "product_key": "Women_Winter_Video_1_Gabardine",
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Women_Winter_Test/videos/RW_Women_Winter_Video_1_Gabardine_Shirts_9x16.mp4"
+    },
+    {
+      "file": "RW_Women_Winter_Video_2_Flannel_Shirts_4x5.mp4",
+      "type": "video",
+      "product_key": "Women_Winter_Video_2_Flannel",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Women_Winter_Test/videos/RW_Women_Winter_Video_2_Flannel_Shirts_4x5.mp4"
     },
     {
       "file": "RW_Women_Winter_Video_2_Flannel_Shirts_9x16.mp4",
@@ -134,16 +146,34 @@
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Women_Winter_Test/videos/RW_Women_Winter_Video_2_Flannel_Shirts_9x16.mp4"
     },
     {
+      "file": "RW_Women_Winter_Video_3_Zip_Hoodie_4x5.mp4",
+      "type": "video",
+      "product_key": "Women_Winter_Video_3_Zip",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Women_Winter_Test/videos/RW_Women_Winter_Video_3_Zip_Hoodie_4x5.mp4"
+    },
+    {
       "file": "RW_Women_Winter_Video_3_Zip_Hoodie_9x16.mp4",
       "type": "video",
       "product_key": "Women_Winter_Video_3_Zip",
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Women_Winter_Test/videos/RW_Women_Winter_Video_3_Zip_Hoodie_9x16.mp4"
     },
     {
+      "file": "RW_Women_Winter_Video_4_Sweatshirt_4x5.mp4",
+      "type": "video",
+      "product_key": "Women_Winter_Video_4",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Women_Winter_Test/videos/RW_Women_Winter_Video_4_Sweatshirt_4x5.mp4"
+    },
+    {
       "file": "RW_Women_Winter_Video_4_Sweatshirt_9x16.mp4",
       "type": "video",
       "product_key": "Women_Winter_Video_4",
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Women_Winter_Test/videos/RW_Women_Winter_Video_4_Sweatshirt_9x16.mp4"
+    },
+    {
+      "file": "RW_Women_Winter_Video_5_WideLeg_Pants_4x5.mp4",
+      "type": "video",
+      "product_key": "Women_Winter_Video_5_WideLeg",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Women_Winter_Test/videos/RW_Women_Winter_Video_5_WideLeg_Pants_4x5.mp4"
     },
     {
       "file": "RW_Women_Winter_Video_5_WideLeg_Pants_9x16.mp4",

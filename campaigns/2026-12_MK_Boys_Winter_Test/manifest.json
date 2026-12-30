@@ -98,6 +98,12 @@
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/statics/RW_Boys_Winter_Static_08_Two_Friends_Offer_9x16.jpg"
     },
     {
+      "file": "RW_Boys_Winter_Video_1_Gabardine_Shirts_Approved_4x5.mp4",
+      "type": "video",
+      "product_key": "Boys_Winter_Video_1_Gabardine_Shirts",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/videos/RW_Boys_Winter_Video_1_Gabardine_Shirts_Approved_4x5.mp4"
+    },
+    {
       "file": "RW_Boys_Winter_Video_1_Gabardine_Shirts_Approved_9x16.mp4",
       "type": "video",
       "product_key": "Boys_Winter_Video_1_Gabardine_Shirts",
@@ -110,10 +116,22 @@
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/videos/RW_Boys_Winter_Video_2_Hooded_Flannel_Fourth_Day_9x16.mp4"
     },
     {
+      "file": "RW_Boys_Winter_Video_3_Wide_Jeans_Football_4x5.mp4",
+      "type": "video",
+      "product_key": "Boys_Winter_Video_3_Wide_Jeans",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/videos/RW_Boys_Winter_Video_3_Wide_Jeans_Football_4x5.mp4"
+    },
+    {
       "file": "RW_Boys_Winter_Video_3_Wide_Jeans_Football_9x16.mp4",
       "type": "video",
       "product_key": "Boys_Winter_Video_3_Wide_Jeans",
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/videos/RW_Boys_Winter_Video_3_Wide_Jeans_Football_9x16.mp4"
+    },
+    {
+      "file": "RW_Boys_Winter_Video_4_Full_Outfit_Mirror_Queue_4x5.mp4",
+      "type": "video",
+      "product_key": "Boys_Winter_Video_4_Full_Outfit_Mirror",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Boys_Winter_Test/videos/RW_Boys_Winter_Video_4_Full_Outfit_Mirror_Queue_4x5.mp4"
     },
     {
       "file": "RW_Boys_Winter_Video_4_Full_Outfit_Mirror_Queue_9x16.mp4",

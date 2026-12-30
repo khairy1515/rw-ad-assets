@@ -98,10 +98,22 @@
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/statics/RW_Girls_Winter_Static_08_Polo_Three_Pieces_Offer_9x16.jpg"
     },
     {
+      "file": "RW_Girls_Winter_Video_1_Hoodies_4x5.mp4",
+      "type": "video",
+      "product_key": "Girls_Winter_Video_1",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/videos/RW_Girls_Winter_Video_1_Hoodies_4x5.mp4"
+    },
+    {
       "file": "RW_Girls_Winter_Video_1_Hoodies_9x16.mp4",
       "type": "video",
       "product_key": "Girls_Winter_Video_1",
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/videos/RW_Girls_Winter_Video_1_Hoodies_9x16.mp4"
+    },
+    {
+      "file": "RW_Girls_Winter_Video_2_Cropped_Sweatshirts_4x5.mp4",
+      "type": "video",
+      "product_key": "Girls_Winter_Video_2_Cropped",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/videos/RW_Girls_Winter_Video_2_Cropped_Sweatshirts_4x5.mp4"
     },
     {
       "file": "RW_Girls_Winter_Video_2_Cropped_Sweatshirts_9x16.mp4",
@@ -110,10 +122,22 @@
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/videos/RW_Girls_Winter_Video_2_Cropped_Sweatshirts_9x16.mp4"
     },
     {
+      "file": "RW_Girls_Winter_Video_3_WideLeg_Jeans_4x5.mp4",
+      "type": "video",
+      "product_key": "Girls_Winter_Video_3_WideLeg",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/videos/RW_Girls_Winter_Video_3_WideLeg_Jeans_4x5.mp4"
+    },
+    {
       "file": "RW_Girls_Winter_Video_3_WideLeg_Jeans_9x16.mp4",
       "type": "video",
       "product_key": "Girls_Winter_Video_3_WideLeg",
       "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/videos/RW_Girls_Winter_Video_3_WideLeg_Jeans_9x16.mp4"
+    },
+    {
+      "file": "RW_Girls_Winter_Video_4_White_Polo_4x5.mp4",
+      "type": "video",
+      "product_key": "Girls_Winter_Video_4_White",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2026-12_MK_Girls_Winter_Test/videos/RW_Girls_Winter_Video_4_White_Polo_4x5.mp4"
     },
     {
       "file": "RW_Girls_Winter_Video_4_White_Polo_9x16.mp4",
