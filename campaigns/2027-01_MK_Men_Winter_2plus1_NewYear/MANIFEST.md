@@ -26,3 +26,10 @@ Landing page: https://riversworld.net/collections/mens-winter
 - https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Men_Winter_2plus1_NewYear/carousel/RW_NY27_Buy2Get1_Card_MJK1061-BEG_4x5.jpg
 - https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Men_Winter_2plus1_NewYear/carousel/RW_NY27_Buy2Get1_Card_MJK1062-HGR_4x5.jpg
 - https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Men_Winter_2plus1_NewYear/carousel/RW_NY27_Buy2Get1_Card_MPA1064-BEG_4x5.jpg
+
+
+## Winners ad set (16) - folder `winners/`
+Re-offered versions of the best December men winter ads (same image/video, old "up to 70%" line replaced by buy 2 get 1 free). No AI generation.
+- W1 hoodies, W2 corduroy suit, W3 beige jacket, W4 double-face jackets (4:5 + 9:16)
+- W5 corduroy suit video (4:5 + 9:16)
+- 9 WCard carousel cards (4:5)
