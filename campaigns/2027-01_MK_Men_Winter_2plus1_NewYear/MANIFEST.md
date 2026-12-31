@@ -33,3 +33,6 @@ Re-offered versions of the best December men winter ads (same image/video, old "
 - W1 hoodies, W2 corduroy suit, W3 beige jacket, W4 double-face jackets (4:5 + 9:16)
 - W5 corduroy suit video (4:5 + 9:16)
 - 9 WCard carousel cards (4:5)
+
+### `winners_v2/` = the files used in ad set 16
+Same as `winners/`, with the offer line stating it is on the winter collection ("تشكيلة الشتاء"). The `winners/` images and videos W1-W5 are superseded; the 9 WCard cards are still used in the carousel.
