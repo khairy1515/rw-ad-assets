@@ -36,3 +36,6 @@ Re-offered versions of the best December men winter ads (same image/video, old "
 
 ### `winners_v2/` = the files used in ad set 16
 Same as `winners/`, with the offer line stating it is on the winter collection ("تشكيلة الشتاء"). The `winners/` images and videos W1-W5 are superseded; the 9 WCard cards are still used in the carousel.
+
+### `winter2_any3/` = current files (from 1 Jan 2027), used in ad sets 15 and 16
+Offer wording: buy 2 pieces from the winter collection, the third free from the whole store ("اشترِ قطعتين من تشكيلة الشتاء والثالثة مجانًا من كل المتجر"). Replaces `statics/`, `videos/`, `carousel/`, `winners/` and `winners_v2/` in the ads. V1 is now 11 s: the spoken "any three pieces, the third free" part was cut because it no longer matches the offer.
