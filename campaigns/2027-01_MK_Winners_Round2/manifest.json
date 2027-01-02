@@ -1,0 +1,257 @@
+{
+  "campaign": "2027-01_MK_Winners_Round2",
+  "assets": [
+    {
+      "file": "RW_R2_Static_01_Trousers_A_Four_Colours_4x5.jpg",
+      "type": "image",
+      "product_key": "R2_Static_01_Trousers_A",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_01_Trousers_A_Four_Colours_4x5.jpg"
+    },
+    {
+      "file": "RW_R2_Static_01_Trousers_A_Four_Colours_9x16.jpg",
+      "type": "image",
+      "product_key": "R2_Static_01_Trousers_A",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_01_Trousers_A_Four_Colours_9x16.jpg"
+    },
+    {
+      "file": "RW_R2_Static_02_Trousers_B_Jeans_Every_Day_4x5.jpg",
+      "type": "image",
+      "product_key": "R2_Static_02_Trousers_B_Jeans",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_02_Trousers_B_Jeans_Every_Day_4x5.jpg"
+    },
+    {
+      "file": "RW_R2_Static_02_Trousers_B_Jeans_Every_Day_9x16.jpg",
+      "type": "image",
+      "product_key": "R2_Static_02_Trousers_B_Jeans",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_02_Trousers_B_Jeans_Every_Day_9x16.jpg"
+    },
+    {
+      "file": "RW_R2_Static_03_Oxford_A_Colour_Per_Day_4x5.jpg",
+      "type": "image",
+      "product_key": "R2_Static_03_Oxford_A_Colour",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_03_Oxford_A_Colour_Per_Day_4x5.jpg"
+    },
+    {
+      "file": "RW_R2_Static_03_Oxford_A_Colour_Per_Day_9x16.jpg",
+      "type": "image",
+      "product_key": "R2_Static_03_Oxford_A_Colour",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_03_Oxford_A_Colour_Per_Day_9x16.jpg"
+    },
+    {
+      "file": "RW_R2_Static_04_Oxford_B_Meeting_4x5.jpg",
+      "type": "image",
+      "product_key": "R2_Static_04_Oxford",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_04_Oxford_B_Meeting_4x5.jpg"
+    },
+    {
+      "file": "RW_R2_Static_04_Oxford_B_Meeting_9x16.jpg",
+      "type": "image",
+      "product_key": "R2_Static_04_Oxford",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_04_Oxford_B_Meeting_9x16.jpg"
+    },
+    {
+      "file": "RW_R2_Static_05_Oxford_C_Same_Shirt_4x5.jpg",
+      "type": "image",
+      "product_key": "R2_Static_05_Oxford_C",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_05_Oxford_C_Same_Shirt_4x5.jpg"
+    },
+    {
+      "file": "RW_R2_Static_05_Oxford_C_Same_Shirt_9x16.jpg",
+      "type": "image",
+      "product_key": "R2_Static_05_Oxford_C",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_05_Oxford_C_Same_Shirt_9x16.jpg"
+    },
+    {
+      "file": "RW_R2_Static_06_Gabardine_Shirt_A_Shirt_or_Jacket_4x5.jpg",
+      "type": "image",
+      "product_key": "R2_Static_06_Gabardine_Shirt_A_Shirt",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_06_Gabardine_Shirt_A_Shirt_or_Jacket_4x5.jpg"
+    },
+    {
+      "file": "RW_R2_Static_06_Gabardine_Shirt_A_Shirt_or_Jacket_9x16.jpg",
+      "type": "image",
+      "product_key": "R2_Static_06_Gabardine_Shirt_A_Shirt",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_06_Gabardine_Shirt_A_Shirt_or_Jacket_9x16.jpg"
+    },
+    {
+      "file": "RW_R2_Static_07_Gabardine_Shirt_B_Everyone_In_Black_4x5.jpg",
+      "type": "image",
+      "product_key": "R2_Static_07_Gabardine_Shirt_B_Everyone",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_07_Gabardine_Shirt_B_Everyone_In_Black_4x5.jpg"
+    },
+    {
+      "file": "RW_R2_Static_07_Gabardine_Shirt_B_Everyone_In_Black_9x16.jpg",
+      "type": "image",
+      "product_key": "R2_Static_07_Gabardine_Shirt_B_Everyone",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_07_Gabardine_Shirt_B_Everyone_In_Black_9x16.jpg"
+    },
+    {
+      "file": "RW_R2_Static_08_Boys_Jeans_A_Passed_Every_Test_4x5.jpg",
+      "type": "image",
+      "product_key": "R2_Static_08_Boys_Jeans_A_Passed",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_08_Boys_Jeans_A_Passed_Every_Test_4x5.jpg"
+    },
+    {
+      "file": "RW_R2_Static_08_Boys_Jeans_A_Passed_Every_Test_9x16.jpg",
+      "type": "image",
+      "product_key": "R2_Static_08_Boys_Jeans_A_Passed",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_08_Boys_Jeans_A_Passed_Every_Test_9x16.jpg"
+    },
+    {
+      "file": "RW_R2_Static_09_Boys_Jeans_B_Which_One_4x5.jpg",
+      "type": "image",
+      "product_key": "R2_Static_09_Boys_Jeans_B",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_09_Boys_Jeans_B_Which_One_4x5.jpg"
+    },
+    {
+      "file": "RW_R2_Static_09_Boys_Jeans_B_Which_One_9x16.jpg",
+      "type": "image",
+      "product_key": "R2_Static_09_Boys_Jeans_B",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/statics/RW_R2_Static_09_Boys_Jeans_B_Which_One_9x16.jpg"
+    },
+    {
+      "file": "RW_R2_Video_01_Trousers_A_Camel_Walk_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_01_Trousers_A_Camel",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_01_Trousers_A_Camel_Walk_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_01_Trousers_A_Camel_Walk_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_01_Trousers_A_Camel",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_01_Trousers_A_Camel_Walk_9x16.mp4"
+    },
+    {
+      "file": "RW_R2_Video_02_Trousers_B_Four_Steps_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_02_Trousers_B_Four",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_02_Trousers_B_Four_Steps_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_02_Trousers_B_Four_Steps_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_02_Trousers_B_Four",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_02_Trousers_B_Four_Steps_9x16.mp4"
+    },
+    {
+      "file": "RW_R2_Video_03_Trousers_C_Khairy_Jeans_Every_Day_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_03_Trousers_C_Khairy_Jeans_Every",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_03_Trousers_C_Khairy_Jeans_Every_Day_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_03_Trousers_C_Khairy_Jeans_Every_Day_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_03_Trousers_C_Khairy_Jeans_Every",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_03_Trousers_C_Khairy_Jeans_Every_Day_9x16.mp4"
+    },
+    {
+      "file": "RW_R2_Video_04_Oxford_A_The_Lift_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_04_Oxford_A_The",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_04_Oxford_A_The_Lift_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_04_Oxford_A_The_Lift_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_04_Oxford_A_The",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_04_Oxford_A_The_Lift_9x16.mp4"
+    },
+    {
+      "file": "RW_R2_Video_05_Oxford_B_Meeting_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_05_Oxford_B",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_05_Oxford_B_Meeting_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_05_Oxford_B_Meeting_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_05_Oxford_B",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_05_Oxford_B_Meeting_9x16.mp4"
+    },
+    {
+      "file": "RW_R2_Video_06_Oxford_C_Khairy_Same_Shirt_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_06_Oxford_C_Khairy_Same",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_06_Oxford_C_Khairy_Same_Shirt_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_06_Oxford_C_Khairy_Same_Shirt_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_06_Oxford_C_Khairy_Same",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_06_Oxford_C_Khairy_Same_Shirt_9x16.mp4"
+    },
+    {
+      "file": "RW_R2_Video_07_Gabardine_Shirt_A_Shirt_or_Jacket_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_07_Gabardine_Shirt_A_Shirt_or",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_07_Gabardine_Shirt_A_Shirt_or_Jacket_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_07_Gabardine_Shirt_A_Shirt_or_Jacket_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_07_Gabardine_Shirt_A_Shirt_or",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_07_Gabardine_Shirt_A_Shirt_or_Jacket_9x16.mp4"
+    },
+    {
+      "file": "RW_R2_Video_08_Gabardine_Shirt_B_Burgundy_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_08_Gabardine_Shirt_B",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_08_Gabardine_Shirt_B_Burgundy_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_08_Gabardine_Shirt_B_Burgundy_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_08_Gabardine_Shirt_B",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_08_Gabardine_Shirt_B_Burgundy_9x16.mp4"
+    },
+    {
+      "file": "RW_R2_Video_09_Gabardine_Shirt_C_Khairy_White_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_09_Gabardine_Shirt_C_Khairy",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_09_Gabardine_Shirt_C_Khairy_White_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_09_Gabardine_Shirt_C_Khairy_White_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_09_Gabardine_Shirt_C_Khairy",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_09_Gabardine_Shirt_C_Khairy_White_9x16.mp4"
+    },
+    {
+      "file": "RW_R2_Video_10_Boys_Jeans_A_Test_Lab_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_10_Boys_Jeans_A_Test",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_10_Boys_Jeans_A_Test_Lab_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_10_Boys_Jeans_A_Test_Lab_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_10_Boys_Jeans_A_Test",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_10_Boys_Jeans_A_Test_Lab_9x16.mp4"
+    },
+    {
+      "file": "RW_R2_Video_11_Boys_Jeans_B_Rock_Paper_Scissors_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_11_Boys_Jeans_B_Rock_Paper",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_11_Boys_Jeans_B_Rock_Paper_Scissors_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_11_Boys_Jeans_B_Rock_Paper_Scissors_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_11_Boys_Jeans_B_Rock_Paper",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_11_Boys_Jeans_B_Rock_Paper_Scissors_9x16.mp4"
+    },
+    {
+      "file": "RW_R2_Video_12_Boys_Jeans_C_Ready_First_4x5.mp4",
+      "type": "video",
+      "product_key": "R2_Video_12_Boys_Jeans_C_Ready",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_12_Boys_Jeans_C_Ready_First_4x5.mp4"
+    },
+    {
+      "file": "RW_R2_Video_12_Boys_Jeans_C_Ready_First_9x16.mp4",
+      "type": "video",
+      "product_key": "R2_Video_12_Boys_Jeans_C_Ready",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Winners_Round2/videos/RW_R2_Video_12_Boys_Jeans_C_Ready_First_9x16.mp4"
+    }
+  ]
+}
