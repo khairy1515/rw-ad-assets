@@ -1,0 +1,93 @@
+{
+ "campaign": "2027-01_MK_Hook_Test",
+ "assets": [
+  {
+   "file": "statics/RW_Hook_C1_Trousers_Phone_Photo_4x5.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_C1_Trousers_Phone_Photo_4x5.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_C1_Trousers_Phone_Photo_9x16.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_C1_Trousers_Phone_Photo_9x16.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_C2_Oxford_Phone_Photo_4x5.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_C2_Oxford_Phone_Photo_4x5.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_C2_Oxford_Phone_Photo_9x16.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_C2_Oxford_Phone_Photo_9x16.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_C3_Jeans_Pack_Phone_Photo_4x5.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_C3_Jeans_Pack_Phone_Photo_4x5.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_C3_Jeans_Pack_Phone_Photo_9x16.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_C3_Jeans_Pack_Phone_Photo_9x16.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_D1_Trousers_Store_News_4x5.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_D1_Trousers_Store_News_4x5.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_D1_Trousers_Store_News_9x16.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_D1_Trousers_Store_News_9x16.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_D2_Oxford_Store_News_4x5.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_D2_Oxford_Store_News_4x5.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_D2_Oxford_Store_News_9x16.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_D2_Oxford_Store_News_9x16.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_D3_Jeans_Pack_Store_News_4x5.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_D3_Jeans_Pack_Store_News_4x5.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_D3_Jeans_Pack_Store_News_9x16.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_D3_Jeans_Pack_Store_News_9x16.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_E1_Trousers_Circle_Arrow_4x5.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_E1_Trousers_Circle_Arrow_4x5.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_E1_Trousers_Circle_Arrow_9x16.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_E1_Trousers_Circle_Arrow_9x16.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_E2_Oxford_Circle_Arrow_4x5.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_E2_Oxford_Circle_Arrow_4x5.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_E2_Oxford_Circle_Arrow_9x16.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_E2_Oxford_Circle_Arrow_9x16.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_E3_Jeans_Pack_Circle_Arrow_4x5.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_E3_Jeans_Pack_Circle_Arrow_4x5.jpg"
+  },
+  {
+   "file": "statics/RW_Hook_E3_Jeans_Pack_Circle_Arrow_9x16.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/statics/RW_Hook_E3_Jeans_Pack_Circle_Arrow_9x16.jpg"
+  },
+  {
+   "file": "reworded/RW_Hook_A2_Oxford_Dark_Podium_70_1x1.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/reworded/RW_Hook_A2_Oxford_Dark_Podium_70_1x1.jpg"
+  },
+  {
+   "file": "reworded/RW_Hook_Z4_Boys_Jeans_Blue_Or_Black_70_4x5.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/reworded/RW_Hook_Z4_Boys_Jeans_Blue_Or_Black_70_4x5.jpg"
+  },
+  {
+   "file": "reworded/RW_Hook_Z4_Boys_Jeans_Blue_Or_Black_70_9x16.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/reworded/RW_Hook_Z4_Boys_Jeans_Blue_Or_Black_70_9x16.jpg"
+  },
+  {
+   "file": "reworded/RW_Hook_Z3_Double_Face_Black_Or_Navy_70_4x5.jpg",
+   "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hook_Test/reworded/RW_Hook_Z3_Double_Face_Black_Or_Navy_70_4x5.jpg"
+  }
+ ]
+}
