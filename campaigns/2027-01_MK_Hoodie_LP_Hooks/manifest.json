@@ -1,0 +1,89 @@
+{
+  "campaign": "2027-01_MK_Hoodie_LP_Hooks",
+  "assets": [
+    {
+      "file": "RW_HoodieLP_A_One_For_Your_Friend_4x5.jpg",
+      "type": "image",
+      "product_key": "HoodieLP_A_One_For",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_A_One_For_Your_Friend_4x5.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_A_One_For_Your_Friend_9x16.jpg",
+      "type": "image",
+      "product_key": "HoodieLP_A_One_For",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_A_One_For_Your_Friend_9x16.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_B1_Borrowed_4x5.jpg",
+      "type": "image",
+      "product_key": "HoodieLP",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_B1_Borrowed_4x5.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_B1_Borrowed_9x16.jpg",
+      "type": "image",
+      "product_key": "HoodieLP",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_B1_Borrowed_9x16.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_B2_Why_Choose_4x5.jpg",
+      "type": "image",
+      "product_key": "HoodieLP_B2",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_B2_Why_Choose_4x5.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_B2_Why_Choose_9x16.jpg",
+      "type": "image",
+      "product_key": "HoodieLP_B2",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_B2_Why_Choose_9x16.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_B3_Cold_Night_4x5.jpg",
+      "type": "image",
+      "product_key": "HoodieLP_B3",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_B3_Cold_Night_4x5.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_B3_Cold_Night_9x16.jpg",
+      "type": "image",
+      "product_key": "HoodieLP_B3",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_B3_Cold_Night_9x16.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_C1_Where_Is_Black_4x5.jpg",
+      "type": "image",
+      "product_key": "HoodieLP_C1_Where",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_C1_Where_Is_Black_4x5.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_C1_Where_Is_Black_9x16.jpg",
+      "type": "image",
+      "product_key": "HoodieLP_C1_Where",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_C1_Where_Is_Black_9x16.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_C2_This_One_Free_4x5.jpg",
+      "type": "image",
+      "product_key": "HoodieLP_C2_This",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_C2_This_One_Free_4x5.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_C2_This_One_Free_9x16.jpg",
+      "type": "image",
+      "product_key": "HoodieLP_C2_This",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_C2_This_One_Free_9x16.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_C3_Kashta_4x5.jpg",
+      "type": "image",
+      "product_key": "HoodieLP",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_C3_Kashta_4x5.jpg"
+    },
+    {
+      "file": "RW_HoodieLP_C3_Kashta_9x16.jpg",
+      "type": "image",
+      "product_key": "HoodieLP",
+      "url": "https://raw.githubusercontent.com/khairy1515/rw-ad-assets/main/campaigns/2027-01_MK_Hoodie_LP_Hooks/statics/RW_HoodieLP_C3_Kashta_9x16.jpg"
+    }
+  ]
+}
